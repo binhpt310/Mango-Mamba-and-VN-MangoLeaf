@@ -1,2 +1,0 @@
-94fface1ca70bf1bd8107b28006e715f0c9e2b153c27fad5b77b459a73443474  data/vn_mangoleaf/split_manifest.csv
-7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f  /home/admincsc/.cache/torch/hub/checkpoints/mobilenet_v2-7ebf99e0.pth

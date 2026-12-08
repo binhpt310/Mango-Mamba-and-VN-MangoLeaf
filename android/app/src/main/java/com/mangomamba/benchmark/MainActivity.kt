@@ -4,7 +4,6 @@ import ai.onnxruntime.OnnxTensor
 import ai.onnxruntime.OrtEnvironment
 import ai.onnxruntime.OrtSession
 import android.Manifest
-import android.app.Dialog
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -13,17 +12,12 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Matrix
 import android.graphics.Paint
-import android.graphics.RectF
-import android.graphics.drawable.ColorDrawable
 import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
-import android.util.Log
 import android.view.Surface
 import android.view.View
-import android.view.Window
-import android.view.WindowManager
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -40,11 +34,8 @@ import androidx.exifinterface.media.ExifInterface
 import androidx.lifecycle.lifecycleScope
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.button.MaterialButton
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.progressindicator.LinearProgressIndicator
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.CancellationException
-import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
@@ -54,11 +45,12 @@ import java.util.Locale
 import kotlin.math.exp
 import kotlin.math.max
 import kotlin.math.min
-import kotlin.math.roundToInt
 import kotlin.math.roundToLong
 
 class MainActivity : AppCompatActivity() {
 
+    private val modelAssetName = "mango_mamba_v3_phase3_320_cam.onnx"
+    private val manifestAssetName = "mango_mamba_v3_phase3_320_cam_manifest.json"
     private val testImageExtra = "test_image_path"
     private val testBatchManifestExtra = "test_batch_manifest_path"
     private val captureIntervalMs = 800L
@@ -72,7 +64,7 @@ class MainActivity : AppCompatActivity() {
         "Sooty_Mold"
     )
     private lateinit var cameraPreview: PreviewView
-    private lateinit var cameraScreen: View
+    private lateinit var cameraScreen: LinearLayout
     private lateinit var informationScreen: LinearLayout
     private lateinit var diseaseBrowserScreen: LinearLayout
     private lateinit var statusText: TextView
@@ -88,7 +80,6 @@ class MainActivity : AppCompatActivity() {
     private lateinit var informationButton: MaterialButton
     private lateinit var allDiseasesButton: MaterialButton
     private lateinit var camToggleButton: MaterialButton
-    private lateinit var modelButton: MaterialButton
     private lateinit var informationSubtitle: TextView
     private lateinit var informationEnglishName: TextView
     private lateinit var diseaseGuideImage: ImageView
@@ -105,10 +96,10 @@ class MainActivity : AppCompatActivity() {
     private var continuousCaptureEnabled = false
     private var latestPrediction: Prediction? = null
     private var latestCaptured: CapturedPrediction? = null
-    private var camDialog: Dialog? = null
+    private var isCamVisible = false
     private var detailReturnsToBrowser = false
 
-    private var selectedModel = InferenceModel.MANGO_MAMBA
+    private val modelSpec by lazy { loadModelSpec() }
     private val continuousRunnable = object : Runnable {
         override fun run() {
             if (!continuousCaptureEnabled) return
@@ -134,8 +125,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     companion object {
-        private val runtimes = mutableMapOf<InferenceModel, ModelRuntime>()
-        private val detailedCamSessions = mutableMapOf<InferenceModel, OrtSession>()
+        private var sharedInferenceSession: OrtSession? = null
         private val sessionLock = Any()
     }
 
@@ -143,9 +133,6 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
         bindViews()
-        val savedModel = getPreferences(MODE_PRIVATE).getString("inference_model", null)
-        selectedModel = InferenceModel.entries.firstOrNull { it.name == savedModel } ?: InferenceModel.MANGO_MAMBA
-        updateModelButton()
         bindActions()
         requestCameraWhenNeeded()
         handleTestImageIntent(intent)
@@ -164,7 +151,12 @@ class MainActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         mainHandler.removeCallbacks(continuousRunnable)
-        discardCapturedPhoto()
+        if (isFinishing) {
+            synchronized(sessionLock) {
+                sharedInferenceSession?.close()
+                sharedInferenceSession = null
+            }
+        }
         super.onDestroy()
     }
 
@@ -196,7 +188,6 @@ class MainActivity : AppCompatActivity() {
         informationButton = findViewById(R.id.informationButton)
         allDiseasesButton = findViewById(R.id.allDiseasesButton)
         camToggleButton = findViewById(R.id.camToggleButton)
-        modelButton = findViewById(R.id.modelButton)
         informationSubtitle = findViewById(R.id.informationSubtitle)
         informationEnglishName = findViewById(R.id.informationEnglishName)
         diseaseGuideImage = findViewById(R.id.diseaseGuideImage)
@@ -216,38 +207,12 @@ class MainActivity : AppCompatActivity() {
         }
         informationButton.setOnClickListener { latestPrediction?.let { showInformation(it) } }
         allDiseasesButton.setOnClickListener { showDiseaseBrowser() }
-        camToggleButton.setOnClickListener { showCamDialog() }
-        modelButton.setOnClickListener { showModelPicker() }
+        camToggleButton.setOnClickListener { toggleCam() }
         findViewById<MaterialToolbar>(R.id.informationTopAppBar)
             .setNavigationOnClickListener { onBackPressed() }
         findViewById<MaterialToolbar>(R.id.diseaseBrowserTopAppBar)
             .setNavigationOnClickListener { showCameraScreen() }
         populateDiseaseBrowser()
-    }
-
-    private fun updateModelButton() {
-        modelButton.text = getString(R.string.selected_model, getString(selectedModel.label))
-    }
-
-    private fun showModelPicker() {
-        // Keep automatic capture from changing the result while the picker is open.
-        stopContinuousCapture()
-        val models = InferenceModel.entries
-        val labels = models.map { getString(it.label) }.toTypedArray()
-        MaterialAlertDialogBuilder(this)
-            .setTitle(R.string.choose_model)
-            .setSingleChoiceItems(labels, selectedModel.ordinal) { dialog, index ->
-                val model = models[index]
-                if (model != selectedModel) {
-                    selectedModel = model
-                    getPreferences(MODE_PRIVATE).edit().putString("inference_model", model.name).apply()
-                    updateModelButton()
-                    clearPrediction()
-                }
-                dialog.dismiss()
-            }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
     }
 
     private fun requestCameraWhenNeeded() {
@@ -352,23 +317,21 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun handleTestImageIntent(intent: Intent?) {
-        if (isCaptureOrInferenceRunning || intent == null) return
-        intent.getStringExtra(testBatchManifestExtra)
+        intent?.getStringExtra(testBatchManifestExtra)
             ?.takeIf { it.isNotBlank() }
-            ?.let { runBatchInference(File(it), intent.getBooleanExtra("test_batch_model_file", false)) }
-            ?: intent.getStringExtra(testImageExtra)
+            ?.let { runBatchInference(File(it)) }
+            ?: intent?.getStringExtra(testImageExtra)
             ?.takeIf { it.isNotBlank() }
             ?.let { classifyCapturedFile(File(it), keepFile = true) }
     }
 
-    private fun runBatchInference(manifestFile: File, modelSpecificFile: Boolean) {
+    private fun runBatchInference(manifestFile: File) {
         if (isCaptureOrInferenceRunning || !manifestFile.isFile) return
-        val model = selectedModel
         val entries = manifestFile.readLines()
             .mapNotNull { line ->
                 val fields = line.split('\t', limit = 2)
                 val expectedLabel = fields.firstOrNull()?.removePrefix("\uFEFF")
-                if (fields.size == 2 && expectedLabel != null && expectedLabel in expectedModelLabels && File(fields[1]).isFile) {
+                if (fields.size == 2 && expectedLabel != null && expectedLabel in modelSpec.classNames && File(fields[1]).isFile) {
                     BatchEntry(expectedLabel, File(fields[1]))
                 } else {
                     null
@@ -376,33 +339,24 @@ class MainActivity : AppCompatActivity() {
             }
         if (entries.isEmpty()) return
 
-        stopContinuousCapture()
         isCaptureOrInferenceRunning = true
-        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         showInferenceProgress(true)
         setStatus("Đang kiểm tra 0/${entries.size} ảnh")
         lifecycleScope.launch {
-            try {
-                val correct = withContext(Dispatchers.Default) {
-                    val outputName = if (model == InferenceModel.MANGO_MAMBA && !modelSpecificFile) {
-                        "vn_mangoleaf_batch_results.csv"
-                    } else {
-                        "vn_mangoleaf_${model.name.lowercase(Locale.ROOT)}_results.csv"
-                    }
-                    val outputDir = requireNotNull(getExternalFilesDir(null))
-                    val outputFile = File(outputDir, outputName)
-                    val temporaryFile = File(outputDir, "$outputName.tmp")
-                    repeat(10) { index ->
-                        ensureActive()
-                        classifyFile(entries[index % entries.size].file, model, includeCam = false)
-                    }
-                    var matches = 0
-                    temporaryFile.bufferedWriter().use { writer ->
-                        writer.appendLine("expected,predicted,confidence,latency_ms,file_name")
-                        entries.forEachIndexed { index, entry ->
-                            ensureActive()
-                            val prediction = classifyFile(entry.file, model, includeCam = false).prediction
-                            if (prediction.modelLabel == entry.expectedLabel) matches++
+            val summary = withContext(Dispatchers.Default) {
+                val outputFile = File(getExternalFilesDir(null), "vn_mangoleaf_batch_results.csv")
+                val correctByClass = mutableMapOf<String, Int>()
+                val countByClass = mutableMapOf<String, Int>()
+                outputFile.bufferedWriter().use { writer ->
+                    writer.appendLine("expected,predicted,confidence,latency_ms,file_name")
+                    entries.forEachIndexed { index, entry ->
+                        val captured = classifyFile(entry.file)
+                        try {
+                            val prediction = captured.prediction
+                            countByClass[entry.expectedLabel] = (countByClass[entry.expectedLabel] ?: 0) + 1
+                            if (prediction.modelLabel == entry.expectedLabel) {
+                                correctByClass[entry.expectedLabel] = (correctByClass[entry.expectedLabel] ?: 0) + 1
+                            }
                             writer.appendLine(
                                 listOf(
                                     entry.expectedLabel,
@@ -412,26 +366,21 @@ class MainActivity : AppCompatActivity() {
                                     entry.file.name
                                 ).joinToString(",")
                             )
-                            if ((index + 1) % 25 == 0 && index + 1 < entries.size) {
-                                withContext(Dispatchers.Main) { setStatus("Đang kiểm tra ${index + 1}/${entries.size} ảnh") }
-                            }
+                        } finally {
+                            captured.previewBitmap.recycle()
+                            captured.camBitmap.recycle()
+                        }
+                        if ((index + 1) % 25 == 0 && index + 1 < entries.size) {
+                            runOnUiThread { setStatus("Đang kiểm tra ${index + 1}/${entries.size} ảnh") }
                         }
                     }
-                    check(temporaryFile.renameTo(outputFile)) { "Không lưu được kết quả kiểm tra" }
-                    Log.i("MangoBenchmark", "model=${model.name} samples=${entries.size} correct=$matches file=${outputFile.path}")
-                    matches
                 }
-                setStatus("Đã kiểm tra ${entries.size} ảnh, đúng $correct/${entries.size}. CSV đã lưu.")
-            } catch (cancelled: CancellationException) {
-                throw cancelled
-            } catch (error: Exception) {
-                Log.e("MangoBenchmark", "Batch inference failed for ${model.name}", error)
-                setStatus(getString(R.string.inference_failed))
-            } finally {
-                isCaptureOrInferenceRunning = false
-                window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-                showInferenceProgress(false)
+                BatchSummary(outputFile, countByClass, correctByClass)
             }
+            isCaptureOrInferenceRunning = false
+            showInferenceProgress(false)
+            val correct = summary.correctByClass.values.sum()
+            setStatus("Đã kiểm tra ${entries.size} ảnh, đúng $correct/${entries.size}. CSV đã lưu trong thư mục app.")
         }
     }
 
@@ -442,29 +391,32 @@ class MainActivity : AppCompatActivity() {
         }
         isCaptureOrInferenceRunning = true
         showInferenceProgress(true)
-        val model = selectedModel
         lifecycleScope.launch {
             val result = withContext(Dispatchers.Default) {
-                runCatching { classifyFile(file, model) }
+                runCatching { classifyFile(file) }
             }
             isCaptureOrInferenceRunning = false
             showInferenceProgress(false)
             result.onSuccess { captured ->
                 showPrediction(captured)
                 if (!continuousCaptureEnabled) setStatus(getString(R.string.camera_ready))
-            }.onFailure { error ->
-                Log.e("MangoInference", "Inference failed for ${model.name}", error)
-                setStatus(getString(R.string.inference_failed))
+            }.onFailure {
+                setStatus(getString(R.string.camera_unavailable))
             }
             if (!keepFile) file.delete()
         }
     }
 
-    private fun classifyFile(file: File, model: InferenceModel, includeCam: Boolean = true): CapturedPrediction {
-        val runtime = getModelRuntime(model)
+    private fun classifyFile(file: File): CapturedPrediction {
         val source = decodeBitmapWithOrientation(file)
         try {
-            return classifyPreparedInput(bitmapToInput(source, runtime.spec), source, model, runtime, includeCam)
+            val prepared = bitmapToInput(source)
+            return try {
+                classifyPreparedInput(prepared)
+            } catch (error: Throwable) {
+                prepared.croppedBitmap.recycle()
+                throw error
+            }
         } finally {
             source.recycle()
         }
@@ -491,94 +443,54 @@ class MainActivity : AppCompatActivity() {
             .also { original.recycle() }
     }
 
-    private fun classifyPreparedInput(
-        prepared: PreparedInput,
-        source: Bitmap,
-        model: InferenceModel,
-        runtime: ModelRuntime,
-        includeCam: Boolean
-    ): CapturedPrediction {
-        val spec = runtime.spec
+    private fun classifyPreparedInput(prepared: PreparedInput): CapturedPrediction {
         val env = OrtEnvironment.getEnvironment()
+        val session = getInferenceSession(env)
         OnnxTensor.createTensor(
             env,
             FloatBuffer.wrap(prepared.tensorData),
-            longArrayOf(1, 3, spec.imageSize.toLong(), spec.imageSize.toLong())
+            longArrayOf(1, 3, modelSpec.imageSize.toLong(), modelSpec.imageSize.toLong())
         ).use { tensor ->
             val startedAt = System.nanoTime()
-            runtime.session.run(mapOf(spec.inputName to tensor)).use { result ->
+            session.run(mapOf(modelSpec.inputName to tensor)).use { result ->
                 val latencyMs = (System.nanoTime() - startedAt) / 1_000_000.0
                 require(result.size() == 2) { "Model phải trả về logits và feature_map" }
                 val logits = readLogits(result[0].value)
-                require(logits.size == spec.classNames.size) { "Số lớp model không khớp manifest" }
+                val featureMap = readFeatureMap(result[1].value)
+                require(logits.size == modelSpec.classNames.size) { "Số lớp model không khớp manifest" }
                 val probabilities = softmax(logits)
-                val classIndex = probabilities.indices.maxByOrNull { probabilities[it] }!!
+                val ranking = probabilities.indices.sortedByDescending { probabilities[it] }
+                val classIndex = ranking.first()
                 val prediction = Prediction(
-                    modelLabel = spec.classNames[classIndex],
-                    confidence = probabilities[classIndex],
+                    modelLabel = modelSpec.classNames[classIndex],
+                    confidence = probabilities[ranking.first()],
                     latencyMs = latencyMs
                 )
-                val photo = if (includeCam) {
-                    val featureMap = readFeatureMap(result[1].value, spec)
-                    val heatmap = createCamHeatmap(featureMap, spec.classifierWeights[classIndex], spec)
-                    val scale = min(1f, 1600f / max(source.width, source.height))
-                    val preview = if (scale < 1f) {
-                        Bitmap.createScaledBitmap(
-                            source, (source.width * scale).roundToInt().coerceAtLeast(1),
-                            (source.height * scale).roundToInt().coerceAtLeast(1), true
-                        )
-                    } else {
-                        source.copy(Bitmap.Config.ARGB_8888, false)
-                    }
-                    CapturedPhoto(
-                        preview, heatmap, prepared.cropBounds,
-                        detailedInput = prepared.tensorData.takeIf { model.detailedCamAsset != null }
-                    )
-                } else null
-                return CapturedPrediction(model, prediction, photo)
+                return CapturedPrediction(
+                    prediction = prediction,
+                    previewBitmap = prepared.croppedBitmap,
+                    camBitmap = createCamOverlay(prepared.croppedBitmap, featureMap, classIndex)
+                )
             }
         }
     }
 
-    private fun getModelRuntime(model: InferenceModel): ModelRuntime =
-        synchronized(sessionLock) {
-            runtimes.getOrPut(model) {
-                ModelRuntime(loadModelSpec(model), openSession("${model.assetPrefix}.onnx"))
-            }
-        }
-
-    private fun openSession(assetName: String): OrtSession {
-        val modelBytes = assets.open(assetName).use { it.readBytes() }
-        return OrtSession.SessionOptions().use { options ->
-            options.setOptimizationLevel(OrtSession.SessionOptions.OptLevel.ALL_OPT)
-            OrtEnvironment.getEnvironment().createSession(modelBytes, options)
-        }
-    }
-
-    private fun detailedHeatmap(model: InferenceModel, image: FloatArray, classIndex: Int): Array<FloatArray> {
-        val asset = requireNotNull(model.detailedCamAsset)
-        val size = getModelRuntime(model).spec.imageSize.toLong()
-        val session = synchronized(sessionLock) { detailedCamSessions.getOrPut(model) { openSession(asset) } }
-        val env = OrtEnvironment.getEnvironment()
-        val target = FloatArray(expectedModelLabels.size).apply { this[classIndex] = 1f }
-        OnnxTensor.createTensor(env, FloatBuffer.wrap(image), longArrayOf(1, 3, size, size)).use { imageTensor ->
-            OnnxTensor.createTensor(env, FloatBuffer.wrap(target), longArrayOf(1, target.size.toLong())).use { targetTensor ->
-                session.run(mapOf("image" to imageTensor, "target" to targetTensor)).use { result ->
-                    val batch = result[0].value as? Array<*> ?: error("Bản đồ CAM không hợp lệ")
-                    val rows = batch.singleOrNull() as? Array<*> ?: error("Thiếu dữ liệu bản đồ CAM")
-                    return Array(rows.size) { index ->
-                        rows[index] as? FloatArray ?: error("Hàng dữ liệu CAM không hợp lệ")
-                    }
+    private fun getInferenceSession(env: OrtEnvironment): OrtSession {
+        return sharedInferenceSession ?: synchronized(sessionLock) {
+            sharedInferenceSession ?: run {
+                val modelBytes = assets.open(modelAssetName).use { it.readBytes() }
+                val options = OrtSession.SessionOptions().apply {
+                    setOptimizationLevel(OrtSession.SessionOptions.OptLevel.ALL_OPT)
                 }
+                env.createSession(modelBytes, options).also { sharedInferenceSession = it }
             }
         }
     }
 
-    private fun loadModelSpec(model: InferenceModel): ModelSpec {
-        val root = JSONObject(assets.open("${model.assetPrefix}_manifest.json").bufferedReader().use { it.readText() })
+    private fun loadModelSpec(): ModelSpec {
+        val root = JSONObject(assets.open(manifestAssetName).bufferedReader().use { it.readText() })
         val input = root.getJSONObject("input")
         val shape = input.getJSONArray("shape")
-        val featureShape = root.getJSONObject("outputs").getJSONObject("feature_map").getJSONArray("shape")
         val classNames = root.getJSONArray("class_names").let { array ->
             List(array.length()) { index -> array.getString(index) }
         }
@@ -588,49 +500,39 @@ class MainActivity : AppCompatActivity() {
                 rows.getJSONArray(row).let { values -> FloatArray(values.length()) { values.getDouble(it).toFloat() } }
             }
         }
-        require(weights.size == classNames.size && weights.all { it.size == featureShape.getInt(1) })
-        val mean = input.getJSONArray("mean")
-        val std = input.getJSONArray("std")
         return ModelSpec(
             inputName = input.getString("name"),
             imageSize = shape.getInt(2),
             resizeShortSide = input.getInt("resize_shorter_side"),
             classNames = classNames,
-            classifierWeights = weights,
-            featureHeight = featureShape.getInt(2),
-            featureWidth = featureShape.getInt(3),
-            means = FloatArray(3) { mean.getDouble(it).toFloat() },
-            stds = FloatArray(3) { std.getDouble(it).toFloat() }
+            classifierWeights = weights
         )
     }
 
-    private fun bitmapToInput(bitmap: Bitmap, spec: ModelSpec): PreparedInput {
-        val scale = spec.resizeShortSide.toFloat() / min(bitmap.width, bitmap.height)
+    private fun bitmapToInput(bitmap: Bitmap): PreparedInput {
+        val scale = modelSpec.resizeShortSide.toFloat() / min(bitmap.width, bitmap.height)
         val resizedWidth = (bitmap.width * scale).roundToLong().toInt()
         val resizedHeight = (bitmap.height * scale).roundToLong().toInt()
         val resized = Bitmap.createScaledBitmap(bitmap, resizedWidth, resizedHeight, true)
-        val size = spec.imageSize
-        val left = (resizedWidth - size) / 2
-        val top = (resizedHeight - size) / 2
-        val plane = size * size
-        val pixels = IntArray(plane)
-        try {
-            resized.getPixels(pixels, 0, size, left, top, size, size)
-        } finally {
-            if (resized !== bitmap) resized.recycle()
+        val left = (resizedWidth - modelSpec.imageSize) / 2
+        val top = (resizedHeight - modelSpec.imageSize) / 2
+        val cropped = Bitmap.createBitmap(resized, left, top, modelSpec.imageSize, modelSpec.imageSize)
+        val tensor = FloatArray(3 * modelSpec.imageSize * modelSpec.imageSize)
+        val means = floatArrayOf(0.485f, 0.456f, 0.406f)
+        val stds = floatArrayOf(0.229f, 0.224f, 0.225f)
+        for (y in 0 until modelSpec.imageSize) {
+            for (x in 0 until modelSpec.imageSize) {
+                val color = cropped.getPixel(x, y)
+                val offset = y * modelSpec.imageSize + x
+                tensor[offset] = ((android.graphics.Color.red(color) / 255f) - means[0]) / stds[0]
+                tensor[modelSpec.imageSize * modelSpec.imageSize + offset] =
+                    ((android.graphics.Color.green(color) / 255f) - means[1]) / stds[1]
+                tensor[2 * modelSpec.imageSize * modelSpec.imageSize + offset] =
+                    ((android.graphics.Color.blue(color) / 255f) - means[2]) / stds[2]
+            }
         }
-        val tensor = FloatArray(3 * plane)
-        for (index in pixels.indices) {
-            val color = pixels[index]
-            tensor[index] = (Color.red(color) / 255f - spec.means[0]) / spec.stds[0]
-            tensor[plane + index] = (Color.green(color) / 255f - spec.means[1]) / spec.stds[1]
-            tensor[2 * plane + index] = (Color.blue(color) / 255f - spec.means[2]) / spec.stds[2]
-        }
-        val cropBounds = RectF(
-            left.toFloat() / resizedWidth, top.toFloat() / resizedHeight,
-            (left + size).toFloat() / resizedWidth, (top + size).toFloat() / resizedHeight
-        )
-        return PreparedInput(tensor, cropBounds)
+        resized.recycle()
+        return PreparedInput(tensor, cropped)
     }
 
     private fun readLogits(value: Any): FloatArray = when (value) {
@@ -639,47 +541,46 @@ class MainActivity : AppCompatActivity() {
         else -> error("Logits model không hỗ trợ")
     }
 
-    private fun readFeatureMap(value: Any, spec: ModelSpec): Array<Array<FloatArray>> {
+    private fun readFeatureMap(value: Any): Array<Array<FloatArray>> {
         val batch = value as? Array<*> ?: error("Feature map model không hợp lệ")
         val channels = batch.firstOrNull() as? Array<*> ?: error("Feature map thiếu batch")
-        require(channels.size == spec.classifierWeights[0].size) { "Số kênh không khớp manifest" }
+        require(channels.size == 384) { "Feature map phải có 384 kênh" }
         return Array(channels.size) { channel ->
             val rows = channels[channel] as? Array<*> ?: error("Feature map thiếu hàng")
-            require(rows.size == spec.featureHeight) { "Số hàng không khớp manifest" }
+            require(rows.size == 10) { "Feature map phải có 10 hàng" }
             Array(rows.size) { row ->
                 val values = rows[row] as? FloatArray ?: error("Feature map thiếu giá trị")
-                require(values.size == spec.featureWidth) { "Số cột không khớp manifest" }
+                require(values.size == 10) { "Feature map phải có 10 cột" }
                 values
             }
         }
     }
 
-    private fun createCamHeatmap(
+    private fun createCamOverlay(
+        croppedBitmap: Bitmap,
         featureMap: Array<Array<FloatArray>>,
-        weights: FloatArray,
-        spec: ModelSpec
+        classIndex: Int
     ): Bitmap {
-        val height = spec.featureHeight
-        val width = spec.featureWidth
-        val cam = FloatArray(height * width)
+        val weights = modelSpec.classifierWeights[classIndex]
+        require(weights.size == featureMap.size) { "Trọng số CAM không khớp feature map" }
+        val cam = FloatArray(100)
         for (channel in featureMap.indices) {
-            for (y in 0 until height) for (x in 0 until width) {
-                cam[y * width + x] += featureMap[channel][y][x] * weights[channel]
+            for (y in 0 until 10) for (x in 0 until 10) {
+                cam[y * 10 + x] += featureMap[channel][y][x] * weights[channel]
             }
         }
-        return colorHeatmap(cam, width, height)
-    }
-
-    private fun colorHeatmap(cam: FloatArray, width: Int, height: Int): Bitmap {
         val maximum = cam.maxOrNull()?.coerceAtLeast(0f) ?: 0f
-        val heatmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-        for (y in 0 until height) for (x in 0 until width) {
-            val value = if (maximum > 0f) max(0f, cam[y * width + x]) / maximum else 0f
+        val heatmap = Bitmap.createBitmap(10, 10, Bitmap.Config.ARGB_8888)
+        for (y in 0 until 10) for (x in 0 until 10) {
+            val value = if (maximum > 0f) max(0f, cam[y * 10 + x]) / maximum else 0f
             val red = (255 * value).toInt()
             val green = (255 * (1f - kotlin.math.abs(2f * value - 1f))).toInt()
             heatmap.setPixel(x, y, Color.argb((150 * value).toInt(), red, green, 0))
         }
-        return heatmap
+        val overlay = croppedBitmap.copy(Bitmap.Config.ARGB_8888, true)
+        Canvas(overlay).drawBitmap(heatmap, null, android.graphics.Rect(0, 0, overlay.width, overlay.height), Paint(Paint.FILTER_BITMAP_FLAG))
+        heatmap.recycle()
+        return overlay
     }
 
     private fun softmax(logits: FloatArray): FloatArray {
@@ -690,11 +591,14 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun showPrediction(captured: CapturedPrediction) {
-        val photo = requireNotNull(captured.photo)
-        discardCapturedPhoto()
+        latestCaptured?.let { previous ->
+            if (previous.previewBitmap !== captured.previewBitmap) previous.previewBitmap.recycle()
+            if (previous.camBitmap !== captured.camBitmap) previous.camBitmap.recycle()
+        }
         latestPrediction = captured.prediction
         latestCaptured = captured
-        resultImage.setImageBitmap(photo.bitmap)
+        isCamVisible = false
+        resultImage.setImageBitmap(captured.previewBitmap)
         resultImage.visibility = View.VISIBLE
         resultPlaceholderIcon.visibility = View.GONE
         resultName.text = displayName(captured.prediction.modelLabel)
@@ -703,106 +607,15 @@ class MainActivity : AppCompatActivity() {
         resultMessage.text = confidenceMessage(captured.prediction.confidence)
         informationButton.isEnabled = true
         camToggleButton.isEnabled = true
+        camToggleButton.text = getString(R.string.show_cam)
     }
 
-    private fun discardCapturedPhoto() {
-        camDialog?.dismiss()
-        resultImage.setImageDrawable(null)
-        latestCaptured?.photo?.let { photo ->
-            photo.bitmap.recycle()
-            photo.heatmap.recycle()
-        }
-        latestCaptured = null
-    }
-
-    private fun clearPrediction() {
-        discardCapturedPhoto()
-        latestPrediction = null
-        resultImage.visibility = View.GONE
-        resultPlaceholderIcon.visibility = View.VISIBLE
-        resultName.setText(R.string.result_empty)
-        resultConfidence.visibility = View.GONE
-        resultMessage.text = ""
-        informationButton.isEnabled = false
-        camToggleButton.isEnabled = false
-    }
-
-    private fun overlayCam(photo: CapturedPhoto, heatmap: Bitmap): Bitmap {
-        val overlay = photo.bitmap.copy(Bitmap.Config.ARGB_8888, true)
-        val crop = photo.cropBounds
-        val target = RectF(
-            crop.left * overlay.width, crop.top * overlay.height,
-            crop.right * overlay.width, crop.bottom * overlay.height
-        )
-        Canvas(overlay).drawBitmap(heatmap, null, target, Paint(Paint.FILTER_BITMAP_FLAG))
-        return overlay
-    }
-
-    private fun showCamDialog() {
-        if (camDialog != null) return
+    private fun toggleCam() {
         val captured = latestCaptured ?: return
-        val photo = captured.photo ?: return
-        stopContinuousCapture()
-        var overlay = overlayCam(photo, photo.heatmap)
-        val dialog = Dialog(this)
-        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
-        dialog.setContentView(R.layout.dialog_cam)
-        dialog.setCanceledOnTouchOutside(true)
-        val title = dialog.findViewById<TextView>(R.id.camTitle)
-        val caption = dialog.findViewById<TextView>(R.id.camCaption)
-        title.text = getString(R.string.cam_title, getString(captured.model.label))
-        dialog.findViewById<MaterialButton>(R.id.closeCamButton).setOnClickListener { dialog.dismiss() }
-
-        val image = dialog.findViewById<ImageView>(R.id.camImage)
-        val content = findViewById<View>(android.R.id.content)
-        val density = resources.displayMetrics.density
-        val width = (content.width - (32 * density).roundToInt()).coerceAtMost((640 * density).roundToInt())
-        val maxHeight = (content.height * 0.62f).roundToInt().coerceAtLeast(1)
-        val imageWidth = (width - (32 * density).roundToInt()).coerceAtLeast(1)
-        val imageHeight = (imageWidth.toFloat() * overlay.height / overlay.width).roundToInt()
-        image.layoutParams = image.layoutParams.apply { height = imageHeight.coerceIn(1, maxHeight) }
-        image.setImageBitmap(overlay)
-        camDialog = dialog
-        dialog.show()
-        dialog.window?.apply {
-            setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
-            setDimAmount(0.6f)
-            setLayout(width, android.view.ViewGroup.LayoutParams.WRAP_CONTENT)
-        }
-
-        val detailJob = photo.detailedInput?.let { input ->
-            caption.setText(R.string.cam_refining)
-            lifecycleScope.launch {
-                try {
-                    val classIndex = expectedModelLabels.indexOf(captured.prediction.modelLabel)
-                    val rows = withContext(Dispatchers.Default) { detailedHeatmap(captured.model, input, classIndex) }
-                    if (camDialog !== dialog || !dialog.isShowing) return@launch
-                    val mapWidth = rows.first().size
-                    require(mapWidth > 0 && rows.all { row -> row.size == mapWidth && row.all(Float::isFinite) })
-                    val values = FloatArray(mapWidth * rows.size)
-                    rows.forEachIndexed { index, row -> row.copyInto(values, index * mapWidth) }
-                    val detailed = colorHeatmap(values, mapWidth, rows.size)
-                    val previous = overlay
-                    overlay = overlayCam(photo, detailed)
-                    detailed.recycle()
-                    image.setImageBitmap(overlay)
-                    previous.recycle()
-                    title.text = getString(R.string.layercam_title, getString(captured.model.label))
-                    caption.setText(R.string.cam_explanation)
-                } catch (cancelled: CancellationException) {
-                    throw cancelled
-                } catch (error: Exception) {
-                    Log.w("MangoCam", "Detailed CAM failed for ${captured.model.name}", error)
-                    caption.setText(R.string.cam_basic_available)
-                }
-            }
-        }
-        dialog.setOnDismissListener {
-            detailJob?.cancel()
-            image.setImageDrawable(null)
-            overlay.recycle()
-            if (camDialog === dialog) camDialog = null
-        }
+        isCamVisible = !isCamVisible
+        resultImage.setImageBitmap(if (isCamVisible) captured.camBitmap else captured.previewBitmap)
+        camToggleButton.text = getString(if (isCamVisible) R.string.hide_cam else R.string.show_cam)
+        resultMessage.text = if (isCamVisible) getString(R.string.cam_explanation) else confidenceMessage(captured.prediction.confidence)
     }
 
     private fun confidenceMessage(confidence: Float): String = when {
@@ -987,13 +800,6 @@ class MainActivity : AppCompatActivity() {
 
     private fun showInferenceProgress(show: Boolean) {
         inferenceProgress.visibility = if (show) View.VISIBLE else View.GONE
-        modelButton.isEnabled = !show
-        camToggleButton.isEnabled = !show && latestCaptured != null
-    }
-
-    private enum class InferenceModel(val label: Int, val assetPrefix: String, val detailedCamAsset: String? = null) {
-        MANGO_MAMBA(R.string.model_mango_mamba, "mango_mamba_v3_phase3_320_cam"),
-        MOBILENET_V2(R.string.model_mobilenet_v2, "mobilenet_v2_vn_224_cam", "mobilenet_v2_vn_224_layercam.onnx")
     }
 
     private data class Prediction(
@@ -1003,35 +809,28 @@ class MainActivity : AppCompatActivity() {
     )
 
     private data class CapturedPrediction(
-        val model: InferenceModel,
         val prediction: Prediction,
-        val photo: CapturedPhoto?
+        val previewBitmap: Bitmap,
+        val camBitmap: Bitmap
     )
 
-    private data class CapturedPhoto(
-        val bitmap: Bitmap,
-        val heatmap: Bitmap,
-        val cropBounds: RectF,
-        val detailedInput: FloatArray?
-    )
-
-    private data class PreparedInput(val tensorData: FloatArray, val cropBounds: RectF)
+    private data class PreparedInput(val tensorData: FloatArray, val croppedBitmap: Bitmap)
 
     private data class ModelSpec(
         val inputName: String,
         val imageSize: Int,
         val resizeShortSide: Int,
         val classNames: List<String>,
-        val classifierWeights: Array<FloatArray>,
-        val featureHeight: Int,
-        val featureWidth: Int,
-        val means: FloatArray,
-        val stds: FloatArray
+        val classifierWeights: Array<FloatArray>
     )
 
-    private data class ModelRuntime(val spec: ModelSpec, val session: OrtSession)
-
     private data class BatchEntry(val expectedLabel: String, val file: File)
+
+    private data class BatchSummary(
+        val outputFile: File,
+        val countByClass: Map<String, Int>,
+        val correctByClass: Map<String, Int>
+    )
 
     private data class FactCheckedDiseaseContent(
         val englishName: String,
