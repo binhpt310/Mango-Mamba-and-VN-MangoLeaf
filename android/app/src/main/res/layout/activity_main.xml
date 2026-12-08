@@ -5,246 +5,268 @@
     android:layout_height="match_parent"
     android:background="@color/mm_background">
 
-    <LinearLayout
+    <ScrollView
         android:id="@+id/cameraScreen"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:paddingHorizontal="20dp"
-        android:paddingBottom="16dp">
-
-        <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/topAppBar"
-            android:layout_width="match_parent"
-            android:layout_height="72dp"
-            app:title="@string/camera_title"
-            app:titleCentered="true"
-            app:titleTextAppearance="@style/TextAppearance.MangoMamba.ToolbarTitle"
-            app:titleTextColor="@color/mm_text" />
-
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:cardBackgroundColor="@color/mm_primary_container"
-            app:cardCornerRadius="14dp"
-            app:cardElevation="0dp"
-            app:strokeColor="@color/mm_primary_container">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center_vertical"
-                android:padding="12dp">
-
-                <ImageView
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_leaf" />
-
-                <TextView
-                    android:id="@+id/statusText"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:text="@string/camera_hint"
-                    android:textColor="@color/mm_text_secondary"
-                    android:textSize="16sp" />
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <com.google.android.material.progressindicator.LinearProgressIndicator
-            android:id="@+id/inferenceProgress"
-            android:layout_width="match_parent"
-            android:layout_height="4dp"
-            android:layout_marginTop="8dp"
-            android:visibility="gone"
-            app:indicatorColor="@color/mm_primary"
-            app:trackColor="@color/mm_primary_container" />
-
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginTop="12dp"
-            android:layout_weight="1"
-            app:cardCornerRadius="20dp"
-            app:cardElevation="0dp"
-            app:strokeColor="@color/mm_primary_container"
-            app:strokeWidth="1dp">
-
-            <androidx.camera.view.PreviewView
-                android:id="@+id/cameraPreview"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:background="@color/mm_surface_variant"
-                android:contentDescription="Khung xem trước camera"
-                app:implementationMode="compatible"
-                app:scaleType="fillCenter" />
-        </com.google.android.material.card.MaterialCardView>
-
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            app:cardBackgroundColor="@color/mm_surface"
-            app:cardCornerRadius="20dp"
-            app:cardElevation="1dp"
-            app:strokeColor="@color/mm_primary_container"
-            app:strokeWidth="1dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:padding="14dp">
-
-                <ImageView
-                    android:id="@+id/resultImage"
-                    android:layout_width="70dp"
-                    android:layout_height="70dp"
-                    android:contentDescription="Ảnh lá vừa chụp"
-                    android:scaleType="centerCrop"
-                    android:visibility="gone" />
-
-                <ImageView
-                    android:id="@+id/resultPlaceholderIcon"
-                    android:layout_width="52dp"
-                    android:layout_height="52dp"
-                    android:layout_gravity="center_vertical"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_leaf" />
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:text="@string/latest_result"
-                        android:textColor="@color/mm_text_secondary"
-                        android:textSize="14sp" />
-
-                    <TextView
-                        android:id="@+id/resultName"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:text="@string/result_empty"
-                        android:textColor="@color/mm_text"
-                        android:textSize="25sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/resultConfidence"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:textColor="@color/mm_primary"
-                        android:textSize="32sp"
-                        android:textStyle="bold"
-                        android:visibility="gone" />
-
-                    <TextView
-                        android:id="@+id/resultMessage"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:textColor="@color/mm_text_secondary"
-                        android:textSize="15sp" />
-                </LinearLayout>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/camToggleButton"
-            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="50dp"
-            android:layout_marginTop="8dp"
-            android:enabled="false"
-            android:text="@string/show_cam"
-            android:textAllCaps="false"
-            android:textColor="@color/mm_primary"
-            android:textSize="16sp"
-            app:cornerRadius="16dp"
-            app:strokeColor="@color/mm_primary" />
+        android:fillViewport="true">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp">
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingBottom="16dp">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/topAppBar"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                app:title="@string/camera_title"
+                app:titleCentered="true"
+                app:titleTextAppearance="@style/TextAppearance.MangoMamba.ToolbarTitle"
+                app:titleTextColor="@color/mm_text" />
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/captureButton"
-                android:layout_width="0dp"
-                android:layout_height="54dp"
-                android:layout_marginEnd="5dp"
-                android:layout_weight="1"
-                android:text="@string/capture_single"
-                android:textAllCaps="false"
-                android:textSize="17sp"
-                app:backgroundTint="@color/mm_primary"
-                app:cornerRadius="16dp"
-                app:icon="@drawable/ic_camera"
-                app:iconGravity="textStart" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/pickImageButton"
+                android:id="@+id/modelButton"
                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="54dp"
-                android:layout_marginStart="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:layout_marginBottom="8dp"
+                android:textAllCaps="false"
+                android:textColor="@color/mm_primary"
+                android:textSize="16sp"
+                app:cornerRadius="16dp"
+                app:icon="@drawable/ic_expand_more"
+                app:iconGravity="textEnd"
+                app:iconTint="@color/mm_primary"
+                app:strokeColor="@color/mm_primary" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/mm_primary_container"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/mm_primary_container">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:padding="12dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_leaf" />
+
+                    <TextView
+                        android:id="@+id/statusText"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:text="@string/camera_hint"
+                        android:textColor="@color/mm_text_secondary"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/inferenceProgress"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                app:indicatorColor="@color/mm_primary"
+                app:trackColor="@color/mm_primary_container" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="136dp"
+                android:layout_marginTop="12dp"
                 android:layout_weight="1"
-                android:text="@string/pick_image"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/mm_primary_container"
+                app:strokeWidth="1dp">
+
+                <androidx.camera.view.PreviewView
+                    android:id="@+id/cameraPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/mm_surface_variant"
+                    android:contentDescription="Khung xem trước camera"
+                    app:implementationMode="compatible"
+                    app:scaleType="fillCenter" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/mm_surface"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="1dp"
+                app:strokeColor="@color/mm_primary_container"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="14dp">
+
+                    <ImageView
+                        android:id="@+id/resultImage"
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:contentDescription="Ảnh lá vừa chụp"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/resultPlaceholderIcon"
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_leaf" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/latest_result"
+                            android:textColor="@color/mm_text_secondary"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/resultName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/result_empty"
+                            android:textColor="@color/mm_text"
+                            android:textSize="25sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/resultConfidence"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/mm_primary"
+                            android:textSize="32sp"
+                            android:textStyle="bold"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/resultMessage"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/mm_text_secondary"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/camToggleButton"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:enabled="false"
+                android:text="@string/show_cam"
+                android:textAllCaps="false"
+                android:textColor="@color/mm_primary"
+                android:textSize="16sp"
+                app:cornerRadius="16dp"
+                app:strokeColor="@color/mm_primary" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/captureButton"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:text="@string/capture_single"
+                    android:textAllCaps="false"
+                    android:textSize="17sp"
+                    app:backgroundTint="@color/mm_primary"
+                    app:cornerRadius="16dp"
+                    app:icon="@drawable/ic_camera"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pickImageButton"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_weight="1"
+                    android:text="@string/pick_image"
+                    android:textAllCaps="false"
+                    android:textColor="@color/mm_primary"
+                    android:textSize="17sp"
+                    app:cornerRadius="16dp"
+                    app:icon="@drawable/ic_photo_library"
+                    app:iconGravity="textStart"
+                    app:iconTint="@color/mm_primary"
+                    app:strokeColor="@color/mm_primary" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/continuousButton"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/capture_continuous"
                 android:textAllCaps="false"
                 android:textColor="@color/mm_primary"
                 android:textSize="17sp"
                 app:cornerRadius="16dp"
-                app:icon="@drawable/ic_photo_library"
+                app:icon="@drawable/ic_timer"
                 app:iconGravity="textStart"
                 app:iconTint="@color/mm_primary"
                 app:strokeColor="@color/mm_primary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/informationButton"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:enabled="false"
+                android:text="@string/view_information"
+                android:textAllCaps="false"
+                android:textColor="@color/mm_primary"
+                android:textSize="17sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/allDiseasesButton"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:text="@string/view_all_diseases"
+                android:textAllCaps="false"
+                android:textColor="@color/mm_primary"
+                android:textSize="17sp" />
         </LinearLayout>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/continuousButton"
-            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="50dp"
-            android:layout_marginTop="8dp"
-            android:text="@string/capture_continuous"
-            android:textAllCaps="false"
-            android:textColor="@color/mm_primary"
-            android:textSize="17sp"
-            app:cornerRadius="16dp"
-            app:icon="@drawable/ic_timer"
-            app:iconGravity="textStart"
-            app:iconTint="@color/mm_primary"
-            app:strokeColor="@color/mm_primary" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/informationButton"
-            style="@style/Widget.MaterialComponents.Button.TextButton"
-            android:layout_width="match_parent"
-            android:layout_height="46dp"
-            android:enabled="false"
-            android:text="@string/view_information"
-            android:textAllCaps="false"
-            android:textColor="@color/mm_primary"
-            android:textSize="17sp" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/allDiseasesButton"
-            style="@style/Widget.MaterialComponents.Button.TextButton"
-            android:layout_width="match_parent"
-            android:layout_height="46dp"
-            android:text="@string/view_all_diseases"
-            android:textAllCaps="false"
-            android:textColor="@color/mm_primary"
-            android:textSize="17sp" />
-    </LinearLayout>
+    </ScrollView>
 
     <LinearLayout
         android:id="@+id/informationScreen"

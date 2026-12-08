@@ -272,7 +272,7 @@ Các hình dưới mô tả từng checkpoint hoặc nhóm kết quả đã lưu
 
 ![Giao diện ứng dụng Android](docs/figures/thesis_fig_4_1_android_ui.png)
 
-Mã giao diện: [MainActivity.kt](android/app/src/main/java/com/mangomamba/benchmark/MainActivity.kt). Model và ánh xạ nhãn được mô tả trong [manifest runtime](android/app/src/main/assets/mango_mamba_v3_phase3_320_cam_manifest.json).
+App cho chọn MangoMamba 320 × 320 hoặc MobileNetV2 224 × 224. Nút **Hiển thị CAM** mở toàn bộ ảnh với lớp phủ CAM. Bản 0.5.1 tính thêm LayerCAM 14 × 14 cho MobileNetV2 khi mở popup. Chạm nền bên ngoài hoặc chọn **Đóng** để quay lại. [Mã giao diện](android/app/src/main/java/com/mangomamba/benchmark/MainActivity.kt)
 
 ### 8.2. Đường cong huấn luyện
 
@@ -351,6 +351,22 @@ python code/export_android_cam.py \
 ```
 
 Exporter tạo ONNX và manifest, kiểm tra ONNX/parity. Input `[1,3,320,320]`; output gồm logits `[1,7]` và feature map `[1,384,10,10]`. Chép cả hai file vào `android/app/src/main/assets/` dưới đúng tên asset đang dùng.
+
+Xuất MobileNetV2 từ checkpoint seed 2024, epoch 23, rồi chép ONNX và manifest vào cùng thư mục assets.
+
+```bash
+python code/export_mobilenet_v2_android.py \
+  --checkpoint experiments/06_mobilenet_v2_vn_mangoleaf_224/seed_2024/model_best_inference.pth \
+  --output runs/android/mobilenet_v2_vn_224_cam.onnx
+```
+
+Xuất thêm đồ thị LayerCAM từ cùng checkpoint và chép vào `android/app/src/main/assets/`.
+
+```bash
+python code/export_mobilenet_v2_layercam.py \
+  --checkpoint experiments/06_mobilenet_v2_vn_mangoleaf_224/seed_2024/model_best_inference.pth \
+  --output runs/android/mobilenet_v2_vn_224_layercam.onnx
+```
 
 Build cần JDK 17 và Android SDK platform 34:
 

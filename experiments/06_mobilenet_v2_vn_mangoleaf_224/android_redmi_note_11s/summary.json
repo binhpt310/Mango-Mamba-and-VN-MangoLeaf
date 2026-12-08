@@ -1,0 +1,67 @@
+{
+  "device": {
+    "name": "Redmi Note 11S",
+    "model": "2201117SG",
+    "soc": "MT6781",
+    "android": "13"
+  },
+  "app": {
+    "application_id": "com.mangomamba.benchmark",
+    "version": "0.5.0",
+    "runtime": "ONNX Runtime Android 1.19.2 CPU",
+    "apk_sha256": "799521b5c97970c92040c6f6f68e965bf9941fb3dccac08186296e7cdaf74cfa"
+  },
+  "dataset": "VN-MangoLeaf test split used for training evaluation, 100 images per class",
+  "dataset_split_manifest_sha256": "94fface1ca70bf1bd8107b28006e715f0c9e2b153c27fad5b77b459a73443474",
+  "mobilenet_v2_checkpoint": {
+    "seed": 2024,
+    "epoch": 23,
+    "sha256": "9d9dfad7f7be108a1337a8ee5e18b3e9935d0c02d803ca8f9c96ba0cba59a3f6"
+  },
+  "benchmark": {
+    "recorded_utc": "2026-12-08T16:26:06.306561+00:00",
+    "batch_size": 1,
+    "warmup_per_model": 10,
+    "run_order": [
+      "MobileNetV2",
+      "MangoMamba"
+    ],
+    "scope": "Synchronous OrtSession.run returning logits and feature map; excludes session initialization, decode, preprocess, and CAM rendering"
+  },
+  "results": [
+    {
+      "model": "MobileNetV2",
+      "input_size": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "test_images": 700,
+      "correct": 698,
+      "mean_ms_per_image": 83.27628571428572,
+      "median_ms_per_image": 86.365,
+      "p95_ms_per_image": 100.35,
+      "sample_sd_ms_per_image": 14.700980276544657,
+      "images_per_second": 12.008220484651778,
+      "raw_csv": "mobilenet_v2.csv"
+    },
+    {
+      "model": "MangoMamba",
+      "input_size": [
+        1,
+        3,
+        320,
+        320
+      ],
+      "test_images": 700,
+      "correct": 694,
+      "mean_ms_per_image": 1098.4276714285713,
+      "median_ms_per_image": 1037.415,
+      "p95_ms_per_image": 1505.66,
+      "sample_sd_ms_per_image": 286.19255072264485,
+      "images_per_second": 0.9103922142633568,
+      "raw_csv": "mango_mamba.csv"
+    }
+  ]
+}

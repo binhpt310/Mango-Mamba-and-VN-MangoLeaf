@@ -1,0 +1,136 @@
+{
+  "model": "MobileNetV2",
+  "dataset": "VN-MangoLeaf",
+  "pretrained_weights": "TorchVision MobileNet_V2_Weights.IMAGENET1K_V2",
+  "parameters": 2232839,
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "hardware": {
+    "ssh_alias": "asus",
+    "hostname": "gx10-e25f",
+    "gpu": "NVIDIA GB10",
+    "pytorch": "2.13.0+cu130",
+    "torchvision": "0.28.0+cu130",
+    "cuda": "13.0",
+    "cudnn": 92000,
+    "gpu_utilization_and_temperature_before": "0 %, 47",
+    "gpu_utilization_and_temperature_after": "51 %, 50"
+  },
+  "benchmark": {
+    "started_utc": "2026-12-08T15:38:57.553380+00:00",
+    "finished_utc": "2026-12-08T15:39:01.519790+00:00",
+    "input": "Synthetic FP32 NCHW tensor already resident on GPU, one image per forward",
+    "precision": "FP32, autocast disabled",
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": true,
+    "warmup_per_seed": 100,
+    "samples_per_seed": 500,
+    "timing": "CUDA events with synchronization per forward, one seed at a time",
+    "implementation": "scripts/measure_v3_strongest_checkpoint.py:benchmark",
+    "implementation_sha256": "ebfdcfaa065f29c1923c74bb04d64effd20cd65d2882e75806d7bb517b1a94c5"
+  },
+  "epoch_timing": {
+    "method": "Difference of original ASUS mtimes from args.yaml to model_last_inference.pth, divided by completed epochs",
+    "scope": "Estimates wall-clock training loop including validation and checkpoints during parallel training; excludes final test and plots"
+  },
+  "seed_results": [
+    {
+      "seed": 42,
+      "checkpoint": "results/mobilenet_v2_vn_224/seed_42/run-20261208-145850/model_best_inference.pth",
+      "checkpoint_sha256": "60cdd694fd6773a5943f293e1bee6a80f85b76cd5c48a938fa51c716b132cbee",
+      "training_results": "results/mobilenet_v2_vn_224/seed_42/run-20261208-145850/training_results.json",
+      "training_log": "results/mobilenet_v2_vn_224/seed_42/train.log",
+      "epochs_completed": 72,
+      "best_epoch": 52,
+      "start_file": "results/mobilenet_v2_vn_224/seed_42/run-20261208-145850/args.yaml",
+      "end_file": "results/mobilenet_v2_vn_224/seed_42/run-20261208-145850/model_last_inference.pth",
+      "start_mtime_unix_ns": 1796741930539041454,
+      "end_mtime_unix_ns": 1796743910454162749,
+      "training_loop_estimate_seconds": 1979.915121295,
+      "full_run_seconds": 1990.1058378219604,
+      "estimated_seconds_per_epoch": 27.498821129097223,
+      "mean_ms_per_image": 1.1452648980617524,
+      "median_ms_per_image": 1.1427040100097656,
+      "p95_ms_per_image": 1.1574944138526917,
+      "images_per_second": 873.1604379846106
+    },
+    {
+      "seed": 123,
+      "checkpoint": "results/mobilenet_v2_vn_224/seed_123/run-20261208-145850/model_best_inference.pth",
+      "checkpoint_sha256": "5b641b443a6262788f7b5e80cfb9123f94efb23c260f2f9488167dc4cc563545",
+      "training_results": "results/mobilenet_v2_vn_224/seed_123/run-20261208-145850/training_results.json",
+      "training_log": "results/mobilenet_v2_vn_224/seed_123/train.log",
+      "epochs_completed": 43,
+      "best_epoch": 23,
+      "start_file": "results/mobilenet_v2_vn_224/seed_123/run-20261208-145850/args.yaml",
+      "end_file": "results/mobilenet_v2_vn_224/seed_123/run-20261208-145850/model_last_inference.pth",
+      "start_mtime_unix_ns": 1796741930564182398,
+      "end_mtime_unix_ns": 1796743595731831607,
+      "training_loop_estimate_seconds": 1665.167649209,
+      "full_run_seconds": 1683.595029592514,
+      "estimated_seconds_per_epoch": 38.7248290513721,
+      "mean_ms_per_image": 1.151048894405365,
+      "median_ms_per_image": 1.1480799913406372,
+      "p95_ms_per_image": 1.1618688523769378,
+      "images_per_second": 868.772825255701
+    },
+    {
+      "seed": 2024,
+      "checkpoint": "results/mobilenet_v2_vn_224/seed_2024/run-20261208-145850/model_best_inference.pth",
+      "checkpoint_sha256": "9d9dfad7f7be108a1337a8ee5e18b3e9935d0c02d803ca8f9c96ba0cba59a3f6",
+      "training_results": "results/mobilenet_v2_vn_224/seed_2024/run-20261208-145850/training_results.json",
+      "training_log": "results/mobilenet_v2_vn_224/seed_2024/train.log",
+      "epochs_completed": 43,
+      "best_epoch": 23,
+      "start_file": "results/mobilenet_v2_vn_224/seed_2024/run-20261208-145850/args.yaml",
+      "end_file": "results/mobilenet_v2_vn_224/seed_2024/run-20261208-145850/model_last_inference.pth",
+      "start_mtime_unix_ns": 1796741930563852845,
+      "end_mtime_unix_ns": 1796743594689317978,
+      "training_loop_estimate_seconds": 1664.125465133,
+      "full_run_seconds": 1683.2577228546143,
+      "estimated_seconds_per_epoch": 38.70059221239535,
+      "mean_ms_per_image": 1.1503795199394227,
+      "median_ms_per_image": 1.1505599617958069,
+      "p95_ms_per_image": 1.1629136085510254,
+      "images_per_second": 869.2783404668562
+    },
+    {
+      "seed": 3333,
+      "checkpoint": "results/mobilenet_v2_vn_224/seed_3333/run-20261208-145850/model_best_inference.pth",
+      "checkpoint_sha256": "6eef1d7a503ee0f5cf9db05143b21613e3586526049481d284505201ec46dc82",
+      "training_results": "results/mobilenet_v2_vn_224/seed_3333/run-20261208-145850/training_results.json",
+      "training_log": "results/mobilenet_v2_vn_224/seed_3333/train.log",
+      "epochs_completed": 39,
+      "best_epoch": 19,
+      "start_file": "results/mobilenet_v2_vn_224/seed_3333/run-20261208-145850/args.yaml",
+      "end_file": "results/mobilenet_v2_vn_224/seed_3333/run-20261208-145850/model_last_inference.pth",
+      "start_mtime_unix_ns": 1796741930539041454,
+      "end_mtime_unix_ns": 1796743480994314002,
+      "training_loop_estimate_seconds": 1550.455272548,
+      "full_run_seconds": 1582.7397763729095,
+      "estimated_seconds_per_epoch": 39.75526339866667,
+      "mean_ms_per_image": 1.1559111702442169,
+      "median_ms_per_image": 1.1543520092964172,
+      "p95_ms_per_image": 1.1688656091690064,
+      "images_per_second": 865.1183808429877
+    }
+  ],
+  "aggregate": {
+    "mean_ms_per_image": {
+      "mean": 1.1506511206626893,
+      "sample_std": 0.004355513992255997
+    },
+    "images_per_second": {
+      "mean": 869.0824961375389,
+      "sample_std": 3.290292329108823
+    },
+    "estimated_seconds_per_epoch": {
+      "mean": 36.169876447882835,
+      "sample_std": 5.80156602465001
+    },
+    "pooled_estimated_seconds_per_epoch": 34.82062694510152
+  }
+}

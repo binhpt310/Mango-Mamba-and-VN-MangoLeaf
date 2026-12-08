@@ -1,0 +1,404 @@
+{
+  "checkpoint": {
+    "seed": 2024,
+    "epoch": 23
+  },
+  "app_version": "0.5.1",
+  "test": "Offline diagnostic on VN-MangoLeaf test images using the same ONNX graphs packaged on Android, with matching image size and crop policy.",
+  "samples": "Rows 5, 30, 53 and 74 in each of the sorted four test class folders.",
+  "classes": [
+    "Anthracnose",
+    "Gall_Midge",
+    "Powdery_Mildew",
+    "Red_Rust"
+  ],
+  "annotations": "Approximate rectangular regions around visible lesion clusters, manually selected before inspecting the new maps for these samples. Two ambiguous images were excluded from the peak check.",
+  "annotation_coordinates": "x1,y1,x2,y2 in the 224x224 model input crop",
+  "full_segmentation_masks": false,
+  "coarse_peak_hits": 9,
+  "refined_peak_hits": 11,
+  "annotated_correctly_classified_samples": 14,
+  "mobile_validation": "Both model choices and popup dismissal exercised on a Redmi Note 11S. Detailed LayerCAM confirmed on gall midge, powdery mildew and red rust.",
+  "samples_data": [
+    {
+      "name": "000005_Anthracnose_76.jpg",
+      "true": "Anthracnose",
+      "predicted": "Anthracnose",
+      "coarse_area_above_0_5": 0.20786830357142858,
+      "refined_area_above_0_5": 0.023317920918367346
+    },
+    {
+      "name": "000030_Anthracnose_540_crop_26.jpg",
+      "true": "Anthracnose",
+      "predicted": "Anthracnose",
+      "coarse_area_above_0_5": 0.1732501594387755,
+      "refined_area_above_0_5": 0.028659119897959183,
+      "annotated_boxes_xyxy": [
+        [
+          120,
+          103,
+          143,
+          129
+        ],
+        [
+          67,
+          108,
+          95,
+          139
+        ]
+      ],
+      "coarse_peak_in_boxes": false,
+      "refined_peak_in_boxes": false
+    },
+    {
+      "name": "000053_Anthracnose_375.jpg",
+      "true": "Anthracnose",
+      "predicted": "Anthracnose",
+      "coarse_area_above_0_5": 0.20649314413265307,
+      "refined_area_above_0_5": 0.015664859693877552,
+      "annotated_boxes_xyxy": [
+        [
+          66,
+          118,
+          90,
+          140
+        ],
+        [
+          104,
+          43,
+          147,
+          104
+        ],
+        [
+          151,
+          39,
+          203,
+          124
+        ]
+      ],
+      "coarse_peak_in_boxes": false,
+      "refined_peak_in_boxes": false
+    },
+    {
+      "name": "000074_Anthracnose_271_crop_129.jpg",
+      "true": "Anthracnose",
+      "predicted": "Anthracnose",
+      "coarse_area_above_0_5": 0.18799824617346939,
+      "refined_area_above_0_5": 0.01638233418367347
+    },
+    {
+      "name": "000005_Gall_Midge_379.jpg",
+      "true": "Gall_Midge",
+      "predicted": "Gall_Midge",
+      "coarse_area_above_0_5": 0.24346301020408162,
+      "refined_area_above_0_5": 0.043666294642857144,
+      "annotated_boxes_xyxy": [
+        [
+          42,
+          3,
+          101,
+          111
+        ],
+        [
+          31,
+          101,
+          110,
+          222
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": false
+    },
+    {
+      "name": "000030_Gall_Midge_804.jpg",
+      "true": "Gall_Midge",
+      "predicted": "Gall_Midge",
+      "coarse_area_above_0_5": 0.17954799107142858,
+      "refined_area_above_0_5": 0.030153858418367346,
+      "annotated_boxes_xyxy": [
+        [
+          2,
+          99,
+          222,
+          134
+        ],
+        [
+          1,
+          145,
+          210,
+          189
+        ]
+      ],
+      "coarse_peak_in_boxes": false,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000053_Gall_Midge_886.jpg",
+      "true": "Gall_Midge",
+      "predicted": "Gall_Midge",
+      "coarse_area_above_0_5": 0.22706074617346939,
+      "refined_area_above_0_5": 0.004544005102040816,
+      "annotated_boxes_xyxy": [
+        [
+          10,
+          66,
+          140,
+          120
+        ],
+        [
+          5,
+          131,
+          132,
+          172
+        ],
+        [
+          148,
+          96,
+          223,
+          166
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000074_Gall_Midge_493.jpg",
+      "true": "Gall_Midge",
+      "predicted": "Gall_Midge",
+      "coarse_area_above_0_5": 0.17717633928571427,
+      "refined_area_above_0_5": 0.02507174744897959,
+      "annotated_boxes_xyxy": [
+        [
+          0,
+          91,
+          32,
+          126
+        ],
+        [
+          70,
+          111,
+          220,
+          166
+        ],
+        [
+          119,
+          60,
+          221,
+          115
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000005_Powdery_Mildew_55.jpg",
+      "true": "Powdery_Mildew",
+      "predicted": "Powdery_Mildew",
+      "coarse_area_above_0_5": 0.20852598852040816,
+      "refined_area_above_0_5": 0.02277981505102041,
+      "annotated_boxes_xyxy": [
+        [
+          96,
+          56,
+          223,
+          175
+        ],
+        [
+          41,
+          111,
+          126,
+          199
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000030_Powdery_Mildew_46.jpg",
+      "true": "Powdery_Mildew",
+      "predicted": "Powdery_Mildew",
+      "coarse_area_above_0_5": 0.2126514668367347,
+      "refined_area_above_0_5": 0.031548947704081634,
+      "annotated_boxes_xyxy": [
+        [
+          88,
+          41,
+          223,
+          111
+        ],
+        [
+          3,
+          42,
+          61,
+          195
+        ]
+      ],
+      "coarse_peak_in_boxes": false,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000053_Powdery_Mildew_92_blur_213.jpg",
+      "true": "Powdery_Mildew",
+      "predicted": "Powdery_Mildew",
+      "coarse_area_above_0_5": 0.4236686862244898,
+      "refined_area_above_0_5": 0.009068080357142858,
+      "annotated_boxes_xyxy": [
+        [
+          13,
+          43,
+          199,
+          176
+        ],
+        [
+          8,
+          144,
+          151,
+          214
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000074_Powdery_Mildew_336.jpg",
+      "true": "Powdery_Mildew",
+      "predicted": "Powdery_Mildew",
+      "coarse_area_above_0_5": 0.30078125,
+      "refined_area_above_0_5": 0.026745854591836735,
+      "annotated_boxes_xyxy": [
+        [
+          74,
+          17,
+          223,
+          125
+        ],
+        [
+          0,
+          121,
+          112,
+          187
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000005_Red_Rust_352.jpg",
+      "true": "Red_Rust",
+      "predicted": "Red_Rust",
+      "coarse_area_above_0_5": 0.22010522959183673,
+      "refined_area_above_0_5": 0.02586894132653061,
+      "annotated_boxes_xyxy": [
+        [
+          85,
+          1,
+          115,
+          128
+        ],
+        [
+          96,
+          127,
+          131,
+          214
+        ],
+        [
+          64,
+          80,
+          90,
+          133
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000030_Red_Rust_645.jpg",
+      "true": "Red_Rust",
+      "predicted": "Red_Rust",
+      "coarse_area_above_0_5": 0.19893973214285715,
+      "refined_area_above_0_5": 0.0126953125,
+      "annotated_boxes_xyxy": [
+        [
+          104,
+          79,
+          222,
+          140
+        ],
+        [
+          14,
+          84,
+          89,
+          138
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000053_Red_Rust_547_rotate_132.jpg",
+      "true": "Red_Rust",
+      "predicted": "Red_Rust",
+      "coarse_area_above_0_5": 0.16346460459183673,
+      "refined_area_above_0_5": 0.037966358418367346,
+      "annotated_boxes_xyxy": [
+        [
+          143,
+          129,
+          176,
+          172
+        ],
+        [
+          113,
+          158,
+          147,
+          188
+        ],
+        [
+          170,
+          165,
+          200,
+          197
+        ],
+        [
+          119,
+          55,
+          153,
+          112
+        ]
+      ],
+      "coarse_peak_in_boxes": false,
+      "refined_peak_in_boxes": true
+    },
+    {
+      "name": "000074_Red_Rust_560_rotate_76.jpg",
+      "true": "Red_Rust",
+      "predicted": "Red_Rust",
+      "coarse_area_above_0_5": 0.21456473214285715,
+      "refined_area_above_0_5": 0.01823580994897959,
+      "annotated_boxes_xyxy": [
+        [
+          99,
+          32,
+          135,
+          221
+        ],
+        [
+          120,
+          72,
+          155,
+          99
+        ]
+      ],
+      "coarse_peak_in_boxes": true,
+      "refined_peak_in_boxes": true
+    }
+  ],
+  "apk_sha256": "14a4bef1369e12846ce667fa481d9aad7246fee11717191ea0276485a332c248",
+  "layercam_onnx_sha256": "ef8cc9142c64a33f36c53d4f990db76e1d051467fce9e72cd4bb6108afd27879",
+  "mango_mamba_trial": {
+    "coarse_peak_hits": 9,
+    "layercam_peak_hits": 9,
+    "annotated_samples": 14,
+    "included_in_app": false
+  }
+}
