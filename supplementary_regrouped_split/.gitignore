@@ -1,0 +1,4 @@
+# Trọng số không đưa lên Git; SHA-256 nằm ở results/checkpoints_sha256.txt
+*.pth
+*.pth.tar
+summary/READY

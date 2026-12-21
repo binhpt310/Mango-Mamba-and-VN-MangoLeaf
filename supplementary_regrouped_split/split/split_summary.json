@@ -1,0 +1,166 @@
+{
+  "classes": {
+    "Anthracnose": {
+      "originals": 700,
+      "groups": 700,
+      "group_size_histogram": {
+        "1": 700
+      },
+      "near_dup_pairs_used": 0,
+      "sha256_duplicate_original_files": 0
+    },
+    "Dieback": {
+      "originals": 700,
+      "groups": 664,
+      "group_size_histogram": {
+        "1": 646,
+        "2": 7,
+        "3": 4,
+        "4": 7
+      },
+      "near_dup_pairs_used": 0,
+      "sha256_duplicate_original_files": 36
+    },
+    "Gall_Midge": {
+      "originals": 700,
+      "groups": 700,
+      "group_size_histogram": {
+        "1": 700
+      },
+      "near_dup_pairs_used": 0,
+      "sha256_duplicate_original_files": 0
+    },
+    "Healthy": {
+      "originals": 700,
+      "groups": 682,
+      "group_size_histogram": {
+        "1": 681,
+        "19": 1
+      },
+      "near_dup_pairs_used": 19,
+      "sha256_duplicate_original_files": 0
+    },
+    "Powdery_Mildew": {
+      "originals": 700,
+      "groups": 685,
+      "group_size_histogram": {
+        "1": 671,
+        "2": 13,
+        "3": 1
+      },
+      "near_dup_pairs_used": 16,
+      "sha256_duplicate_original_files": 0
+    },
+    "Red_Rust": {
+      "originals": 700,
+      "groups": 700,
+      "group_size_histogram": {
+        "1": 700
+      },
+      "near_dup_pairs_used": 0,
+      "sha256_duplicate_original_files": 0
+    },
+    "Sooty_Mold": {
+      "originals": 700,
+      "groups": 700,
+      "group_size_histogram": {
+        "1": 700
+      },
+      "near_dup_pairs_used": 0,
+      "sha256_duplicate_original_files": 0
+    }
+  },
+  "created_utc": "2026-12-20T08:12:11.632404+00:00",
+  "seed": 42,
+  "near_dup_inlier_threshold": 100,
+  "script_sha256": "97cfaab491e0f5d94b39b9afd6279da61e0a0b61248b6060371c3f5f55a18ad8",
+  "counts": {
+    "train": {
+      "Anthracnose": {
+        "original": 560,
+        "augmented": 161
+      },
+      "Dieback": {
+        "original": 560,
+        "augmented": 189
+      },
+      "Gall_Midge": {
+        "original": 560
+      },
+      "Healthy": {
+        "original": 560,
+        "augmented": 236
+      },
+      "Powdery_Mildew": {
+        "original": 560,
+        "augmented": 230
+      },
+      "Red_Rust": {
+        "original": 560,
+        "augmented": 241
+      },
+      "Sooty_Mold": {
+        "original": 560,
+        "augmented": 244
+      }
+    },
+    "val": {
+      "Anthracnose": {
+        "original": 70
+      },
+      "Dieback": {
+        "original": 70
+      },
+      "Gall_Midge": {
+        "original": 70
+      },
+      "Healthy": {
+        "original": 70
+      },
+      "Powdery_Mildew": {
+        "original": 70
+      },
+      "Red_Rust": {
+        "original": 70
+      },
+      "Sooty_Mold": {
+        "original": 70
+      }
+    },
+    "test": {
+      "Anthracnose": {
+        "original": 70
+      },
+      "Dieback": {
+        "original": 70
+      },
+      "Gall_Midge": {
+        "original": 70
+      },
+      "Healthy": {
+        "original": 70
+      },
+      "Powdery_Mildew": {
+        "original": 70
+      },
+      "Red_Rust": {
+        "original": 70
+      },
+      "Sooty_Mold": {
+        "original": 70
+      }
+    }
+  },
+  "totals": {
+    "train": 5221,
+    "val": 490,
+    "test": 490
+  },
+  "dropped": {
+    "augmented_source_unknown": 492,
+    "augmented_of_test_source": 168,
+    "augmented_of_val_source": 139
+  },
+  "groups_split_across_sets": 0,
+  "sha256_shared_across_sets": 0
+}

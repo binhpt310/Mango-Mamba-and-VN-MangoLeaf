@@ -1,0 +1,21 @@
+{
+  "totals": {
+    "train": 5221,
+    "val": 490,
+    "test": 490
+  },
+  "dropped": {
+    "augmented_source_unknown": 492,
+    "augmented_of_test_source": 168,
+    "augmented_of_val_source": 139
+  },
+  "groups_split_across_sets": 0,
+  "sha256_shared_across_sets": 0
+}
+Anthracnose {'originals': 700, 'groups': 700, 'group_size_histogram': {1: 700}, 'near_dup_pairs_used': 0, 'sha256_duplicate_original_files': 0}
+Dieback {'originals': 700, 'groups': 664, 'group_size_histogram': {1: 646, 2: 7, 3: 4, 4: 7}, 'near_dup_pairs_used': 0, 'sha256_duplicate_original_files': 36}
+Gall_Midge {'originals': 700, 'groups': 700, 'group_size_histogram': {1: 700}, 'near_dup_pairs_used': 0, 'sha256_duplicate_original_files': 0}
+Healthy {'originals': 700, 'groups': 682, 'group_size_histogram': {1: 681, 19: 1}, 'near_dup_pairs_used': 19, 'sha256_duplicate_original_files': 0}
+Powdery_Mildew {'originals': 700, 'groups': 685, 'group_size_histogram': {1: 671, 2: 13, 3: 1}, 'near_dup_pairs_used': 16, 'sha256_duplicate_original_files': 0}
+Red_Rust {'originals': 700, 'groups': 700, 'group_size_histogram': {1: 700}, 'near_dup_pairs_used': 0, 'sha256_duplicate_original_files': 0}
+Sooty_Mold {'originals': 700, 'groups': 700, 'group_size_histogram': {1: 700}, 'near_dup_pairs_used': 0, 'sha256_duplicate_original_files': 0}

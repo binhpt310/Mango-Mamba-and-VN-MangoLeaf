@@ -39,6 +39,7 @@ Các số trên được tính từ `training_results.json → test_metrics` c�
 | [docs/figures/](docs/figures/) | Sơ đồ mô hình và hình kết quả thực nghiệm |
 | [android/](android/) | Ứng dụng Android dùng model 320px có CAM |
 | [datasets/](datasets/) | ZIP dữ liệu và manifest checksum |
+| [supplementary_regrouped_split/](supplementary_regrouped_split/) | Nghiên cứu bổ sung: chia lại VN-MangoLeaf theo nhóm ảnh gốc, so sánh curriculum với huấn luyện từ đầu |
 | `data/` | Dữ liệu ảnh sau khi giải nén |
 | `runs/` | Output dành cho lượt chạy mới |
 

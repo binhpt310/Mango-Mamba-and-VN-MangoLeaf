@@ -1,0 +1,691 @@
+{
+ "n_test": 490,
+ "missing": [],
+ "runs": [
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "test_acc": 98.36734693877551,
+   "test_precision_macro": 98.39978732622264,
+   "test_recall_macro": 98.36734693877551,
+   "test_f1_macro": 98.36504844461219,
+   "test_precision_weighted": 98.39978732622264,
+   "test_recall_weighted": 98.36734693877551,
+   "test_f1_weighted": 98.36504844461219,
+   "test_loss": 0.06266638308155294,
+   "test_errors": 8,
+   "val_acc": 99.59183673469387,
+   "val_f1_weighted": 99.59032641733843,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "test_acc": 97.95918367346938,
+   "test_precision_macro": 98.05442176870748,
+   "test_recall_macro": 97.9591836734694,
+   "test_f1_macro": 97.97811260450597,
+   "test_precision_weighted": 98.05442176870748,
+   "test_recall_weighted": 97.95918367346938,
+   "test_f1_weighted": 97.97811260450595,
+   "test_loss": 0.06544667269502367,
+   "test_errors": 10,
+   "val_acc": 99.18367346938776,
+   "val_f1_weighted": 99.17919503435179,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "test_acc": 98.57142857142858,
+   "test_precision_macro": 98.6073607525202,
+   "test_recall_macro": 98.57142857142858,
+   "test_f1_macro": 98.57976407017918,
+   "test_precision_weighted": 98.6073607525202,
+   "test_recall_weighted": 98.57142857142858,
+   "test_f1_weighted": 98.57976407017918,
+   "test_loss": 0.057185948868187106,
+   "test_errors": 7,
+   "val_acc": 99.18367346938776,
+   "val_f1_weighted": 99.18056814102134,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "test_acc": 97.95918367346938,
+   "test_precision_macro": 98.11421455257073,
+   "test_recall_macro": 97.9591836734694,
+   "test_f1_macro": 97.97106186461039,
+   "test_precision_weighted": 98.11421455257073,
+   "test_recall_weighted": 97.95918367346938,
+   "test_f1_weighted": 97.97106186461039,
+   "test_loss": 0.07080161243068929,
+   "test_errors": 10,
+   "val_acc": 98.36734693877551,
+   "val_f1_weighted": 98.36115164514794,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "test_acc": 96.53061224489797,
+   "test_precision_macro": 96.68694585538935,
+   "test_recall_macro": 96.53061224489797,
+   "test_f1_macro": 96.56290172192152,
+   "test_precision_weighted": 96.68694585538935,
+   "test_recall_weighted": 96.53061224489797,
+   "test_f1_weighted": 96.56290172192152,
+   "test_loss": 0.09039123824664524,
+   "test_errors": 17,
+   "val_acc": 98.9795918367347,
+   "val_f1_weighted": 98.97805117351386,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "test_acc": 98.16326530612245,
+   "test_precision_macro": 98.19423074394076,
+   "test_recall_macro": 98.16326530612245,
+   "test_f1_macro": 98.1717318153213,
+   "test_precision_weighted": 98.19423074394078,
+   "test_recall_weighted": 98.16326530612245,
+   "test_f1_weighted": 98.17173181532131,
+   "test_loss": 0.08211739476846189,
+   "test_errors": 9,
+   "val_acc": 98.77551020408163,
+   "val_f1_weighted": 98.7660654330798,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "test_acc": 98.57142857142858,
+   "test_precision_macro": 98.62658576944291,
+   "test_recall_macro": 98.57142857142858,
+   "test_f1_macro": 98.5764305722289,
+   "test_precision_weighted": 98.62658576944291,
+   "test_recall_weighted": 98.57142857142858,
+   "test_f1_weighted": 98.5764305722289,
+   "test_loss": 0.061726126257254155,
+   "test_errors": 7,
+   "val_acc": 99.38775510204081,
+   "val_f1_weighted": 99.3846497736744,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "test_acc": 98.16326530612245,
+   "test_precision_macro": 98.23289315726291,
+   "test_recall_macro": 98.16326530612245,
+   "test_f1_macro": 98.17533092211787,
+   "test_precision_weighted": 98.23289315726291,
+   "test_recall_weighted": 98.16326530612245,
+   "test_f1_weighted": 98.17533092211787,
+   "test_loss": 0.059860300166266305,
+   "test_errors": 9,
+   "val_acc": 99.18367346938776,
+   "val_f1_weighted": 99.17881451047909,
+   "params": 5824035,
+   "model_size_mb": 22.216930389404297
+  }
+ ],
+ "per_class": [
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Anthracnose",
+   "precision": 93.15068493150685,
+   "recall": 97.14285714285714,
+   "f1": 95.1048951048951
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Powdery Mildew",
+   "precision": 98.59154929577466,
+   "recall": 100.0,
+   "f1": 99.29078014184397
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Red Rust",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "curriculum",
+   "seed": 42,
+   "class": "Sooty Mold",
+   "precision": 98.48484848484848,
+   "recall": 92.85714285714286,
+   "f1": 95.58823529411765
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Anthracnose",
+   "precision": 90.66666666666666,
+   "recall": 97.14285714285714,
+   "f1": 93.79310344827586
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 98.57142857142858,
+   "f1": 99.28057553956835
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Powdery Mildew",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Red Rust",
+   "precision": 100.0,
+   "recall": 94.28571428571428,
+   "f1": 97.05882352941177
+  },
+  {
+   "arm": "curriculum",
+   "seed": 123,
+   "class": "Sooty Mold",
+   "precision": 95.71428571428572,
+   "recall": 95.71428571428572,
+   "f1": 95.71428571428572
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Anthracnose",
+   "precision": 93.15068493150685,
+   "recall": 97.14285714285714,
+   "f1": 95.1048951048951
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Powdery Mildew",
+   "precision": 100.0,
+   "recall": 98.57142857142858,
+   "f1": 99.28057553956835
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Red Rust",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "curriculum",
+   "seed": 2024,
+   "class": "Sooty Mold",
+   "precision": 98.52941176470588,
+   "recall": 95.71428571428572,
+   "f1": 97.10144927536231
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Anthracnose",
+   "precision": 90.9090909090909,
+   "recall": 100.0,
+   "f1": 95.23809523809523
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 97.14285714285714,
+   "f1": 98.55072463768117
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Powdery Mildew",
+   "precision": 95.8904109589041,
+   "recall": 100.0,
+   "f1": 97.9020979020979
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Red Rust",
+   "precision": 100.0,
+   "recall": 95.71428571428572,
+   "f1": 97.8102189781022
+  },
+  {
+   "arm": "curriculum",
+   "seed": 3333,
+   "class": "Sooty Mold",
+   "precision": 100.0,
+   "recall": 92.85714285714286,
+   "f1": 96.29629629629629
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Anthracnose",
+   "precision": 86.48648648648648,
+   "recall": 91.42857142857143,
+   "f1": 88.88888888888889
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 92.85714285714286,
+   "f1": 96.29629629629629
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Powdery Mildew",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Red Rust",
+   "precision": 93.24324324324324,
+   "recall": 98.57142857142858,
+   "f1": 95.83333333333334
+  },
+  {
+   "arm": "scratch",
+   "seed": 42,
+   "class": "Sooty Mold",
+   "precision": 98.50746268656717,
+   "recall": 94.28571428571428,
+   "f1": 96.35036496350365
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Anthracnose",
+   "precision": 93.05555555555556,
+   "recall": 95.71428571428572,
+   "f1": 94.36619718309859
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 98.57142857142858,
+   "f1": 99.28057553956835
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Powdery Mildew",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Red Rust",
+   "precision": 98.52941176470588,
+   "recall": 95.71428571428572,
+   "f1": 97.10144927536231
+  },
+  {
+   "arm": "scratch",
+   "seed": 123,
+   "class": "Sooty Mold",
+   "precision": 95.77464788732394,
+   "recall": 97.14285714285714,
+   "f1": 96.45390070921985
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Anthracnose",
+   "precision": 93.24324324324324,
+   "recall": 98.57142857142858,
+   "f1": 95.83333333333334
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Powdery Mildew",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Red Rust",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "scratch",
+   "seed": 2024,
+   "class": "Sooty Mold",
+   "precision": 100.0,
+   "recall": 94.28571428571428,
+   "f1": 97.05882352941177
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Anthracnose",
+   "precision": 92.0,
+   "recall": 98.57142857142858,
+   "f1": 95.17241379310344
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Dieback",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Gall Midge",
+   "precision": 100.0,
+   "recall": 98.57142857142858,
+   "f1": 99.28057553956835
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Healthy",
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Powdery Mildew",
+   "precision": 98.57142857142858,
+   "recall": 98.57142857142858,
+   "f1": 98.57142857142858
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Red Rust",
+   "precision": 100.0,
+   "recall": 97.14285714285714,
+   "f1": 98.55072463768117
+  },
+  {
+   "arm": "scratch",
+   "seed": 3333,
+   "class": "Sooty Mold",
+   "precision": 97.05882352941177,
+   "recall": 94.28571428571428,
+   "f1": 95.65217391304348
+  }
+ ],
+ "comparison": {
+  "test_acc": {
+   "diff": 0.357142857142847,
+   "welch_p": 0.49964557572228535,
+   "paired_n": 4,
+   "paired_diff": 0.35714285714285054,
+   "paired_p": 0.5231670535859115
+  },
+  "test_precision_macro": {
+   "diff": 0.35878221849628744,
+   "welch_p": 0.4720035803532541,
+   "paired_n": 4,
+   "paired_diff": 0.3587822184962768,
+   "paired_p": 0.4854243310504483
+  },
+  "test_recall_macro": {
+   "diff": 0.357142857142847,
+   "welch_p": 0.4996455757222842,
+   "paired_n": 4,
+   "paired_diff": 0.35714285714285765,
+   "paired_p": 0.5231670535859018
+  },
+  "test_f1_macro": {
+   "diff": 0.35189798807954276,
+   "welch_p": 0.5000301883945111,
+   "paired_n": 4,
+   "paired_diff": 0.35189798807953565,
+   "paired_p": 0.5211938713617943
+  },
+  "test_f1_weighted": {
+   "diff": 0.35189798807951433,
+   "welch_p": 0.5000301883945445,
+   "paired_n": 4,
+   "paired_diff": 0.35189798807952855,
+   "paired_p": 0.5211938713618042
+  }
+ },
+ "mean_sd": {
+  "curriculum": {
+   "test_acc": {
+    "mean": 98.21428571428572,
+    "sd": 0.3061224489795996
+   },
+   "test_precision_macro": {
+    "mean": 98.29394610000526,
+    "sd": 0.2576214561490766
+   },
+   "test_recall_macro": {
+    "mean": 98.21428571428572,
+    "sd": 0.30612244897959173
+   },
+   "test_f1_macro": {
+    "mean": 98.22349674597695,
+    "sd": 0.3004996039358111
+   },
+   "test_f1_weighted": {
+    "mean": 98.22349674597692,
+    "sd": 0.300499603935815
+   },
+   "test_loss": {
+    "mean": 0.06402515426886325,
+    "sd": 0.00567339079995361
+   },
+   "test_errors": {
+    "mean": 8.75,
+    "sd": 1.5
+   }
+  },
+  "scratch": {
+   "test_acc": {
+    "mean": 97.85714285714288,
+    "sd": 0.9050431765748356
+   },
+   "test_precision_macro": {
+    "mean": 97.93516388150897,
+    "sd": 0.854765236521176
+   },
+   "test_recall_macro": {
+    "mean": 97.85714285714288,
+    "sd": 0.9050431765748356
+   },
+   "test_f1_macro": {
+    "mean": 97.8715987578974,
+    "sd": 0.8928995647526754
+   },
+   "test_f1_weighted": {
+    "mean": 97.8715987578974,
+    "sd": 0.8928995647526771
+   },
+   "test_loss": {
+    "mean": 0.07352376485965689,
+    "sd": 0.015102281036217701
+   },
+   "test_errors": {
+    "mean": 10.5,
+    "sd": 4.43471156521669
+   }
+  }
+ }
+}

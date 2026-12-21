@@ -1,0 +1,1313 @@
+/home/admincsc/workspace/binh/reproduce_mm/.venv-mango/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/admincsc/workspace/binh/reproduce_mm/.venv-mango/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+GPU Memory cleared. Available: 119.63 GB
+Using native Torch AMP for mixed precision training.
+Data processing configuration for current model + dataset:
+	input_size: (3, 320, 320)
+	interpolation: bicubic
+	mean: (0.485, 0.456, 0.406)
+	std: (0.229, 0.224, 0.225)
+	crop_pct: 0.875
+	crop_mode: center
+Starting training at epoch 1 of 100...
+
+Model Parameters:
+  Total parameters: 5,824,035
+  Trainable parameters: 5,824,035
+  Model size: 22.22 MB (float32)
+
+GPU Memory - Allocated: 0.25 GB, Reserved: 0.41 GB
+Train: 0 [   0/81 (  0%)] Loss: 1.913 (1.91) Acc@1: 32.8 (32.8) Time: 25.632s LR: 1.000e-05 Data: 0.796s
+Train: 0 [  10/81 ( 12%)] Loss: 1.932 (1.93) Acc@1: 20.3 (19.3) Time: 0.650s LR: 1.000e-05 Data: 0.001s
+Train: 0 [  20/81 ( 25%)] Loss: 1.922 (1.93) Acc@1: 26.6 (20.2) Time: 0.476s LR: 1.000e-05 Data: 0.001s
+Train: 0 [  30/81 ( 38%)] Loss: 1.908 (1.92) Acc@1: 29.7 (21.6) Time: 0.950s LR: 1.000e-05 Data: 0.002s
+Train: 0 [  40/81 ( 50%)] Loss: 1.903 (1.92) Acc@1: 32.8 (22.3) Time: 0.545s LR: 1.000e-05 Data: 0.001s
+Train: 0 [  50/81 ( 62%)] Loss: 1.911 (1.92) Acc@1: 26.6 (23.9) Time: 0.945s LR: 1.000e-05 Data: 0.002s
+Train: 0 [  60/81 ( 75%)] Loss: 1.898 (1.92) Acc@1: 29.7 (24.3) Time: 0.477s LR: 1.000e-05 Data: 0.002s
+Train: 0 [  70/81 ( 88%)] Loss: 1.909 (1.91) Acc@1: 31.2 (25.5) Time: 0.944s LR: 1.000e-05 Data: 0.001s
+Train: 0 [  80/81 (100%)] Loss: 1.887 (1.91) Acc@1: 31.2 (26.3) Time: 1.030s LR: 1.000e-05 Data: 0.073s
+Test: [   0/7] Time: 1.086 (1.086) Loss:  1.9033 (1.9033) Acc@1: 42.1875 (42.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-0.pth.tar', 1.8680723890966298)
+
+Epoch 1/100 - Train Loss: 1.9085 - Val Acc: 36.1224 - Best Acc: 36.1224 (epoch 1) - Val Loss: 1.8681 (best: 1.8681) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 1 [   0/81 (  0%)] Loss: 1.890 (1.89) Acc@1: 40.6 (40.6) Time: 1.210s LR: 1.080e-04 Data: 0.650s
+Train: 1 [  10/81 ( 12%)] Loss: 1.825 (1.85) Acc@1: 39.1 (37.4) Time: 0.963s LR: 1.080e-04 Data: 0.002s
+Train: 1 [  20/81 ( 25%)] Loss: 1.746 (1.82) Acc@1: 46.9 (41.4) Time: 0.469s LR: 1.080e-04 Data: 0.000s
+Train: 1 [  30/81 ( 38%)] Loss: 1.720 (1.79) Acc@1: 43.8 (44.0) Time: 0.952s LR: 1.080e-04 Data: 0.001s
+Train: 1 [  40/81 ( 50%)] Loss: 1.534 (1.75) Acc@1: 60.9 (45.4) Time: 0.476s LR: 1.080e-04 Data: 0.001s
+Train: 1 [  50/81 ( 62%)] Loss: 1.562 (1.72) Acc@1: 50.0 (46.8) Time: 0.950s LR: 1.080e-04 Data: 0.002s
+Train: 1 [  60/81 ( 75%)] Loss: 1.529 (1.69) Acc@1: 42.2 (48.0) Time: 0.478s LR: 1.080e-04 Data: 0.002s
+Train: 1 [  70/81 ( 88%)] Loss: 1.476 (1.66) Acc@1: 51.6 (48.3) Time: 0.949s LR: 1.080e-04 Data: 0.002s
+Train: 1 [  80/81 (100%)] Loss: 1.297 (1.63) Acc@1: 60.9 (49.5) Time: 1.109s LR: 1.080e-04 Data: 0.160s
+Test: [   0/7] Time: 1.152 (1.152) Loss:  1.8609 (1.8609) Acc@1: 17.1875 (17.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-1.pth.tar', 1.328160995366622)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-0.pth.tar', 1.8680723890966298)
+
+Epoch 2/100 - Train Loss: 1.6333 - Val Acc: 57.7551 - Best Acc: 57.7551 (epoch 2) - Val Loss: 1.3282 (best: 1.3282) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 2 [   0/81 (  0%)] Loss: 1.411 (1.41) Acc@1: 51.6 (51.6) Time: 1.311s LR: 2.060e-04 Data: 0.446s
+Train: 2 [  10/81 ( 12%)] Loss: 1.161 (1.36) Acc@1: 64.1 (54.4) Time: 0.946s LR: 2.060e-04 Data: 0.002s
+Train: 2 [  20/81 ( 25%)] Loss: 1.257 (1.30) Acc@1: 46.9 (56.7) Time: 0.480s LR: 2.060e-04 Data: 0.002s
+Train: 2 [  30/81 ( 38%)] Loss: 1.245 (1.28) Acc@1: 59.4 (57.8) Time: 0.955s LR: 2.060e-04 Data: 0.001s
+Train: 2 [  40/81 ( 50%)] Loss: 0.9622 (1.25) Acc@1: 71.9 (59.0) Time: 0.477s LR: 2.060e-04 Data: 0.001s
+Train: 2 [  50/81 ( 62%)] Loss: 1.033 (1.21) Acc@1: 70.3 (60.2) Time: 0.949s LR: 2.060e-04 Data: 0.001s
+Train: 2 [  60/81 ( 75%)] Loss: 1.054 (1.19) Acc@1: 62.5 (61.5) Time: 0.475s LR: 2.060e-04 Data: 0.001s
+Train: 2 [  70/81 ( 88%)] Loss: 0.8592 (1.16) Acc@1: 76.6 (62.9) Time: 0.958s LR: 2.060e-04 Data: 0.002s
+Train: 2 [  80/81 (100%)] Loss: 1.051 (1.13) Acc@1: 60.9 (63.9) Time: 1.158s LR: 2.060e-04 Data: 0.197s
+Test: [   0/7] Time: 0.905 (0.905) Loss:  1.8213 (1.8213) Acc@1: 34.3750 (34.3750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-2.pth.tar', 0.8339923817284253)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-1.pth.tar', 1.328160995366622)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-0.pth.tar', 1.8680723890966298)
+
+Epoch 3/100 - Train Loss: 1.1323 - Val Acc: 72.8571 - Best Acc: 72.8571 (epoch 3) - Val Loss: 0.8340 (best: 0.8340) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 3 [   0/81 (  0%)] Loss: 0.8492 (0.849) Acc@1: 76.6 (76.6) Time: 1.127s LR: 3.040e-04 Data: 0.642s
+Train: 3 [  10/81 ( 12%)] Loss: 0.7385 (0.841) Acc@1: 75.0 (76.6) Time: 0.950s LR: 3.040e-04 Data: 0.001s
+Train: 3 [  20/81 ( 25%)] Loss: 0.6499 (0.814) Acc@1: 87.5 (77.2) Time: 0.470s LR: 3.040e-04 Data: 0.000s
+Train: 3 [  30/81 ( 38%)] Loss: 0.7298 (0.772) Acc@1: 82.8 (78.5) Time: 0.936s LR: 3.040e-04 Data: 0.001s
+Train: 3 [  40/81 ( 50%)] Loss: 0.6744 (0.748) Acc@1: 78.1 (78.9) Time: 0.467s LR: 3.040e-04 Data: 0.001s
+Train: 3 [  50/81 ( 62%)] Loss: 0.6160 (0.724) Acc@1: 78.1 (79.4) Time: 0.934s LR: 3.040e-04 Data: 0.001s
+Train: 3 [  60/81 ( 75%)] Loss: 0.5299 (0.696) Acc@1: 84.4 (80.2) Time: 0.464s LR: 3.040e-04 Data: 0.002s
+Train: 3 [  70/81 ( 88%)] Loss: 0.5813 (0.677) Acc@1: 79.7 (80.3) Time: 0.935s LR: 3.040e-04 Data: 0.001s
+Train: 3 [  80/81 (100%)] Loss: 0.6549 (0.667) Acc@1: 81.2 (80.6) Time: 1.112s LR: 3.040e-04 Data: 0.175s
+Test: [   0/7] Time: 0.837 (0.837) Loss:  2.3101 (2.3101) Acc@1: 10.9375 (10.9375)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-3.pth.tar', 0.8199598059362295)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-2.pth.tar', 0.8339923817284253)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-1.pth.tar', 1.328160995366622)
+
+Epoch 4/100 - Train Loss: 0.6672 - Val Acc: 71.0204 - Best Acc: 71.0204 (epoch 4) - Val Loss: 0.8200 (best: 0.8200) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 4 [   0/81 (  0%)] Loss: 0.5428 (0.543) Acc@1: 79.7 (79.7) Time: 1.116s LR: 4.020e-04 Data: 0.608s
+Train: 4 [  10/81 ( 12%)] Loss: 0.7491 (0.594) Acc@1: 68.8 (78.8) Time: 0.937s LR: 4.020e-04 Data: 0.001s
+Train: 4 [  20/81 ( 25%)] Loss: 0.7595 (0.574) Acc@1: 71.9 (80.1) Time: 0.475s LR: 4.020e-04 Data: 0.001s
+Train: 4 [  30/81 ( 38%)] Loss: 0.7710 (0.594) Acc@1: 81.2 (79.9) Time: 0.939s LR: 4.020e-04 Data: 0.001s
+Train: 4 [  40/81 ( 50%)] Loss: 0.4705 (0.599) Acc@1: 87.5 (79.7) Time: 0.470s LR: 4.020e-04 Data: 0.001s
+Train: 4 [  50/81 ( 62%)] Loss: 0.5403 (0.583) Acc@1: 84.4 (80.7) Time: 0.941s LR: 4.020e-04 Data: 0.001s
+Train: 4 [  60/81 ( 75%)] Loss: 0.5836 (0.569) Acc@1: 78.1 (81.3) Time: 0.472s LR: 4.020e-04 Data: 0.002s
+Train: 4 [  70/81 ( 88%)] Loss: 0.3871 (0.558) Acc@1: 89.1 (81.8) Time: 0.949s LR: 4.020e-04 Data: 0.002s
+Train: 4 [  80/81 (100%)] Loss: 0.5365 (0.546) Acc@1: 81.2 (82.1) Time: 1.128s LR: 4.020e-04 Data: 0.178s
+Test: [   0/7] Time: 0.898 (0.898) Loss:  2.3709 (2.3709) Acc@1:  7.8125 ( 7.8125)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-4.pth.tar', 0.7141792315001391)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-3.pth.tar', 0.8199598059362295)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-2.pth.tar', 0.8339923817284253)
+
+Epoch 5/100 - Train Loss: 0.5461 - Val Acc: 72.2449 - Best Acc: 72.2449 (epoch 5) - Val Loss: 0.7142 (best: 0.7142) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 5 [   0/81 (  0%)] Loss: 0.5126 (0.513) Acc@1: 81.2 (81.2) Time: 1.115s LR: 4.970e-04 Data: 0.648s
+Train: 5 [  10/81 ( 12%)] Loss: 0.4564 (0.496) Acc@1: 87.5 (84.8) Time: 0.938s LR: 4.970e-04 Data: 0.002s
+Train: 5 [  20/81 ( 25%)] Loss: 0.4488 (0.506) Acc@1: 85.9 (84.2) Time: 0.474s LR: 4.970e-04 Data: 0.001s
+Train: 5 [  30/81 ( 38%)] Loss: 0.3765 (0.504) Acc@1: 90.6 (84.1) Time: 0.933s LR: 4.970e-04 Data: 0.001s
+Train: 5 [  40/81 ( 50%)] Loss: 0.3881 (0.499) Acc@1: 90.6 (84.3) Time: 0.471s LR: 4.970e-04 Data: 0.002s
+Train: 5 [  50/81 ( 62%)] Loss: 0.5505 (0.491) Acc@1: 82.8 (84.8) Time: 0.946s LR: 4.970e-04 Data: 0.002s
+Train: 5 [  60/81 ( 75%)] Loss: 0.4864 (0.482) Acc@1: 89.1 (85.3) Time: 0.464s LR: 4.970e-04 Data: 0.001s
+Train: 5 [  70/81 ( 88%)] Loss: 0.5807 (0.493) Acc@1: 84.4 (85.1) Time: 0.945s LR: 4.970e-04 Data: 0.002s
+Train: 5 [  80/81 (100%)] Loss: 0.4487 (0.491) Acc@1: 82.8 (85.2) Time: 1.120s LR: 4.970e-04 Data: 0.180s
+Test: [   0/7] Time: 1.036 (1.036) Loss:  1.1664 (1.1664) Acc@1: 59.3750 (59.3750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-5.pth.tar', 0.399900259533707)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-4.pth.tar', 0.7141792315001391)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-3.pth.tar', 0.8199598059362295)
+
+Epoch 6/100 - Train Loss: 0.4905 - Val Acc: 87.3469 - Best Acc: 87.3469 (epoch 6) - Val Loss: 0.3999 (best: 0.3999) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 6 [   0/81 (  0%)] Loss: 0.5183 (0.518) Acc@1: 84.4 (84.4) Time: 1.378s LR: 4.956e-04 Data: 0.746s
+Train: 6 [  10/81 ( 12%)] Loss: 0.5378 (0.440) Acc@1: 81.2 (85.1) Time: 0.960s LR: 4.956e-04 Data: 0.002s
+Train: 6 [  20/81 ( 25%)] Loss: 0.4343 (0.419) Acc@1: 89.1 (87.1) Time: 0.482s LR: 4.956e-04 Data: 0.001s
+Train: 6 [  30/81 ( 38%)] Loss: 0.3637 (0.424) Acc@1: 92.2 (87.2) Time: 0.947s LR: 4.956e-04 Data: 0.001s
+Train: 6 [  40/81 ( 50%)] Loss: 0.3492 (0.413) Acc@1: 89.1 (88.0) Time: 0.477s LR: 4.956e-04 Data: 0.001s
+Train: 6 [  50/81 ( 62%)] Loss: 0.2926 (0.406) Acc@1: 92.2 (88.4) Time: 0.953s LR: 4.956e-04 Data: 0.001s
+Train: 6 [  60/81 ( 75%)] Loss: 0.4891 (0.405) Acc@1: 87.5 (88.5) Time: 0.484s LR: 4.956e-04 Data: 0.002s
+Train: 6 [  70/81 ( 88%)] Loss: 0.4279 (0.407) Acc@1: 85.9 (88.4) Time: 0.955s LR: 4.956e-04 Data: 0.002s
+Train: 6 [  80/81 (100%)] Loss: 0.4892 (0.408) Acc@1: 85.9 (88.3) Time: 0.924s LR: 4.956e-04 Data: 0.166s
+Test: [   0/7] Time: 0.593 (0.593) Loss:  0.8466 (0.8466) Acc@1: 71.8750 (71.8750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-6.pth.tar', 0.29897003745546147)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-5.pth.tar', 0.399900259533707)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-4.pth.tar', 0.7141792315001391)
+
+Epoch 7/100 - Train Loss: 0.4079 - Val Acc: 92.2449 - Best Acc: 92.2449 (epoch 7) - Val Loss: 0.2990 (best: 0.2990) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 7 [   0/81 (  0%)] Loss: 0.3906 (0.391) Acc@1: 89.1 (89.1) Time: 1.201s LR: 4.940e-04 Data: 0.416s
+Train: 7 [  10/81 ( 12%)] Loss: 0.4585 (0.379) Acc@1: 84.4 (88.8) Time: 0.953s LR: 4.940e-04 Data: 0.002s
+Train: 7 [  20/81 ( 25%)] Loss: 0.3888 (0.369) Acc@1: 89.1 (89.6) Time: 0.464s LR: 4.940e-04 Data: 0.001s
+Train: 7 [  30/81 ( 38%)] Loss: 0.3075 (0.385) Acc@1: 95.3 (89.2) Time: 0.939s LR: 4.940e-04 Data: 0.001s
+Train: 7 [  40/81 ( 50%)] Loss: 0.4332 (0.378) Acc@1: 85.9 (89.4) Time: 0.472s LR: 4.940e-04 Data: 0.001s
+Train: 7 [  50/81 ( 62%)] Loss: 0.3807 (0.368) Acc@1: 89.1 (89.8) Time: 0.944s LR: 4.940e-04 Data: 0.001s
+Train: 7 [  60/81 ( 75%)] Loss: 0.3636 (0.371) Acc@1: 90.6 (89.8) Time: 0.464s LR: 4.940e-04 Data: 0.001s
+Train: 7 [  70/81 ( 88%)] Loss: 0.3595 (0.365) Acc@1: 93.8 (90.1) Time: 0.943s LR: 4.940e-04 Data: 0.002s
+Train: 7 [  80/81 (100%)] Loss: 0.1797 (0.363) Acc@1: 98.4 (90.4) Time: 1.031s LR: 4.940e-04 Data: 0.102s
+Test: [   0/7] Time: 0.733 (0.733) Loss:  0.9795 (0.9795) Acc@1: 64.0625 (64.0625)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-7.pth.tar', 0.24340533820950255)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-6.pth.tar', 0.29897003745546147)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-5.pth.tar', 0.399900259533707)
+
+Epoch 8/100 - Train Loss: 0.3632 - Val Acc: 91.8367 - Best Acc: 91.8367 (epoch 8) - Val Loss: 0.2434 (best: 0.2434) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 8 [   0/81 (  0%)] Loss: 0.2354 (0.235) Acc@1: 96.9 (96.9) Time: 1.245s LR: 4.922e-04 Data: 0.425s
+Train: 8 [  10/81 ( 12%)] Loss: 0.3437 (0.309) Acc@1: 90.6 (91.8) Time: 0.933s LR: 4.922e-04 Data: 0.002s
+Train: 8 [  20/81 ( 25%)] Loss: 0.3580 (0.324) Acc@1: 89.1 (91.4) Time: 0.472s LR: 4.922e-04 Data: 0.002s
+Train: 8 [  30/81 ( 38%)] Loss: 0.2634 (0.317) Acc@1: 96.9 (91.9) Time: 0.942s LR: 4.922e-04 Data: 0.002s
+Train: 8 [  40/81 ( 50%)] Loss: 0.3079 (0.314) Acc@1: 92.2 (91.9) Time: 0.467s LR: 4.922e-04 Data: 0.001s
+Train: 8 [  50/81 ( 62%)] Loss: 0.3569 (0.311) Acc@1: 87.5 (92.0) Time: 0.950s LR: 4.922e-04 Data: 0.002s
+Train: 8 [  60/81 ( 75%)] Loss: 0.3269 (0.312) Acc@1: 92.2 (91.9) Time: 0.462s LR: 4.922e-04 Data: 0.001s
+Train: 8 [  70/81 ( 88%)] Loss: 0.2256 (0.307) Acc@1: 93.8 (92.1) Time: 0.946s LR: 4.922e-04 Data: 0.001s
+Train: 8 [  80/81 (100%)] Loss: 0.3735 (0.302) Acc@1: 84.4 (92.3) Time: 1.011s LR: 4.922e-04 Data: 0.082s
+Test: [   0/7] Time: 0.736 (0.736) Loss:  1.9211 (1.9211) Acc@1: 43.7500 (43.7500)
+Epoch 9/100 - Train Loss: 0.3025 - Val Acc: 83.6735 - Best Acc: 91.8367 (epoch 8) - Val Loss: 0.5205 (best: 0.2434) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 9 [   0/81 (  0%)] Loss: 0.3472 (0.347) Acc@1: 89.1 (89.1) Time: 1.164s LR: 4.902e-04 Data: 0.414s
+Train: 9 [  10/81 ( 12%)] Loss: 0.2465 (0.287) Acc@1: 90.6 (92.8) Time: 0.953s LR: 4.902e-04 Data: 0.002s
+Train: 9 [  20/81 ( 25%)] Loss: 0.3764 (0.278) Acc@1: 92.2 (93.2) Time: 0.466s LR: 4.902e-04 Data: 0.000s
+Train: 9 [  30/81 ( 38%)] Loss: 0.3814 (0.289) Acc@1: 92.2 (92.3) Time: 0.943s LR: 4.902e-04 Data: 0.002s
+Train: 9 [  40/81 ( 50%)] Loss: 0.2672 (0.303) Acc@1: 93.8 (92.3) Time: 0.467s LR: 4.902e-04 Data: 0.002s
+Train: 9 [  50/81 ( 62%)] Loss: 0.2731 (0.302) Acc@1: 90.6 (92.1) Time: 0.998s LR: 4.902e-04 Data: 0.002s
+Train: 9 [  60/81 ( 75%)] Loss: 0.1796 (0.292) Acc@1: 98.4 (92.6) Time: 0.472s LR: 4.902e-04 Data: 0.000s
+Train: 9 [  70/81 ( 88%)] Loss: 0.2707 (0.291) Acc@1: 92.2 (92.6) Time: 0.953s LR: 4.902e-04 Data: 0.002s
+Train: 9 [  80/81 (100%)] Loss: 0.3328 (0.289) Acc@1: 95.3 (92.7) Time: 1.015s LR: 4.902e-04 Data: 0.095s
+Test: [   0/7] Time: 0.578 (0.578) Loss:  0.5365 (0.5365) Acc@1: 82.8125 (82.8125)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-7.pth.tar', 0.24340533820950255)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-6.pth.tar', 0.29897003745546147)
+
+Epoch 10/100 - Train Loss: 0.2893 - Val Acc: 95.5102 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.1550 (best: 0.1550) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 10 [   0/81 (  0%)] Loss: 0.2919 (0.292) Acc@1: 92.2 (92.2) Time: 1.253s LR: 4.879e-04 Data: 0.467s
+Train: 10 [  10/81 ( 12%)] Loss: 0.1710 (0.274) Acc@1: 93.8 (94.0) Time: 0.931s LR: 4.879e-04 Data: 0.002s
+Train: 10 [  20/81 ( 25%)] Loss: 0.4075 (0.277) Acc@1: 89.1 (93.5) Time: 0.463s LR: 4.879e-04 Data: 0.001s
+Train: 10 [  30/81 ( 38%)] Loss: 0.2672 (0.281) Acc@1: 95.3 (93.4) Time: 0.944s LR: 4.879e-04 Data: 0.002s
+Train: 10 [  40/81 ( 50%)] Loss: 0.2767 (0.280) Acc@1: 89.1 (93.4) Time: 0.465s LR: 4.879e-04 Data: 0.002s
+Train: 10 [  50/81 ( 62%)] Loss: 0.2500 (0.269) Acc@1: 92.2 (93.5) Time: 0.940s LR: 4.879e-04 Data: 0.001s
+Train: 10 [  60/81 ( 75%)] Loss: 0.2491 (0.267) Acc@1: 95.3 (93.5) Time: 0.467s LR: 4.879e-04 Data: 0.002s
+Train: 10 [  70/81 ( 88%)] Loss: 0.3080 (0.266) Acc@1: 89.1 (93.3) Time: 0.941s LR: 4.879e-04 Data: 0.002s
+Train: 10 [  80/81 (100%)] Loss: 0.2710 (0.270) Acc@1: 93.8 (93.1) Time: 1.012s LR: 4.879e-04 Data: 0.085s
+Test: [   0/7] Time: 0.678 (0.678) Loss:  1.3002 (1.3002) Acc@1: 54.6875 (54.6875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-7.pth.tar', 0.24340533820950255)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-10.pth.tar', 0.28296300051163653)
+
+Epoch 11/100 - Train Loss: 0.2696 - Val Acc: 90.6122 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.2830 (best: 0.1550) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 11 [   0/81 (  0%)] Loss: 0.3539 (0.354) Acc@1: 90.6 (90.6) Time: 1.276s LR: 4.854e-04 Data: 0.440s
+Train: 11 [  10/81 ( 12%)] Loss: 0.2508 (0.256) Acc@1: 89.1 (93.6) Time: 0.939s LR: 4.854e-04 Data: 0.002s
+Train: 11 [  20/81 ( 25%)] Loss: 0.1894 (0.250) Acc@1: 96.9 (93.9) Time: 0.470s LR: 4.854e-04 Data: 0.002s
+Train: 11 [  30/81 ( 38%)] Loss: 0.2596 (0.267) Acc@1: 93.8 (93.4) Time: 0.938s LR: 4.854e-04 Data: 0.001s
+Train: 11 [  40/81 ( 50%)] Loss: 0.2812 (0.268) Acc@1: 90.6 (93.3) Time: 0.464s LR: 4.854e-04 Data: 0.001s
+Train: 11 [  50/81 ( 62%)] Loss: 0.2390 (0.266) Acc@1: 95.3 (93.3) Time: 0.941s LR: 4.854e-04 Data: 0.002s
+Train: 11 [  60/81 ( 75%)] Loss: 0.2257 (0.261) Acc@1: 93.8 (93.5) Time: 0.458s LR: 4.854e-04 Data: 0.002s
+Train: 11 [  70/81 ( 88%)] Loss: 0.2786 (0.258) Acc@1: 92.2 (93.6) Time: 0.941s LR: 4.854e-04 Data: 0.002s
+Train: 11 [  80/81 (100%)] Loss: 0.2187 (0.253) Acc@1: 95.3 (93.7) Time: 0.977s LR: 4.854e-04 Data: 0.081s
+Test: [   0/7] Time: 0.713 (0.713) Loss:  2.1604 (2.1604) Acc@1: 32.8125 (32.8125)
+Epoch 12/100 - Train Loss: 0.2531 - Val Acc: 87.1429 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.4289 (best: 0.1550) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 12 [   0/81 (  0%)] Loss: 0.2030 (0.203) Acc@1: 96.9 (96.9) Time: 1.221s LR: 4.826e-04 Data: 0.399s
+Train: 12 [  10/81 ( 12%)] Loss: 0.3030 (0.277) Acc@1: 93.8 (93.0) Time: 0.946s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  20/81 ( 25%)] Loss: 0.2246 (0.272) Acc@1: 93.8 (93.3) Time: 0.471s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  30/81 ( 38%)] Loss: 0.2010 (0.264) Acc@1: 96.9 (93.5) Time: 0.949s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  40/81 ( 50%)] Loss: 0.2918 (0.260) Acc@1: 89.1 (93.5) Time: 0.463s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  50/81 ( 62%)] Loss: 0.2777 (0.262) Acc@1: 92.2 (93.4) Time: 0.950s LR: 4.826e-04 Data: 0.002s
+Train: 12 [  60/81 ( 75%)] Loss: 0.2567 (0.258) Acc@1: 96.9 (93.5) Time: 0.469s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  70/81 ( 88%)] Loss: 0.2341 (0.254) Acc@1: 93.8 (93.6) Time: 0.987s LR: 4.826e-04 Data: 0.001s
+Train: 12 [  80/81 (100%)] Loss: 0.3147 (0.257) Acc@1: 90.6 (93.6) Time: 0.969s LR: 4.826e-04 Data: 0.069s
+Test: [   0/7] Time: 0.675 (0.675) Loss:  0.8648 (0.8648) Acc@1: 68.7500 (68.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-12.pth.tar', 0.20877123389925276)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-7.pth.tar', 0.24340533820950255)
+
+Epoch 13/100 - Train Loss: 0.2567 - Val Acc: 92.8571 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.2088 (best: 0.1550) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 13 [   0/81 (  0%)] Loss: 0.3091 (0.309) Acc@1: 92.2 (92.2) Time: 1.184s LR: 4.796e-04 Data: 0.382s
+Train: 13 [  10/81 ( 12%)] Loss: 0.2340 (0.240) Acc@1: 93.8 (94.0) Time: 0.955s LR: 4.796e-04 Data: 0.002s
+Train: 13 [  20/81 ( 25%)] Loss: 0.1810 (0.261) Acc@1: 98.4 (93.2) Time: 0.467s LR: 4.796e-04 Data: 0.001s
+Train: 13 [  30/81 ( 38%)] Loss: 0.2376 (0.252) Acc@1: 93.8 (93.9) Time: 0.945s LR: 4.796e-04 Data: 0.003s
+Train: 13 [  40/81 ( 50%)] Loss: 0.3437 (0.247) Acc@1: 90.6 (93.9) Time: 0.472s LR: 4.796e-04 Data: 0.000s
+Train: 13 [  50/81 ( 62%)] Loss: 0.1795 (0.245) Acc@1: 96.9 (93.8) Time: 0.937s LR: 4.796e-04 Data: 0.002s
+Train: 13 [  60/81 ( 75%)] Loss: 0.3164 (0.244) Acc@1: 90.6 (93.9) Time: 0.462s LR: 4.796e-04 Data: 0.001s
+Train: 13 [  70/81 ( 88%)] Loss: 0.1370 (0.238) Acc@1: 100. (94.1) Time: 0.945s LR: 4.796e-04 Data: 0.002s
+Train: 13 [  80/81 (100%)] Loss: 0.1809 (0.236) Acc@1: 98.4 (94.2) Time: 1.029s LR: 4.796e-04 Data: 0.087s
+Test: [   0/7] Time: 0.740 (0.740) Loss:  0.8115 (0.8115) Acc@1: 68.7500 (68.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-13.pth.tar', 0.18146673246305817)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-12.pth.tar', 0.20877123389925276)
+
+Epoch 14/100 - Train Loss: 0.2358 - Val Acc: 94.0816 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.1815 (best: 0.1550) - Patience: 4/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 14 [   0/81 (  0%)] Loss: 0.1599 (0.160) Acc@1: 98.4 (98.4) Time: 1.109s LR: 4.764e-04 Data: 0.405s
+Train: 14 [  10/81 ( 12%)] Loss: 0.1758 (0.223) Acc@1: 95.3 (95.3) Time: 0.949s LR: 4.764e-04 Data: 0.001s
+Train: 14 [  20/81 ( 25%)] Loss: 0.3670 (0.234) Acc@1: 90.6 (94.4) Time: 0.463s LR: 4.764e-04 Data: 0.001s
+Train: 14 [  30/81 ( 38%)] Loss: 0.1725 (0.221) Acc@1: 95.3 (94.8) Time: 0.938s LR: 4.764e-04 Data: 0.002s
+Train: 14 [  40/81 ( 50%)] Loss: 0.2177 (0.226) Acc@1: 95.3 (94.6) Time: 0.465s LR: 4.764e-04 Data: 0.001s
+Train: 14 [  50/81 ( 62%)] Loss: 0.2363 (0.224) Acc@1: 93.8 (94.7) Time: 0.946s LR: 4.764e-04 Data: 0.002s
+Train: 14 [  60/81 ( 75%)] Loss: 0.2075 (0.224) Acc@1: 98.4 (94.8) Time: 0.459s LR: 4.764e-04 Data: 0.001s
+Train: 14 [  70/81 ( 88%)] Loss: 0.1478 (0.222) Acc@1: 96.9 (94.9) Time: 0.934s LR: 4.764e-04 Data: 0.003s
+Train: 14 [  80/81 (100%)] Loss: 0.2896 (0.227) Acc@1: 93.8 (94.6) Time: 0.983s LR: 4.764e-04 Data: 0.092s
+Test: [   0/7] Time: 0.643 (0.643) Loss:  0.8695 (0.8695) Acc@1: 71.8750 (71.8750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-14.pth.tar', 0.17426455264188806)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-13.pth.tar', 0.18146673246305817)
+
+Epoch 15/100 - Train Loss: 0.2270 - Val Acc: 94.6939 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.1743 (best: 0.1550) - Patience: 5/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 15 [   0/81 (  0%)] Loss: 0.3493 (0.349) Acc@1: 89.1 (89.1) Time: 1.196s LR: 4.730e-04 Data: 0.420s
+Train: 15 [  10/81 ( 12%)] Loss: 0.2372 (0.222) Acc@1: 95.3 (94.9) Time: 0.943s LR: 4.730e-04 Data: 0.002s
+Train: 15 [  20/81 ( 25%)] Loss: 0.1631 (0.213) Acc@1: 98.4 (95.2) Time: 0.468s LR: 4.730e-04 Data: 0.001s
+Train: 15 [  30/81 ( 38%)] Loss: 0.2791 (0.213) Acc@1: 92.2 (95.1) Time: 0.939s LR: 4.730e-04 Data: 0.002s
+Train: 15 [  40/81 ( 50%)] Loss: 0.3255 (0.224) Acc@1: 90.6 (94.8) Time: 0.470s LR: 4.730e-04 Data: 0.001s
+Train: 15 [  50/81 ( 62%)] Loss: 0.2872 (0.236) Acc@1: 89.1 (94.1) Time: 0.943s LR: 4.730e-04 Data: 0.002s
+Train: 15 [  60/81 ( 75%)] Loss: 0.2012 (0.233) Acc@1: 92.2 (94.2) Time: 0.466s LR: 4.730e-04 Data: 0.001s
+Train: 15 [  70/81 ( 88%)] Loss: 0.2066 (0.229) Acc@1: 93.8 (94.3) Time: 0.936s LR: 4.730e-04 Data: 0.001s
+Train: 15 [  80/81 (100%)] Loss: 0.1502 (0.224) Acc@1: 98.4 (94.5) Time: 1.035s LR: 4.730e-04 Data: 0.114s
+Test: [   0/7] Time: 0.714 (0.714) Loss:  0.8323 (0.8323) Acc@1: 70.3125 (70.3125)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-15.pth.tar', 0.17100491742698515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-14.pth.tar', 0.17426455264188806)
+
+Epoch 16/100 - Train Loss: 0.2235 - Val Acc: 94.4898 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.1710 (best: 0.1550) - Patience: 6/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 16 [   0/81 (  0%)] Loss: 0.1209 (0.121) Acc@1: 100. (100.) Time: 1.172s LR: 4.694e-04 Data: 0.465s
+Train: 16 [  10/81 ( 12%)] Loss: 0.1486 (0.195) Acc@1: 98.4 (96.4) Time: 0.930s LR: 4.694e-04 Data: 0.003s
+Train: 16 [  20/81 ( 25%)] Loss: 0.1800 (0.185) Acc@1: 96.9 (96.7) Time: 0.455s LR: 4.694e-04 Data: 0.001s
+Train: 16 [  30/81 ( 38%)] Loss: 0.1643 (0.192) Acc@1: 98.4 (96.1) Time: 0.945s LR: 4.694e-04 Data: 0.001s
+Train: 16 [  40/81 ( 50%)] Loss: 0.1874 (0.194) Acc@1: 95.3 (96.0) Time: 0.468s LR: 4.694e-04 Data: 0.002s
+Train: 16 [  50/81 ( 62%)] Loss: 0.2704 (0.200) Acc@1: 95.3 (95.6) Time: 0.945s LR: 4.694e-04 Data: 0.002s
+Train: 16 [  60/81 ( 75%)] Loss: 0.2068 (0.198) Acc@1: 93.8 (95.7) Time: 0.464s LR: 4.694e-04 Data: 0.001s
+Train: 16 [  70/81 ( 88%)] Loss: 0.2765 (0.202) Acc@1: 90.6 (95.4) Time: 0.941s LR: 4.694e-04 Data: 0.002s
+Train: 16 [  80/81 (100%)] Loss: 0.2046 (0.204) Acc@1: 96.9 (95.3) Time: 0.971s LR: 4.694e-04 Data: 0.076s
+Test: [   0/7] Time: 0.683 (0.683) Loss:  0.9020 (0.9020) Acc@1: 65.6250 (65.6250)
+Epoch 17/100 - Train Loss: 0.2039 - Val Acc: 92.8571 - Best Acc: 95.5102 (epoch 10) - Val Loss: 0.2054 (best: 0.1550) - Patience: 7/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 17 [   0/81 (  0%)] Loss: 0.2096 (0.210) Acc@1: 92.2 (92.2) Time: 1.199s LR: 4.655e-04 Data: 0.398s
+Train: 17 [  10/81 ( 12%)] Loss: 0.2907 (0.208) Acc@1: 95.3 (94.7) Time: 0.947s LR: 4.655e-04 Data: 0.001s
+Train: 17 [  20/81 ( 25%)] Loss: 0.3139 (0.212) Acc@1: 90.6 (94.8) Time: 0.467s LR: 4.655e-04 Data: 0.001s
+Train: 17 [  30/81 ( 38%)] Loss: 0.2414 (0.206) Acc@1: 95.3 (94.8) Time: 0.949s LR: 4.655e-04 Data: 0.002s
+Train: 17 [  40/81 ( 50%)] Loss: 0.2039 (0.201) Acc@1: 96.9 (95.1) Time: 0.459s LR: 4.655e-04 Data: 0.001s
+Train: 17 [  50/81 ( 62%)] Loss: 0.2611 (0.201) Acc@1: 89.1 (95.0) Time: 0.938s LR: 4.655e-04 Data: 0.002s
+Train: 17 [  60/81 ( 75%)] Loss: 0.2409 (0.203) Acc@1: 93.8 (95.1) Time: 0.460s LR: 4.655e-04 Data: 0.001s
+Train: 17 [  70/81 ( 88%)] Loss: 0.3654 (0.210) Acc@1: 85.9 (94.9) Time: 0.945s LR: 4.655e-04 Data: 0.002s
+Train: 17 [  80/81 (100%)] Loss: 0.2113 (0.210) Acc@1: 96.9 (94.9) Time: 0.940s LR: 4.655e-04 Data: 0.074s
+Test: [   0/7] Time: 0.640 (0.640) Loss:  0.4545 (0.4545) Acc@1: 85.9375 (85.9375)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-17.pth.tar', 0.11505232988571634)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-15.pth.tar', 0.17100491742698515)
+
+Epoch 18/100 - Train Loss: 0.2095 - Val Acc: 95.5102 - Best Acc: 95.5102 (epoch 18) - Val Loss: 0.1151 (best: 0.1151) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 18 [   0/81 (  0%)] Loss: 0.3003 (0.300) Acc@1: 90.6 (90.6) Time: 1.230s LR: 4.615e-04 Data: 0.402s
+Train: 18 [  10/81 ( 12%)] Loss: 0.1721 (0.196) Acc@1: 96.9 (95.7) Time: 0.935s LR: 4.615e-04 Data: 0.001s
+Train: 18 [  20/81 ( 25%)] Loss: 0.2897 (0.215) Acc@1: 93.8 (94.9) Time: 0.474s LR: 4.615e-04 Data: 0.001s
+Train: 18 [  30/81 ( 38%)] Loss: 0.1801 (0.206) Acc@1: 96.9 (95.5) Time: 0.938s LR: 4.615e-04 Data: 0.002s
+Train: 18 [  40/81 ( 50%)] Loss: 0.2817 (0.202) Acc@1: 92.2 (95.7) Time: 0.467s LR: 4.615e-04 Data: 0.002s
+Train: 18 [  50/81 ( 62%)] Loss: 0.1339 (0.205) Acc@1: 100. (95.5) Time: 0.944s LR: 4.615e-04 Data: 0.001s
+Train: 18 [  60/81 ( 75%)] Loss: 0.2850 (0.206) Acc@1: 90.6 (95.4) Time: 0.466s LR: 4.615e-04 Data: 0.002s
+Train: 18 [  70/81 ( 88%)] Loss: 0.1986 (0.210) Acc@1: 95.3 (95.4) Time: 0.937s LR: 4.615e-04 Data: 0.002s
+Train: 18 [  80/81 (100%)] Loss: 0.1424 (0.205) Acc@1: 96.9 (95.5) Time: 0.997s LR: 4.615e-04 Data: 0.094s
+Test: [   0/7] Time: 0.668 (0.668) Loss:  0.4134 (0.4134) Acc@1: 82.8125 (82.8125)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-17.pth.tar', 0.11505232988571634)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-18.pth.tar', 0.14512593332602053)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-9.pth.tar', 0.15496215577028236)
+
+Epoch 19/100 - Train Loss: 0.2054 - Val Acc: 94.8980 - Best Acc: 95.5102 (epoch 18) - Val Loss: 0.1451 (best: 0.1151) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 19 [   0/81 (  0%)] Loss: 0.1363 (0.136) Acc@1: 96.9 (96.9) Time: 1.215s LR: 4.572e-04 Data: 0.425s
+Train: 19 [  10/81 ( 12%)] Loss: 0.3185 (0.188) Acc@1: 90.6 (96.0) Time: 0.937s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  20/81 ( 25%)] Loss: 0.2449 (0.189) Acc@1: 95.3 (96.1) Time: 0.459s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  30/81 ( 38%)] Loss: 0.1671 (0.197) Acc@1: 96.9 (95.7) Time: 0.935s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  40/81 ( 50%)] Loss: 0.1847 (0.200) Acc@1: 92.2 (95.4) Time: 0.468s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  50/81 ( 62%)] Loss: 0.3243 (0.210) Acc@1: 87.5 (95.0) Time: 0.991s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  60/81 ( 75%)] Loss: 0.1666 (0.211) Acc@1: 96.9 (95.0) Time: 0.464s LR: 4.572e-04 Data: 0.001s
+Train: 19 [  70/81 ( 88%)] Loss: 0.2007 (0.213) Acc@1: 93.8 (95.0) Time: 0.938s LR: 4.572e-04 Data: 0.002s
+Train: 19 [  80/81 (100%)] Loss: 0.1988 (0.212) Acc@1: 96.9 (95.1) Time: 1.049s LR: 4.572e-04 Data: 0.101s
+Test: [   0/7] Time: 0.678 (0.678) Loss:  0.4632 (0.4632) Acc@1: 84.3750 (84.3750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-17.pth.tar', 0.11505232988571634)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-19.pth.tar', 0.11993135080045583)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-18.pth.tar', 0.14512593332602053)
+
+Epoch 20/100 - Train Loss: 0.2121 - Val Acc: 96.9388 - Best Acc: 95.5102 (epoch 18) - Val Loss: 0.1199 (best: 0.1151) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 20 [   0/81 (  0%)] Loss: 0.1801 (0.180) Acc@1: 95.3 (95.3) Time: 1.261s LR: 4.527e-04 Data: 0.442s
+Train: 20 [  10/81 ( 12%)] Loss: 0.2718 (0.181) Acc@1: 89.1 (95.6) Time: 0.940s LR: 4.527e-04 Data: 0.001s
+Train: 20 [  20/81 ( 25%)] Loss: 0.1790 (0.189) Acc@1: 95.3 (95.7) Time: 0.467s LR: 4.527e-04 Data: 0.001s
+Train: 20 [  30/81 ( 38%)] Loss: 0.1725 (0.183) Acc@1: 96.9 (96.2) Time: 0.941s LR: 4.527e-04 Data: 0.002s
+Train: 20 [  40/81 ( 50%)] Loss: 0.2298 (0.192) Acc@1: 93.8 (95.9) Time: 0.462s LR: 4.527e-04 Data: 0.002s
+Train: 20 [  50/81 ( 62%)] Loss: 0.2899 (0.203) Acc@1: 92.2 (95.6) Time: 0.947s LR: 4.527e-04 Data: 0.001s
+Train: 20 [  60/81 ( 75%)] Loss: 0.2189 (0.200) Acc@1: 93.8 (95.5) Time: 0.467s LR: 4.527e-04 Data: 0.002s
+Train: 20 [  70/81 ( 88%)] Loss: 0.1710 (0.200) Acc@1: 95.3 (95.4) Time: 0.941s LR: 4.527e-04 Data: 0.002s
+Train: 20 [  80/81 (100%)] Loss: 0.1399 (0.197) Acc@1: 98.4 (95.6) Time: 1.035s LR: 4.527e-04 Data: 0.103s
+Test: [   0/7] Time: 0.716 (0.716) Loss:  0.7497 (0.7497) Acc@1: 71.8750 (71.8750)
+Epoch 21/100 - Train Loss: 0.1966 - Val Acc: 93.2653 - Best Acc: 95.5102 (epoch 18) - Val Loss: 0.1915 (best: 0.1151) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 21 [   0/81 (  0%)] Loss: 0.1598 (0.160) Acc@1: 95.3 (95.3) Time: 1.184s LR: 4.481e-04 Data: 0.392s
+Train: 21 [  10/81 ( 12%)] Loss: 0.1588 (0.191) Acc@1: 96.9 (96.0) Time: 0.935s LR: 4.481e-04 Data: 0.003s
+Train: 21 [  20/81 ( 25%)] Loss: 0.1504 (0.188) Acc@1: 100. (96.3) Time: 0.459s LR: 4.481e-04 Data: 0.001s
+Train: 21 [  30/81 ( 38%)] Loss: 0.1338 (0.187) Acc@1: 96.9 (96.1) Time: 0.947s LR: 4.481e-04 Data: 0.002s
+Train: 21 [  40/81 ( 50%)] Loss: 0.1095 (0.191) Acc@1: 100. (96.1) Time: 0.465s LR: 4.481e-04 Data: 0.002s
+Train: 21 [  50/81 ( 62%)] Loss: 0.1375 (0.194) Acc@1: 98.4 (96.0) Time: 0.938s LR: 4.481e-04 Data: 0.002s
+Train: 21 [  60/81 ( 75%)] Loss: 0.2741 (0.193) Acc@1: 95.3 (96.1) Time: 0.467s LR: 4.481e-04 Data: 0.001s
+Train: 21 [  70/81 ( 88%)] Loss: 0.1745 (0.189) Acc@1: 98.4 (96.1) Time: 0.945s LR: 4.481e-04 Data: 0.001s
+Train: 21 [  80/81 (100%)] Loss: 0.1624 (0.188) Acc@1: 96.9 (96.1) Time: 1.040s LR: 4.481e-04 Data: 0.091s
+Test: [   0/7] Time: 0.712 (0.712) Loss:  0.4101 (0.4101) Acc@1: 87.5000 (87.5000)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-21.pth.tar', 0.09524791891477546)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-17.pth.tar', 0.11505232988571634)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-19.pth.tar', 0.11993135080045583)
+
+Epoch 22/100 - Train Loss: 0.1882 - Val Acc: 97.1429 - Best Acc: 97.1429 (epoch 22) - Val Loss: 0.0952 (best: 0.0952) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 22 [   0/81 (  0%)] Loss: 0.1637 (0.164) Acc@1: 95.3 (95.3) Time: 1.187s LR: 4.432e-04 Data: 0.431s
+Train: 22 [  10/81 ( 12%)] Loss: 0.2471 (0.189) Acc@1: 92.2 (95.9) Time: 0.935s LR: 4.432e-04 Data: 0.002s
+Train: 22 [  20/81 ( 25%)] Loss: 0.2373 (0.178) Acc@1: 95.3 (96.3) Time: 0.471s LR: 4.432e-04 Data: 0.001s
+Train: 22 [  30/81 ( 38%)] Loss: 0.2064 (0.184) Acc@1: 95.3 (96.1) Time: 0.945s LR: 4.432e-04 Data: 0.002s
+Train: 22 [  40/81 ( 50%)] Loss: 0.2234 (0.181) Acc@1: 93.8 (96.1) Time: 0.459s LR: 4.432e-04 Data: 0.001s
+Train: 22 [  50/81 ( 62%)] Loss: 0.1308 (0.181) Acc@1: 98.4 (96.2) Time: 0.941s LR: 4.432e-04 Data: 0.002s
+Train: 22 [  60/81 ( 75%)] Loss: 0.09843 (0.176) Acc@1: 100. (96.4) Time: 0.458s LR: 4.432e-04 Data: 0.001s
+Train: 22 [  70/81 ( 88%)] Loss: 0.2462 (0.181) Acc@1: 96.9 (96.3) Time: 0.940s LR: 4.432e-04 Data: 0.002s
+Train: 22 [  80/81 (100%)] Loss: 0.2229 (0.184) Acc@1: 93.8 (96.2) Time: 0.962s LR: 4.432e-04 Data: 0.094s
+Test: [   0/7] Time: 0.714 (0.714) Loss:  0.6041 (0.6041) Acc@1: 78.1250 (78.1250)
+Epoch 23/100 - Train Loss: 0.1839 - Val Acc: 95.9184 - Best Acc: 97.1429 (epoch 22) - Val Loss: 0.1223 (best: 0.0952) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 23 [   0/81 (  0%)] Loss: 0.1592 (0.159) Acc@1: 96.9 (96.9) Time: 1.162s LR: 4.382e-04 Data: 0.388s
+Train: 23 [  10/81 ( 12%)] Loss: 0.1585 (0.178) Acc@1: 96.9 (96.0) Time: 0.943s LR: 4.382e-04 Data: 0.001s
+Train: 23 [  20/81 ( 25%)] Loss: 0.1927 (0.174) Acc@1: 98.4 (96.4) Time: 0.464s LR: 4.382e-04 Data: 0.001s
+Train: 23 [  30/81 ( 38%)] Loss: 0.1426 (0.178) Acc@1: 98.4 (96.3) Time: 0.944s LR: 4.382e-04 Data: 0.002s
+Train: 23 [  40/81 ( 50%)] Loss: 0.2089 (0.178) Acc@1: 95.3 (96.3) Time: 0.468s LR: 4.382e-04 Data: 0.001s
+Train: 23 [  50/81 ( 62%)] Loss: 0.1531 (0.174) Acc@1: 95.3 (96.4) Time: 0.997s LR: 4.382e-04 Data: 0.002s
+Train: 23 [  60/81 ( 75%)] Loss: 0.2198 (0.171) Acc@1: 93.8 (96.4) Time: 0.470s LR: 4.382e-04 Data: 0.002s
+Train: 23 [  70/81 ( 88%)] Loss: 0.1685 (0.173) Acc@1: 96.9 (96.3) Time: 0.951s LR: 4.382e-04 Data: 0.002s
+Train: 23 [  80/81 (100%)] Loss: 0.1793 (0.173) Acc@1: 96.9 (96.3) Time: 1.036s LR: 4.382e-04 Data: 0.107s
+Test: [   0/7] Time: 0.739 (0.739) Loss:  0.2935 (0.2935) Acc@1: 92.1875 (92.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-21.pth.tar', 0.09524791891477546)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-23.pth.tar', 0.09780179967685622)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-17.pth.tar', 0.11505232988571634)
+
+Epoch 24/100 - Train Loss: 0.1735 - Val Acc: 96.5306 - Best Acc: 97.1429 (epoch 22) - Val Loss: 0.0978 (best: 0.0952) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 24 [   0/81 (  0%)] Loss: 0.1433 (0.143) Acc@1: 100. (100.) Time: 1.229s LR: 4.329e-04 Data: 0.399s
+Train: 24 [  10/81 ( 12%)] Loss: 0.1883 (0.156) Acc@1: 98.4 (97.9) Time: 0.935s LR: 4.329e-04 Data: 0.002s
+Train: 24 [  20/81 ( 25%)] Loss: 0.1667 (0.162) Acc@1: 96.9 (97.2) Time: 0.464s LR: 4.329e-04 Data: 0.002s
+Train: 24 [  30/81 ( 38%)] Loss: 0.1358 (0.158) Acc@1: 98.4 (97.3) Time: 0.942s LR: 4.329e-04 Data: 0.002s
+Train: 24 [  40/81 ( 50%)] Loss: 0.1414 (0.165) Acc@1: 96.9 (97.1) Time: 0.475s LR: 4.329e-04 Data: 0.001s
+Train: 24 [  50/81 ( 62%)] Loss: 0.2905 (0.164) Acc@1: 92.2 (97.1) Time: 0.939s LR: 4.329e-04 Data: 0.001s
+Train: 24 [  60/81 ( 75%)] Loss: 0.1400 (0.168) Acc@1: 96.9 (97.0) Time: 0.459s LR: 4.329e-04 Data: 0.001s
+Train: 24 [  70/81 ( 88%)] Loss: 0.1784 (0.165) Acc@1: 95.3 (97.0) Time: 0.943s LR: 4.329e-04 Data: 0.001s
+Train: 24 [  80/81 (100%)] Loss: 0.1458 (0.168) Acc@1: 98.4 (96.8) Time: 0.998s LR: 4.329e-04 Data: 0.082s
+Test: [   0/7] Time: 0.706 (0.706) Loss:  0.4417 (0.4417) Acc@1: 84.3750 (84.3750)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-24.pth.tar', 0.08985657162812291)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-21.pth.tar', 0.09524791891477546)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-23.pth.tar', 0.09780179967685622)
+
+Epoch 25/100 - Train Loss: 0.1679 - Val Acc: 97.3469 - Best Acc: 97.3469 (epoch 25) - Val Loss: 0.0899 (best: 0.0899) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 25 [   0/81 (  0%)] Loss: 0.1130 (0.113) Acc@1: 100. (100.) Time: 1.247s LR: 4.275e-04 Data: 0.430s
+Train: 25 [  10/81 ( 12%)] Loss: 0.1487 (0.161) Acc@1: 98.4 (97.6) Time: 0.942s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  20/81 ( 25%)] Loss: 0.1722 (0.151) Acc@1: 93.8 (97.6) Time: 0.463s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  30/81 ( 38%)] Loss: 0.1194 (0.151) Acc@1: 98.4 (97.3) Time: 0.936s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  40/81 ( 50%)] Loss: 0.2111 (0.153) Acc@1: 95.3 (97.2) Time: 0.463s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  50/81 ( 62%)] Loss: 0.3051 (0.161) Acc@1: 92.2 (97.0) Time: 0.998s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  60/81 ( 75%)] Loss: 0.2543 (0.160) Acc@1: 92.2 (97.0) Time: 0.467s LR: 4.275e-04 Data: 0.001s
+Train: 25 [  70/81 ( 88%)] Loss: 0.1986 (0.164) Acc@1: 93.8 (96.7) Time: 0.950s LR: 4.275e-04 Data: 0.002s
+Train: 25 [  80/81 (100%)] Loss: 0.1176 (0.161) Acc@1: 98.4 (96.8) Time: 0.988s LR: 4.275e-04 Data: 0.091s
+Test: [   0/7] Time: 0.739 (0.739) Loss:  0.3230 (0.3230) Acc@1: 85.9375 (85.9375)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-25.pth.tar', 0.07752567103930882)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-24.pth.tar', 0.08985657162812291)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-21.pth.tar', 0.09524791891477546)
+
+Epoch 26/100 - Train Loss: 0.1611 - Val Acc: 97.1429 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.0775 (best: 0.0775) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 26 [   0/81 (  0%)] Loss: 0.1724 (0.172) Acc@1: 95.3 (95.3) Time: 1.257s LR: 4.219e-04 Data: 0.473s
+Train: 26 [  10/81 ( 12%)] Loss: 0.2025 (0.175) Acc@1: 92.2 (96.6) Time: 0.939s LR: 4.219e-04 Data: 0.002s
+Train: 26 [  20/81 ( 25%)] Loss: 0.1843 (0.173) Acc@1: 96.9 (96.7) Time: 0.468s LR: 4.219e-04 Data: 0.002s
+Train: 26 [  30/81 ( 38%)] Loss: 0.1016 (0.171) Acc@1: 100. (96.8) Time: 0.944s LR: 4.219e-04 Data: 0.001s
+Train: 26 [  40/81 ( 50%)] Loss: 0.1240 (0.174) Acc@1: 98.4 (96.7) Time: 0.465s LR: 4.219e-04 Data: 0.001s
+Train: 26 [  50/81 ( 62%)] Loss: 0.2295 (0.175) Acc@1: 95.3 (96.7) Time: 0.939s LR: 4.219e-04 Data: 0.001s
+Train: 26 [  60/81 ( 75%)] Loss: 0.1503 (0.178) Acc@1: 98.4 (96.5) Time: 0.467s LR: 4.219e-04 Data: 0.001s
+Train: 26 [  70/81 ( 88%)] Loss: 0.1515 (0.175) Acc@1: 96.9 (96.6) Time: 0.941s LR: 4.219e-04 Data: 0.002s
+Train: 26 [  80/81 (100%)] Loss: 0.1227 (0.173) Acc@1: 98.4 (96.6) Time: 0.977s LR: 4.219e-04 Data: 0.079s
+Test: [   0/7] Time: 0.744 (0.744) Loss:  0.7827 (0.7827) Acc@1: 75.0000 (75.0000)
+Epoch 27/100 - Train Loss: 0.1727 - Val Acc: 95.1020 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.1722 (best: 0.0775) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 27 [   0/81 (  0%)] Loss: 0.1822 (0.182) Acc@1: 96.9 (96.9) Time: 1.254s LR: 4.162e-04 Data: 0.428s
+Train: 27 [  10/81 ( 12%)] Loss: 0.1901 (0.158) Acc@1: 95.3 (97.0) Time: 0.941s LR: 4.162e-04 Data: 0.002s
+Train: 27 [  20/81 ( 25%)] Loss: 0.1478 (0.161) Acc@1: 98.4 (96.9) Time: 0.464s LR: 4.162e-04 Data: 0.001s
+Train: 27 [  30/81 ( 38%)] Loss: 0.1963 (0.159) Acc@1: 93.8 (97.1) Time: 0.952s LR: 4.162e-04 Data: 0.002s
+Train: 27 [  40/81 ( 50%)] Loss: 0.2609 (0.163) Acc@1: 92.2 (96.8) Time: 0.467s LR: 4.162e-04 Data: 0.001s
+Train: 27 [  50/81 ( 62%)] Loss: 0.2602 (0.163) Acc@1: 96.9 (97.1) Time: 0.945s LR: 4.162e-04 Data: 0.002s
+Train: 27 [  60/81 ( 75%)] Loss: 0.1394 (0.165) Acc@1: 98.4 (96.9) Time: 0.468s LR: 4.162e-04 Data: 0.001s
+Train: 27 [  70/81 ( 88%)] Loss: 0.1724 (0.163) Acc@1: 95.3 (97.0) Time: 1.056s LR: 4.162e-04 Data: 0.002s
+Train: 27 [  80/81 (100%)] Loss: 0.1538 (0.161) Acc@1: 96.9 (97.1) Time: 1.629s LR: 4.162e-04 Data: 0.227s
+Test: [   0/7] Time: 1.171 (1.171) Loss:  0.5583 (0.5583) Acc@1: 78.1250 (78.1250)
+Epoch 28/100 - Train Loss: 0.1613 - Val Acc: 95.9184 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.1097 (best: 0.0775) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 28 [   0/81 (  0%)] Loss: 0.1058 (0.106) Acc@1: 98.4 (98.4) Time: 2.341s LR: 4.103e-04 Data: 0.987s
+Train: 28 [  10/81 ( 12%)] Loss: 0.1230 (0.156) Acc@1: 98.4 (97.0) Time: 1.426s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  20/81 ( 25%)] Loss: 0.1788 (0.154) Acc@1: 96.9 (97.3) Time: 0.709s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  30/81 ( 38%)] Loss: 0.1155 (0.155) Acc@1: 98.4 (97.4) Time: 1.438s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  40/81 ( 50%)] Loss: 0.2332 (0.157) Acc@1: 93.8 (97.2) Time: 0.683s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  50/81 ( 62%)] Loss: 0.2359 (0.161) Acc@1: 95.3 (97.1) Time: 1.388s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  60/81 ( 75%)] Loss: 0.1137 (0.161) Acc@1: 98.4 (97.1) Time: 0.711s LR: 4.103e-04 Data: 0.001s
+Train: 28 [  70/81 ( 88%)] Loss: 0.2644 (0.161) Acc@1: 93.8 (97.0) Time: 1.419s LR: 4.103e-04 Data: 0.002s
+Train: 28 [  80/81 (100%)] Loss: 0.1792 (0.161) Acc@1: 95.3 (97.0) Time: 1.585s LR: 4.103e-04 Data: 0.194s
+Test: [   0/7] Time: 1.418 (1.418) Loss:  0.4981 (0.4981) Acc@1: 81.2500 (81.2500)
+Epoch 29/100 - Train Loss: 0.1608 - Val Acc: 95.5102 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.1152 (best: 0.0775) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 29 [   0/81 (  0%)] Loss: 0.2173 (0.217) Acc@1: 92.2 (92.2) Time: 1.890s LR: 4.042e-04 Data: 0.675s
+Train: 29 [  10/81 ( 12%)] Loss: 0.1210 (0.164) Acc@1: 100. (96.7) Time: 1.422s LR: 4.042e-04 Data: 0.002s
+Train: 29 [  20/81 ( 25%)] Loss: 0.2445 (0.166) Acc@1: 93.8 (96.7) Time: 0.702s LR: 4.042e-04 Data: 0.001s
+Train: 29 [  30/81 ( 38%)] Loss: 0.1410 (0.159) Acc@1: 95.3 (96.8) Time: 1.422s LR: 4.042e-04 Data: 0.001s
+Train: 29 [  40/81 ( 50%)] Loss: 0.1357 (0.155) Acc@1: 95.3 (97.0) Time: 0.699s LR: 4.042e-04 Data: 0.001s
+Train: 29 [  50/81 ( 62%)] Loss: 0.1232 (0.153) Acc@1: 98.4 (97.0) Time: 1.429s LR: 4.042e-04 Data: 0.002s
+Train: 29 [  60/81 ( 75%)] Loss: 0.1818 (0.150) Acc@1: 93.8 (97.1) Time: 0.711s LR: 4.042e-04 Data: 0.001s
+Train: 29 [  70/81 ( 88%)] Loss: 0.1680 (0.149) Acc@1: 95.3 (97.1) Time: 1.408s LR: 4.042e-04 Data: 0.002s
+Train: 29 [  80/81 (100%)] Loss: 0.3187 (0.153) Acc@1: 92.2 (97.0) Time: 1.585s LR: 4.042e-04 Data: 0.193s
+Test: [   0/7] Time: 1.156 (1.156) Loss:  0.3120 (0.3120) Acc@1: 89.0625 (89.0625)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-25.pth.tar', 0.07752567103930882)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-29.pth.tar', 0.08730156695356174)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-24.pth.tar', 0.08985657162812291)
+
+Epoch 30/100 - Train Loss: 0.1529 - Val Acc: 97.3469 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.0873 (best: 0.0775) - Patience: 4/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 30 [   0/81 (  0%)] Loss: 0.1227 (0.123) Acc@1: 98.4 (98.4) Time: 2.549s LR: 3.980e-04 Data: 1.096s
+Train: 30 [  10/81 ( 12%)] Loss: 0.1894 (0.142) Acc@1: 95.3 (97.6) Time: 1.396s LR: 3.980e-04 Data: 0.002s
+Train: 30 [  20/81 ( 25%)] Loss: 0.1020 (0.148) Acc@1: 100. (97.7) Time: 0.700s LR: 3.980e-04 Data: 0.001s
+Train: 30 [  30/81 ( 38%)] Loss: 0.1678 (0.151) Acc@1: 98.4 (97.5) Time: 1.418s LR: 3.980e-04 Data: 0.001s
+Train: 30 [  40/81 ( 50%)] Loss: 0.1070 (0.143) Acc@1: 100. (97.8) Time: 0.468s LR: 3.980e-04 Data: 0.001s
+Train: 30 [  50/81 ( 62%)] Loss: 0.1235 (0.142) Acc@1: 98.4 (97.7) Time: 1.395s LR: 3.980e-04 Data: 0.002s
+Train: 30 [  60/81 ( 75%)] Loss: 0.1335 (0.145) Acc@1: 98.4 (97.7) Time: 0.464s LR: 3.980e-04 Data: 0.002s
+Train: 30 [  70/81 ( 88%)] Loss: 0.08827 (0.144) Acc@1: 100. (97.8) Time: 1.404s LR: 3.980e-04 Data: 0.001s
+Train: 30 [  80/81 (100%)] Loss: 0.1565 (0.144) Acc@1: 96.9 (97.7) Time: 1.635s LR: 3.980e-04 Data: 0.113s
+Test: [   0/7] Time: 1.002 (1.002) Loss:  0.3173 (0.3173) Acc@1: 87.5000 (87.5000)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-25.pth.tar', 0.07752567103930882)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-30.pth.tar', 0.07976058508668626)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-29.pth.tar', 0.08730156695356174)
+
+Epoch 31/100 - Train Loss: 0.1440 - Val Acc: 97.3469 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.0798 (best: 0.0775) - Patience: 5/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 31 [   0/81 (  0%)] Loss: 0.1473 (0.147) Acc@1: 95.3 (95.3) Time: 1.244s LR: 3.916e-04 Data: 0.407s
+Train: 31 [  10/81 ( 12%)] Loss: 0.1478 (0.155) Acc@1: 98.4 (97.0) Time: 1.406s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  20/81 ( 25%)] Loss: 0.1295 (0.147) Acc@1: 96.9 (97.2) Time: 0.692s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  30/81 ( 38%)] Loss: 0.1570 (0.147) Acc@1: 96.9 (97.3) Time: 1.402s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  40/81 ( 50%)] Loss: 0.1349 (0.144) Acc@1: 100. (97.6) Time: 0.692s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  50/81 ( 62%)] Loss: 0.1104 (0.150) Acc@1: 98.4 (97.3) Time: 1.394s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  60/81 ( 75%)] Loss: 0.1042 (0.146) Acc@1: 98.4 (97.5) Time: 0.693s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  70/81 ( 88%)] Loss: 0.1547 (0.148) Acc@1: 96.9 (97.5) Time: 1.455s LR: 3.916e-04 Data: 0.001s
+Train: 31 [  80/81 (100%)] Loss: 0.1559 (0.148) Acc@1: 95.3 (97.4) Time: 1.006s LR: 3.916e-04 Data: 0.089s
+Test: [   0/7] Time: 0.637 (0.637) Loss:  0.5061 (0.5061) Acc@1: 79.6875 (79.6875)
+Epoch 32/100 - Train Loss: 0.1482 - Val Acc: 96.9388 - Best Acc: 97.1429 (epoch 26) - Val Loss: 0.0912 (best: 0.0775) - Patience: 6/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 32 [   0/81 (  0%)] Loss: 0.09732 (0.0973) Acc@1: 98.4 (98.4) Time: 1.235s LR: 3.851e-04 Data: 0.413s
+Train: 32 [  10/81 ( 12%)] Loss: 0.09853 (0.156) Acc@1: 100. (97.4) Time: 0.948s LR: 3.851e-04 Data: 0.002s
+Train: 32 [  20/81 ( 25%)] Loss: 0.1280 (0.145) Acc@1: 98.4 (97.8) Time: 0.477s LR: 3.851e-04 Data: 0.001s
+Train: 32 [  30/81 ( 38%)] Loss: 0.2327 (0.147) Acc@1: 93.8 (97.4) Time: 0.939s LR: 3.851e-04 Data: 0.001s
+Train: 32 [  40/81 ( 50%)] Loss: 0.1764 (0.148) Acc@1: 95.3 (97.3) Time: 0.464s LR: 3.851e-04 Data: 0.001s
+Train: 32 [  50/81 ( 62%)] Loss: 0.1291 (0.148) Acc@1: 96.9 (97.4) Time: 1.006s LR: 3.851e-04 Data: 0.002s
+Train: 32 [  60/81 ( 75%)] Loss: 0.1329 (0.148) Acc@1: 98.4 (97.4) Time: 0.467s LR: 3.851e-04 Data: 0.001s
+Train: 32 [  70/81 ( 88%)] Loss: 0.1387 (0.146) Acc@1: 98.4 (97.5) Time: 0.940s LR: 3.851e-04 Data: 0.002s
+Train: 32 [  80/81 (100%)] Loss: 0.1493 (0.146) Acc@1: 96.9 (97.5) Time: 1.023s LR: 3.851e-04 Data: 0.100s
+Test: [   0/7] Time: 0.716 (0.716) Loss:  0.3271 (0.3271) Acc@1: 85.9375 (85.9375)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-32.pth.tar', 0.07299421165062457)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-25.pth.tar', 0.07752567103930882)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-30.pth.tar', 0.07976058508668626)
+
+Epoch 33/100 - Train Loss: 0.1457 - Val Acc: 97.5510 - Best Acc: 97.5510 (epoch 33) - Val Loss: 0.0730 (best: 0.0730) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 33 [   0/81 (  0%)] Loss: 0.1390 (0.139) Acc@1: 98.4 (98.4) Time: 1.236s LR: 3.785e-04 Data: 0.434s
+Train: 33 [  10/81 ( 12%)] Loss: 0.1649 (0.126) Acc@1: 96.9 (98.3) Time: 0.938s LR: 3.785e-04 Data: 0.002s
+Train: 33 [  20/81 ( 25%)] Loss: 0.1142 (0.141) Acc@1: 100. (97.5) Time: 0.461s LR: 3.785e-04 Data: 0.001s
+Train: 33 [  30/81 ( 38%)] Loss: 0.1192 (0.144) Acc@1: 98.4 (97.4) Time: 0.949s LR: 3.785e-04 Data: 0.001s
+Train: 33 [  40/81 ( 50%)] Loss: 0.2482 (0.146) Acc@1: 93.8 (97.4) Time: 0.466s LR: 3.785e-04 Data: 0.001s
+Train: 33 [  50/81 ( 62%)] Loss: 0.1451 (0.146) Acc@1: 96.9 (97.4) Time: 0.945s LR: 3.785e-04 Data: 0.001s
+Train: 33 [  60/81 ( 75%)] Loss: 0.1187 (0.142) Acc@1: 98.4 (97.5) Time: 0.463s LR: 3.785e-04 Data: 0.001s
+Train: 33 [  70/81 ( 88%)] Loss: 0.1205 (0.139) Acc@1: 98.4 (97.6) Time: 0.943s LR: 3.785e-04 Data: 0.002s
+Train: 33 [  80/81 (100%)] Loss: 0.1140 (0.139) Acc@1: 98.4 (97.7) Time: 1.001s LR: 3.785e-04 Data: 0.084s
+Test: [   0/7] Time: 0.644 (0.644) Loss:  0.2150 (0.2150) Acc@1: 92.1875 (92.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-33.pth.tar', 0.052094595666442596)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-32.pth.tar', 0.07299421165062457)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-25.pth.tar', 0.07752567103930882)
+
+Epoch 34/100 - Train Loss: 0.1388 - Val Acc: 98.1633 - Best Acc: 98.1633 (epoch 34) - Val Loss: 0.0521 (best: 0.0521) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 34 [   0/81 (  0%)] Loss: 0.09114 (0.0911) Acc@1: 100. (100.) Time: 1.073s LR: 3.717e-04 Data: 0.429s
+Train: 34 [  10/81 ( 12%)] Loss: 0.1140 (0.129) Acc@1: 98.4 (98.6) Time: 0.709s LR: 3.717e-04 Data: 0.001s
+Train: 34 [  20/81 ( 25%)] Loss: 0.1140 (0.133) Acc@1: 98.4 (98.1) Time: 0.213s LR: 3.717e-04 Data: 0.001s
+Train: 34 [  30/81 ( 38%)] Loss: 0.1152 (0.133) Acc@1: 98.4 (97.8) Time: 0.493s LR: 3.717e-04 Data: 0.001s
+Train: 34 [  40/81 ( 50%)] Loss: 0.1072 (0.133) Acc@1: 98.4 (97.8) Time: 0.214s LR: 3.717e-04 Data: 0.001s
+Train: 34 [  50/81 ( 62%)] Loss: 0.1587 (0.137) Acc@1: 96.9 (97.7) Time: 0.427s LR: 3.717e-04 Data: 0.002s
+Train: 34 [  60/81 ( 75%)] Loss: 0.1556 (0.139) Acc@1: 96.9 (97.6) Time: 0.213s LR: 3.717e-04 Data: 0.001s
+Train: 34 [  70/81 ( 88%)] Loss: 0.1562 (0.138) Acc@1: 95.3 (97.7) Time: 0.543s LR: 3.717e-04 Data: 0.002s
+Train: 34 [  80/81 (100%)] Loss: 0.1799 (0.137) Acc@1: 95.3 (97.7) Time: 0.639s LR: 3.717e-04 Data: 0.095s
+Test: [   0/7] Time: 0.544 (0.544) Loss:  0.3461 (0.3461) Acc@1: 92.1875 (92.1875)
+Epoch 35/100 - Train Loss: 0.1373 - Val Acc: 97.7551 - Best Acc: 98.1633 (epoch 34) - Val Loss: 0.0875 (best: 0.0521) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 35 [   0/81 (  0%)] Loss: 0.1694 (0.169) Acc@1: 95.3 (95.3) Time: 0.957s LR: 3.649e-04 Data: 0.393s
+Train: 35 [  10/81 ( 12%)] Loss: 0.1232 (0.135) Acc@1: 96.9 (97.6) Time: 0.930s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  20/81 ( 25%)] Loss: 0.08484 (0.142) Acc@1: 100. (97.5) Time: 0.472s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  30/81 ( 38%)] Loss: 0.1621 (0.133) Acc@1: 95.3 (97.8) Time: 0.947s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  40/81 ( 50%)] Loss: 0.1209 (0.137) Acc@1: 98.4 (97.7) Time: 0.469s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  50/81 ( 62%)] Loss: 0.1400 (0.135) Acc@1: 98.4 (97.9) Time: 0.947s LR: 3.649e-04 Data: 0.002s
+Train: 35 [  60/81 ( 75%)] Loss: 0.09309 (0.136) Acc@1: 100. (97.7) Time: 0.474s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  70/81 ( 88%)] Loss: 0.1617 (0.134) Acc@1: 96.9 (97.8) Time: 0.949s LR: 3.649e-04 Data: 0.001s
+Train: 35 [  80/81 (100%)] Loss: 0.09288 (0.133) Acc@1: 100. (97.8) Time: 1.155s LR: 3.649e-04 Data: 0.205s
+Test: [   0/7] Time: 1.113 (1.113) Loss:  0.2629 (0.2629) Acc@1: 90.6250 (90.6250)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-35.pth.tar', 0.04970103027869244)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-33.pth.tar', 0.052094595666442596)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-32.pth.tar', 0.07299421165062457)
+
+Epoch 36/100 - Train Loss: 0.1326 - Val Acc: 98.5714 - Best Acc: 98.5714 (epoch 36) - Val Loss: 0.0497 (best: 0.0497) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 36 [   0/81 (  0%)] Loss: 0.1103 (0.110) Acc@1: 100. (100.) Time: 1.471s LR: 3.579e-04 Data: 0.588s
+Train: 36 [  10/81 ( 12%)] Loss: 0.09625 (0.121) Acc@1: 100. (98.6) Time: 0.597s LR: 3.579e-04 Data: 0.001s
+Train: 36 [  20/81 ( 25%)] Loss: 0.1352 (0.139) Acc@1: 98.4 (98.2) Time: 0.249s LR: 3.579e-04 Data: 0.000s
+Train: 36 [  30/81 ( 38%)] Loss: 0.07981 (0.134) Acc@1: 100. (98.2) Time: 0.959s LR: 3.579e-04 Data: 0.001s
+Train: 36 [  40/81 ( 50%)] Loss: 0.1349 (0.136) Acc@1: 98.4 (98.2) Time: 0.466s LR: 3.579e-04 Data: 0.001s
+Train: 36 [  50/81 ( 62%)] Loss: 0.2204 (0.139) Acc@1: 95.3 (97.9) Time: 0.959s LR: 3.579e-04 Data: 0.002s
+Train: 36 [  60/81 ( 75%)] Loss: 0.08732 (0.142) Acc@1: 100. (97.7) Time: 0.472s LR: 3.579e-04 Data: 0.001s
+Train: 36 [  70/81 ( 88%)] Loss: 0.1157 (0.143) Acc@1: 98.4 (97.7) Time: 0.947s LR: 3.579e-04 Data: 0.001s
+Train: 36 [  80/81 (100%)] Loss: 0.1184 (0.142) Acc@1: 98.4 (97.7) Time: 1.137s LR: 3.579e-04 Data: 0.188s
+Test: [   0/7] Time: 1.005 (1.005) Loss:  0.4213 (0.4213) Acc@1: 85.9375 (85.9375)
+Epoch 37/100 - Train Loss: 0.1424 - Val Acc: 97.5510 - Best Acc: 98.5714 (epoch 36) - Val Loss: 0.0842 (best: 0.0497) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 37 [   0/81 (  0%)] Loss: 0.09625 (0.0962) Acc@1: 100. (100.) Time: 1.714s LR: 3.508e-04 Data: 0.876s
+Train: 37 [  10/81 ( 12%)] Loss: 0.1501 (0.124) Acc@1: 96.9 (98.3) Time: 0.932s LR: 3.508e-04 Data: 0.001s
+Train: 37 [  20/81 ( 25%)] Loss: 0.1320 (0.130) Acc@1: 98.4 (98.1) Time: 0.212s LR: 3.508e-04 Data: 0.001s
+Train: 37 [  30/81 ( 38%)] Loss: 0.1776 (0.132) Acc@1: 98.4 (98.1) Time: 0.949s LR: 3.508e-04 Data: 0.002s
+Train: 37 [  40/81 ( 50%)] Loss: 0.1168 (0.128) Acc@1: 96.9 (98.1) Time: 0.469s LR: 3.508e-04 Data: 0.001s
+Train: 37 [  50/81 ( 62%)] Loss: 0.1417 (0.123) Acc@1: 98.4 (98.4) Time: 0.949s LR: 3.508e-04 Data: 0.001s
+Train: 37 [  60/81 ( 75%)] Loss: 0.09623 (0.124) Acc@1: 100. (98.4) Time: 0.475s LR: 3.508e-04 Data: 0.000s
+Train: 37 [  70/81 ( 88%)] Loss: 0.1243 (0.127) Acc@1: 96.9 (98.3) Time: 0.957s LR: 3.508e-04 Data: 0.002s
+Train: 37 [  80/81 (100%)] Loss: 0.09144 (0.126) Acc@1: 100. (98.4) Time: 1.096s LR: 3.508e-04 Data: 0.144s
+Test: [   0/7] Time: 0.825 (0.825) Loss:  0.2056 (0.2056) Acc@1: 95.3125 (95.3125)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-35.pth.tar', 0.04970103027869244)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-33.pth.tar', 0.052094595666442596)
+
+Epoch 38/100 - Train Loss: 0.1258 - Val Acc: 98.9796 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0463 (best: 0.0463) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 38 [   0/81 (  0%)] Loss: 0.1328 (0.133) Acc@1: 95.3 (95.3) Time: 1.726s LR: 3.436e-04 Data: 0.839s
+Train: 38 [  10/81 ( 12%)] Loss: 0.1445 (0.113) Acc@1: 96.9 (98.4) Time: 0.925s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  20/81 ( 25%)] Loss: 0.2047 (0.122) Acc@1: 96.9 (98.2) Time: 0.211s LR: 3.436e-04 Data: 0.001s
+Train: 38 [  30/81 ( 38%)] Loss: 0.1279 (0.121) Acc@1: 96.9 (98.0) Time: 0.928s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  40/81 ( 50%)] Loss: 0.09877 (0.118) Acc@1: 98.4 (98.1) Time: 0.463s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  50/81 ( 62%)] Loss: 0.09441 (0.118) Acc@1: 100. (98.3) Time: 0.931s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  60/81 ( 75%)] Loss: 0.1786 (0.120) Acc@1: 95.3 (98.2) Time: 0.465s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  70/81 ( 88%)] Loss: 0.1328 (0.121) Acc@1: 96.9 (98.2) Time: 0.937s LR: 3.436e-04 Data: 0.002s
+Train: 38 [  80/81 (100%)] Loss: 0.1488 (0.122) Acc@1: 96.9 (98.1) Time: 1.133s LR: 3.436e-04 Data: 0.185s
+Test: [   0/7] Time: 1.012 (1.012) Loss:  0.2002 (0.2002) Acc@1: 96.8750 (96.8750)
+Epoch 39/100 - Train Loss: 0.1225 - Val Acc: 99.1837 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0569 (best: 0.0463) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 39 [   0/81 (  0%)] Loss: 0.1470 (0.147) Acc@1: 95.3 (95.3) Time: 1.674s LR: 3.363e-04 Data: 0.829s
+Train: 39 [  10/81 ( 12%)] Loss: 0.09942 (0.131) Acc@1: 100. (98.0) Time: 0.930s LR: 3.363e-04 Data: 0.002s
+Train: 39 [  20/81 ( 25%)] Loss: 0.09320 (0.125) Acc@1: 100. (98.4) Time: 0.215s LR: 3.363e-04 Data: 0.001s
+Train: 39 [  30/81 ( 38%)] Loss: 0.1015 (0.118) Acc@1: 100. (98.7) Time: 0.956s LR: 3.363e-04 Data: 0.001s
+Train: 39 [  40/81 ( 50%)] Loss: 0.1824 (0.122) Acc@1: 93.8 (98.4) Time: 0.464s LR: 3.363e-04 Data: 0.002s
+Train: 39 [  50/81 ( 62%)] Loss: 0.09169 (0.121) Acc@1: 100. (98.4) Time: 0.955s LR: 3.363e-04 Data: 0.001s
+Train: 39 [  60/81 ( 75%)] Loss: 0.09367 (0.123) Acc@1: 100. (98.4) Time: 0.474s LR: 3.363e-04 Data: 0.001s
+Train: 39 [  70/81 ( 88%)] Loss: 0.1832 (0.125) Acc@1: 96.9 (98.3) Time: 0.959s LR: 3.363e-04 Data: 0.002s
+Train: 39 [  80/81 (100%)] Loss: 0.2417 (0.127) Acc@1: 96.9 (98.2) Time: 1.114s LR: 3.363e-04 Data: 0.167s
+Test: [   0/7] Time: 0.783 (0.783) Loss:  0.3983 (0.3983) Acc@1: 87.5000 (87.5000)
+Epoch 40/100 - Train Loss: 0.1266 - Val Acc: 96.5306 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.1133 (best: 0.0463) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 40 [   0/81 (  0%)] Loss: 0.1046 (0.105) Acc@1: 98.4 (98.4) Time: 1.661s LR: 3.290e-04 Data: 0.795s
+Train: 40 [  10/81 ( 12%)] Loss: 0.1222 (0.115) Acc@1: 96.9 (98.4) Time: 0.933s LR: 3.290e-04 Data: 0.002s
+Train: 40 [  20/81 ( 25%)] Loss: 0.08814 (0.120) Acc@1: 100. (98.2) Time: 0.213s LR: 3.290e-04 Data: 0.002s
+Train: 40 [  30/81 ( 38%)] Loss: 0.1292 (0.122) Acc@1: 96.9 (98.2) Time: 0.946s LR: 3.290e-04 Data: 0.002s
+Train: 40 [  40/81 ( 50%)] Loss: 0.08966 (0.120) Acc@1: 98.4 (98.3) Time: 0.469s LR: 3.290e-04 Data: 0.001s
+Train: 40 [  50/81 ( 62%)] Loss: 0.1640 (0.125) Acc@1: 95.3 (98.0) Time: 0.956s LR: 3.290e-04 Data: 0.002s
+Train: 40 [  60/81 ( 75%)] Loss: 0.1282 (0.124) Acc@1: 98.4 (98.0) Time: 0.481s LR: 3.290e-04 Data: 0.001s
+Train: 40 [  70/81 ( 88%)] Loss: 0.09134 (0.123) Acc@1: 100. (98.1) Time: 0.956s LR: 3.290e-04 Data: 0.001s
+Train: 40 [  80/81 (100%)] Loss: 0.1527 (0.124) Acc@1: 96.9 (98.1) Time: 1.150s LR: 3.290e-04 Data: 0.199s
+Test: [   0/7] Time: 0.828 (0.828) Loss:  0.7766 (0.7766) Acc@1: 78.1250 (78.1250)
+Epoch 41/100 - Train Loss: 0.1235 - Val Acc: 96.7347 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.1192 (best: 0.0463) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 41 [   0/81 (  0%)] Loss: 0.09581 (0.0958) Acc@1: 100. (100.) Time: 1.666s LR: 3.216e-04 Data: 0.809s
+Train: 41 [  10/81 ( 12%)] Loss: 0.1795 (0.129) Acc@1: 95.3 (97.9) Time: 0.937s LR: 3.216e-04 Data: 0.002s
+Train: 41 [  20/81 ( 25%)] Loss: 0.1009 (0.130) Acc@1: 98.4 (98.1) Time: 0.211s LR: 3.216e-04 Data: 0.001s
+Train: 41 [  30/81 ( 38%)] Loss: 0.1285 (0.123) Acc@1: 95.3 (98.2) Time: 0.950s LR: 3.216e-04 Data: 0.001s
+Train: 41 [  40/81 ( 50%)] Loss: 0.1503 (0.119) Acc@1: 98.4 (98.5) Time: 0.466s LR: 3.216e-04 Data: 0.002s
+Train: 41 [  50/81 ( 62%)] Loss: 0.09443 (0.121) Acc@1: 100. (98.5) Time: 0.953s LR: 3.216e-04 Data: 0.002s
+Train: 41 [  60/81 ( 75%)] Loss: 0.1156 (0.119) Acc@1: 98.4 (98.6) Time: 0.474s LR: 3.216e-04 Data: 0.002s
+Train: 41 [  70/81 ( 88%)] Loss: 0.09451 (0.119) Acc@1: 100. (98.5) Time: 0.947s LR: 3.216e-04 Data: 0.002s
+Train: 41 [  80/81 (100%)] Loss: 0.1462 (0.121) Acc@1: 98.4 (98.5) Time: 1.169s LR: 3.216e-04 Data: 0.218s
+Test: [   0/7] Time: 0.822 (0.822) Loss:  0.3756 (0.3756) Acc@1: 87.5000 (87.5000)
+Epoch 42/100 - Train Loss: 0.1206 - Val Acc: 98.1633 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0712 (best: 0.0463) - Patience: 4/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 42 [   0/81 (  0%)] Loss: 0.1203 (0.120) Acc@1: 98.4 (98.4) Time: 1.697s LR: 3.141e-04 Data: 0.817s
+Train: 42 [  10/81 ( 12%)] Loss: 0.1078 (0.117) Acc@1: 98.4 (98.0) Time: 0.931s LR: 3.141e-04 Data: 0.003s
+Train: 42 [  20/81 ( 25%)] Loss: 0.09778 (0.113) Acc@1: 100. (98.4) Time: 0.212s LR: 3.141e-04 Data: 0.000s
+Train: 42 [  30/81 ( 38%)] Loss: 0.09211 (0.117) Acc@1: 100. (98.2) Time: 0.954s LR: 3.141e-04 Data: 0.002s
+Train: 42 [  40/81 ( 50%)] Loss: 0.09128 (0.116) Acc@1: 100. (98.4) Time: 0.475s LR: 3.141e-04 Data: 0.002s
+Train: 42 [  50/81 ( 62%)] Loss: 0.1418 (0.116) Acc@1: 98.4 (98.4) Time: 0.944s LR: 3.141e-04 Data: 0.002s
+Train: 42 [  60/81 ( 75%)] Loss: 0.08720 (0.115) Acc@1: 100. (98.5) Time: 0.477s LR: 3.141e-04 Data: 0.001s
+Train: 42 [  70/81 ( 88%)] Loss: 0.1532 (0.116) Acc@1: 96.9 (98.5) Time: 0.957s LR: 3.141e-04 Data: 0.002s
+Train: 42 [  80/81 (100%)] Loss: 0.09772 (0.118) Acc@1: 100. (98.4) Time: 1.133s LR: 3.141e-04 Data: 0.189s
+Test: [   0/7] Time: 0.770 (0.770) Loss:  0.2868 (0.2868) Acc@1: 89.0625 (89.0625)
+Epoch 43/100 - Train Loss: 0.1178 - Val Acc: 98.1633 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0592 (best: 0.0463) - Patience: 5/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 43 [   0/81 (  0%)] Loss: 0.1111 (0.111) Acc@1: 98.4 (98.4) Time: 1.694s LR: 3.065e-04 Data: 0.851s
+Train: 43 [  10/81 ( 12%)] Loss: 0.2217 (0.116) Acc@1: 92.2 (98.4) Time: 0.920s LR: 3.065e-04 Data: 0.002s
+Train: 43 [  20/81 ( 25%)] Loss: 0.08064 (0.118) Acc@1: 100. (98.4) Time: 0.212s LR: 3.065e-04 Data: 0.001s
+Train: 43 [  30/81 ( 38%)] Loss: 0.09056 (0.113) Acc@1: 100. (98.8) Time: 0.959s LR: 3.065e-04 Data: 0.001s
+Train: 43 [  40/81 ( 50%)] Loss: 0.1397 (0.115) Acc@1: 95.3 (98.7) Time: 0.475s LR: 3.065e-04 Data: 0.001s
+Train: 43 [  50/81 ( 62%)] Loss: 0.1566 (0.118) Acc@1: 98.4 (98.5) Time: 0.949s LR: 3.065e-04 Data: 0.002s
+Train: 43 [  60/81 ( 75%)] Loss: 0.08470 (0.117) Acc@1: 100. (98.5) Time: 0.473s LR: 3.065e-04 Data: 0.002s
+Train: 43 [  70/81 ( 88%)] Loss: 0.1380 (0.118) Acc@1: 98.4 (98.5) Time: 0.948s LR: 3.065e-04 Data: 0.002s
+Train: 43 [  80/81 (100%)] Loss: 0.1134 (0.121) Acc@1: 98.4 (98.4) Time: 1.151s LR: 3.065e-04 Data: 0.207s
+Test: [   0/7] Time: 0.810 (0.810) Loss:  0.5405 (0.5405) Acc@1: 87.5000 (87.5000)
+Epoch 44/100 - Train Loss: 0.1208 - Val Acc: 97.7551 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0947 (best: 0.0463) - Patience: 6/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 44 [   0/81 (  0%)] Loss: 0.1231 (0.123) Acc@1: 96.9 (96.9) Time: 1.670s LR: 2.989e-04 Data: 0.839s
+Train: 44 [  10/81 ( 12%)] Loss: 0.1002 (0.117) Acc@1: 98.4 (98.6) Time: 0.934s LR: 2.989e-04 Data: 0.002s
+Train: 44 [  20/81 ( 25%)] Loss: 0.09221 (0.115) Acc@1: 100. (98.7) Time: 0.211s LR: 2.989e-04 Data: 0.000s
+Train: 44 [  30/81 ( 38%)] Loss: 0.1302 (0.118) Acc@1: 98.4 (98.7) Time: 0.952s LR: 2.989e-04 Data: 0.002s
+Train: 44 [  40/81 ( 50%)] Loss: 0.09250 (0.116) Acc@1: 100. (98.7) Time: 0.473s LR: 2.989e-04 Data: 0.001s
+Train: 44 [  50/81 ( 62%)] Loss: 0.1115 (0.122) Acc@1: 98.4 (98.5) Time: 0.948s LR: 2.989e-04 Data: 0.002s
+Train: 44 [  60/81 ( 75%)] Loss: 0.09478 (0.122) Acc@1: 100. (98.5) Time: 0.471s LR: 2.989e-04 Data: 0.002s
+Train: 44 [  70/81 ( 88%)] Loss: 0.1768 (0.121) Acc@1: 93.8 (98.4) Time: 0.944s LR: 2.989e-04 Data: 0.001s
+Train: 44 [  80/81 (100%)] Loss: 0.2115 (0.121) Acc@1: 96.9 (98.5) Time: 1.141s LR: 2.989e-04 Data: 0.186s
+Test: [   0/7] Time: 0.833 (0.833) Loss:  0.5705 (0.5705) Acc@1: 81.2500 (81.2500)
+Epoch 45/100 - Train Loss: 0.1207 - Val Acc: 96.7347 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.1129 (best: 0.0463) - Patience: 7/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 45 [   0/81 (  0%)] Loss: 0.1549 (0.155) Acc@1: 96.9 (96.9) Time: 1.675s LR: 2.912e-04 Data: 0.834s
+Train: 45 [  10/81 ( 12%)] Loss: 0.08945 (0.131) Acc@1: 100. (98.3) Time: 0.926s LR: 2.912e-04 Data: 0.002s
+Train: 45 [  20/81 ( 25%)] Loss: 0.09474 (0.121) Acc@1: 100. (98.5) Time: 0.208s LR: 2.912e-04 Data: 0.001s
+Train: 45 [  30/81 ( 38%)] Loss: 0.1099 (0.115) Acc@1: 100. (98.7) Time: 0.949s LR: 2.912e-04 Data: 0.002s
+Train: 45 [  40/81 ( 50%)] Loss: 0.1455 (0.123) Acc@1: 98.4 (98.3) Time: 0.483s LR: 2.912e-04 Data: 0.001s
+Train: 45 [  50/81 ( 62%)] Loss: 0.09652 (0.121) Acc@1: 98.4 (98.3) Time: 0.956s LR: 2.912e-04 Data: 0.001s
+Train: 45 [  60/81 ( 75%)] Loss: 0.2385 (0.121) Acc@1: 96.9 (98.4) Time: 0.484s LR: 2.912e-04 Data: 0.001s
+Train: 45 [  70/81 ( 88%)] Loss: 0.07713 (0.117) Acc@1: 100. (98.6) Time: 0.959s LR: 2.912e-04 Data: 0.002s
+Train: 45 [  80/81 (100%)] Loss: 0.08305 (0.116) Acc@1: 100. (98.6) Time: 1.112s LR: 2.912e-04 Data: 0.161s
+Test: [   0/7] Time: 0.785 (0.785) Loss:  0.2673 (0.2673) Acc@1: 89.0625 (89.0625)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-35.pth.tar', 0.04970103027869244)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-45.pth.tar', 0.0512244558760098)
+
+Epoch 46/100 - Train Loss: 0.1156 - Val Acc: 98.1633 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0512 (best: 0.0463) - Patience: 8/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 46 [   0/81 (  0%)] Loss: 0.1226 (0.123) Acc@1: 98.4 (98.4) Time: 1.703s LR: 2.835e-04 Data: 0.859s
+Train: 46 [  10/81 ( 12%)] Loss: 0.1440 (0.116) Acc@1: 96.9 (98.6) Time: 0.928s LR: 2.835e-04 Data: 0.002s
+Train: 46 [  20/81 ( 25%)] Loss: 0.08769 (0.111) Acc@1: 100. (99.0) Time: 0.210s LR: 2.835e-04 Data: 0.000s
+Train: 46 [  30/81 ( 38%)] Loss: 0.1179 (0.111) Acc@1: 98.4 (98.9) Time: 0.952s LR: 2.835e-04 Data: 0.002s
+Train: 46 [  40/81 ( 50%)] Loss: 0.1195 (0.110) Acc@1: 98.4 (98.9) Time: 0.470s LR: 2.835e-04 Data: 0.002s
+Train: 46 [  50/81 ( 62%)] Loss: 0.08478 (0.109) Acc@1: 100. (98.9) Time: 0.953s LR: 2.835e-04 Data: 0.002s
+Train: 46 [  60/81 ( 75%)] Loss: 0.1044 (0.111) Acc@1: 100. (98.8) Time: 0.472s LR: 2.835e-04 Data: 0.001s
+Train: 46 [  70/81 ( 88%)] Loss: 0.09423 (0.113) Acc@1: 100. (98.7) Time: 0.969s LR: 2.835e-04 Data: 0.001s
+Train: 46 [  80/81 (100%)] Loss: 0.08855 (0.111) Acc@1: 98.4 (98.7) Time: 1.032s LR: 2.835e-04 Data: 0.186s
+Test: [   0/7] Time: 0.895 (0.895) Loss:  0.5843 (0.5843) Acc@1: 81.2500 (81.2500)
+Epoch 47/100 - Train Loss: 0.1114 - Val Acc: 96.7347 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.1012 (best: 0.0463) - Patience: 9/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 47 [   0/81 (  0%)] Loss: 0.1020 (0.102) Acc@1: 100. (100.) Time: 1.638s LR: 2.758e-04 Data: 0.804s
+Train: 47 [  10/81 ( 12%)] Loss: 0.1229 (0.101) Acc@1: 96.9 (99.1) Time: 0.932s LR: 2.758e-04 Data: 0.001s
+Train: 47 [  20/81 ( 25%)] Loss: 0.1573 (0.110) Acc@1: 95.3 (98.8) Time: 0.214s LR: 2.758e-04 Data: 0.000s
+Train: 47 [  30/81 ( 38%)] Loss: 0.07884 (0.113) Acc@1: 100. (98.7) Time: 0.932s LR: 2.758e-04 Data: 0.001s
+Train: 47 [  40/81 ( 50%)] Loss: 0.09649 (0.112) Acc@1: 100. (98.7) Time: 0.468s LR: 2.758e-04 Data: 0.001s
+Train: 47 [  50/81 ( 62%)] Loss: 0.09226 (0.109) Acc@1: 98.4 (98.8) Time: 0.936s LR: 2.758e-04 Data: 0.002s
+Train: 47 [  60/81 ( 75%)] Loss: 0.1251 (0.109) Acc@1: 96.9 (98.9) Time: 0.473s LR: 2.758e-04 Data: 0.002s
+Train: 47 [  70/81 ( 88%)] Loss: 0.09178 (0.110) Acc@1: 100. (98.9) Time: 0.932s LR: 2.758e-04 Data: 0.002s
+Train: 47 [  80/81 (100%)] Loss: 0.1060 (0.111) Acc@1: 98.4 (98.8) Time: 1.113s LR: 2.758e-04 Data: 0.174s
+Test: [   0/7] Time: 1.122 (1.122) Loss:  0.2158 (0.2158) Acc@1: 90.6250 (90.6250)
+Epoch 48/100 - Train Loss: 0.1107 - Val Acc: 97.7551 - Best Acc: 98.9796 (epoch 38) - Val Loss: 0.0541 (best: 0.0463) - Patience: 10/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 48 [   0/81 (  0%)] Loss: 0.07780 (0.0778) Acc@1: 100. (100.) Time: 1.752s LR: 2.680e-04 Data: 0.856s
+Train: 48 [  10/81 ( 12%)] Loss: 0.07419 (0.128) Acc@1: 100. (97.4) Time: 0.936s LR: 2.680e-04 Data: 0.002s
+Train: 48 [  20/81 ( 25%)] Loss: 0.1435 (0.126) Acc@1: 98.4 (97.9) Time: 0.305s LR: 2.680e-04 Data: 0.001s
+Train: 48 [  30/81 ( 38%)] Loss: 0.2284 (0.124) Acc@1: 93.8 (98.1) Time: 0.958s LR: 2.680e-04 Data: 0.001s
+Train: 48 [  40/81 ( 50%)] Loss: 0.1500 (0.124) Acc@1: 95.3 (98.3) Time: 0.470s LR: 2.680e-04 Data: 0.001s
+Train: 48 [  50/81 ( 62%)] Loss: 0.08312 (0.119) Acc@1: 100. (98.5) Time: 0.949s LR: 2.680e-04 Data: 0.002s
+Train: 48 [  60/81 ( 75%)] Loss: 0.09777 (0.116) Acc@1: 98.4 (98.6) Time: 0.474s LR: 2.680e-04 Data: 0.002s
+Train: 48 [  70/81 ( 88%)] Loss: 0.07827 (0.113) Acc@1: 100. (98.7) Time: 0.957s LR: 2.680e-04 Data: 0.002s
+Train: 48 [  80/81 (100%)] Loss: 0.1058 (0.112) Acc@1: 98.4 (98.7) Time: 1.102s LR: 2.680e-04 Data: 0.149s
+Test: [   0/7] Time: 1.066 (1.066) Loss:  0.1402 (0.1402) Acc@1: 93.7500 (93.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-35.pth.tar', 0.04970103027869244)
+
+Epoch 49/100 - Train Loss: 0.1119 - Val Acc: 98.9796 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0403 (best: 0.0403) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 49 [   0/81 (  0%)] Loss: 0.08448 (0.0845) Acc@1: 100. (100.) Time: 1.686s LR: 2.603e-04 Data: 0.862s
+Train: 49 [  10/81 ( 12%)] Loss: 0.09998 (0.101) Acc@1: 98.4 (98.7) Time: 0.936s LR: 2.603e-04 Data: 0.002s
+Train: 49 [  20/81 ( 25%)] Loss: 0.08117 (0.108) Acc@1: 100. (98.6) Time: 0.234s LR: 2.603e-04 Data: 0.001s
+Train: 49 [  30/81 ( 38%)] Loss: 0.1079 (0.104) Acc@1: 98.4 (98.9) Time: 0.950s LR: 2.603e-04 Data: 0.002s
+Train: 49 [  40/81 ( 50%)] Loss: 0.1276 (0.107) Acc@1: 98.4 (98.9) Time: 0.478s LR: 2.603e-04 Data: 0.001s
+Train: 49 [  50/81 ( 62%)] Loss: 0.07979 (0.105) Acc@1: 100. (99.0) Time: 0.951s LR: 2.603e-04 Data: 0.002s
+Train: 49 [  60/81 ( 75%)] Loss: 0.08277 (0.106) Acc@1: 100. (98.9) Time: 0.474s LR: 2.603e-04 Data: 0.001s
+Train: 49 [  70/81 ( 88%)] Loss: 0.1100 (0.106) Acc@1: 100. (98.9) Time: 0.949s LR: 2.603e-04 Data: 0.002s
+Train: 49 [  80/81 (100%)] Loss: 0.1308 (0.108) Acc@1: 98.4 (98.8) Time: 1.123s LR: 2.603e-04 Data: 0.181s
+Test: [   0/7] Time: 0.829 (0.829) Loss:  0.2096 (0.2096) Acc@1: 93.7500 (93.7500)
+Epoch 50/100 - Train Loss: 0.1078 - Val Acc: 98.3673 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0640 (best: 0.0403) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 50 [   0/81 (  0%)] Loss: 0.08106 (0.0811) Acc@1: 100. (100.) Time: 1.681s LR: 2.525e-04 Data: 0.861s
+Train: 50 [  10/81 ( 12%)] Loss: 0.2052 (0.119) Acc@1: 95.3 (98.2) Time: 0.939s LR: 2.525e-04 Data: 0.002s
+Train: 50 [  20/81 ( 25%)] Loss: 0.1164 (0.120) Acc@1: 98.4 (98.1) Time: 0.214s LR: 2.525e-04 Data: 0.001s
+Train: 50 [  30/81 ( 38%)] Loss: 0.1057 (0.113) Acc@1: 100. (98.6) Time: 0.945s LR: 2.525e-04 Data: 0.002s
+Train: 50 [  40/81 ( 50%)] Loss: 0.1628 (0.115) Acc@1: 96.9 (98.6) Time: 0.467s LR: 2.525e-04 Data: 0.001s
+Train: 50 [  50/81 ( 62%)] Loss: 0.1588 (0.119) Acc@1: 96.9 (98.3) Time: 0.959s LR: 2.525e-04 Data: 0.001s
+Train: 50 [  60/81 ( 75%)] Loss: 0.1018 (0.118) Acc@1: 100. (98.4) Time: 0.476s LR: 2.525e-04 Data: 0.002s
+Train: 50 [  70/81 ( 88%)] Loss: 0.09594 (0.117) Acc@1: 98.4 (98.3) Time: 0.953s LR: 2.525e-04 Data: 0.002s
+Train: 50 [  80/81 (100%)] Loss: 0.1228 (0.115) Acc@1: 98.4 (98.4) Time: 0.988s LR: 2.525e-04 Data: 0.171s
+Test: [   0/7] Time: 0.925 (0.925) Loss:  0.2344 (0.2344) Acc@1: 90.6250 (90.6250)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-50.pth.tar', 0.049253386350310575)
+
+Epoch 51/100 - Train Loss: 0.1153 - Val Acc: 98.3673 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0493 (best: 0.0403) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 51 [   0/81 (  0%)] Loss: 0.09797 (0.0980) Acc@1: 98.4 (98.4) Time: 1.640s LR: 2.447e-04 Data: 0.836s
+Train: 51 [  10/81 ( 12%)] Loss: 0.08141 (0.100) Acc@1: 100. (99.0) Time: 0.932s LR: 2.447e-04 Data: 0.002s
+Train: 51 [  20/81 ( 25%)] Loss: 0.1244 (0.0963) Acc@1: 98.4 (99.3) Time: 0.215s LR: 2.447e-04 Data: 0.000s
+Train: 51 [  30/81 ( 38%)] Loss: 0.1066 (0.0977) Acc@1: 98.4 (99.0) Time: 0.931s LR: 2.447e-04 Data: 0.001s
+Train: 51 [  40/81 ( 50%)] Loss: 0.09367 (0.100) Acc@1: 100. (99.1) Time: 0.468s LR: 2.447e-04 Data: 0.001s
+Train: 51 [  50/81 ( 62%)] Loss: 0.08469 (0.0984) Acc@1: 100. (99.2) Time: 0.929s LR: 2.447e-04 Data: 0.002s
+Train: 51 [  60/81 ( 75%)] Loss: 0.07963 (0.0961) Acc@1: 100. (99.3) Time: 0.466s LR: 2.447e-04 Data: 0.000s
+Train: 51 [  70/81 ( 88%)] Loss: 0.08282 (0.0965) Acc@1: 100. (99.3) Time: 0.939s LR: 2.447e-04 Data: 0.002s
+Train: 51 [  80/81 (100%)] Loss: 0.09628 (0.0965) Acc@1: 100. (99.3) Time: 1.088s LR: 2.447e-04 Data: 0.157s
+Test: [   0/7] Time: 1.115 (1.115) Loss:  0.2663 (0.2663) Acc@1: 87.5000 (87.5000)
+Epoch 52/100 - Train Loss: 0.0965 - Val Acc: 97.9592 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0526 (best: 0.0403) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 52 [   0/81 (  0%)] Loss: 0.09897 (0.0990) Acc@1: 98.4 (98.4) Time: 1.712s LR: 2.370e-04 Data: 0.832s
+Train: 52 [  10/81 ( 12%)] Loss: 0.07820 (0.0929) Acc@1: 100. (99.1) Time: 0.940s LR: 2.370e-04 Data: 0.002s
+Train: 52 [  20/81 ( 25%)] Loss: 0.1542 (0.103) Acc@1: 96.9 (99.0) Time: 0.269s LR: 2.370e-04 Data: 0.001s
+Train: 52 [  30/81 ( 38%)] Loss: 0.08319 (0.104) Acc@1: 100. (99.1) Time: 0.954s LR: 2.370e-04 Data: 0.002s
+Train: 52 [  40/81 ( 50%)] Loss: 0.1692 (0.108) Acc@1: 98.4 (98.9) Time: 0.474s LR: 2.370e-04 Data: 0.002s
+Train: 52 [  50/81 ( 62%)] Loss: 0.09763 (0.106) Acc@1: 100. (98.9) Time: 0.953s LR: 2.370e-04 Data: 0.002s
+Train: 52 [  60/81 ( 75%)] Loss: 0.08845 (0.107) Acc@1: 100. (99.0) Time: 0.480s LR: 2.370e-04 Data: 0.001s
+Train: 52 [  70/81 ( 88%)] Loss: 0.08347 (0.109) Acc@1: 100. (98.9) Time: 0.952s LR: 2.370e-04 Data: 0.002s
+Train: 52 [  80/81 (100%)] Loss: 0.09628 (0.110) Acc@1: 100. (98.8) Time: 1.146s LR: 2.370e-04 Data: 0.186s
+Test: [   0/7] Time: 0.848 (0.848) Loss:  0.2495 (0.2495) Acc@1: 92.1875 (92.1875)
+Epoch 53/100 - Train Loss: 0.1103 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0560 (best: 0.0403) - Patience: 4/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 53 [   0/81 (  0%)] Loss: 0.07928 (0.0793) Acc@1: 100. (100.) Time: 1.634s LR: 2.292e-04 Data: 0.815s
+Train: 53 [  10/81 ( 12%)] Loss: 0.08037 (0.0956) Acc@1: 100. (99.3) Time: 0.926s LR: 2.292e-04 Data: 0.002s
+Train: 53 [  20/81 ( 25%)] Loss: 0.1240 (0.102) Acc@1: 98.4 (99.1) Time: 0.213s LR: 2.292e-04 Data: 0.000s
+Train: 53 [  30/81 ( 38%)] Loss: 0.1105 (0.108) Acc@1: 98.4 (98.8) Time: 0.946s LR: 2.292e-04 Data: 0.002s
+Train: 53 [  40/81 ( 50%)] Loss: 0.07968 (0.106) Acc@1: 100. (98.9) Time: 0.474s LR: 2.292e-04 Data: 0.001s
+Train: 53 [  50/81 ( 62%)] Loss: 0.1387 (0.107) Acc@1: 98.4 (98.9) Time: 0.951s LR: 2.292e-04 Data: 0.001s
+Train: 53 [  60/81 ( 75%)] Loss: 0.1028 (0.105) Acc@1: 100. (99.0) Time: 0.480s LR: 2.292e-04 Data: 0.001s
+Train: 53 [  70/81 ( 88%)] Loss: 0.08603 (0.104) Acc@1: 100. (99.0) Time: 0.954s LR: 2.292e-04 Data: 0.001s
+Train: 53 [  80/81 (100%)] Loss: 0.09799 (0.104) Acc@1: 98.4 (99.0) Time: 1.124s LR: 2.292e-04 Data: 0.162s
+Test: [   0/7] Time: 0.893 (0.893) Loss:  0.2200 (0.2200) Acc@1: 92.1875 (92.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-53.pth.tar', 0.04635879909809755)
+
+Epoch 54/100 - Train Loss: 0.1040 - Val Acc: 98.5714 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0464 (best: 0.0403) - Patience: 5/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 54 [   0/81 (  0%)] Loss: 0.08097 (0.0810) Acc@1: 100. (100.) Time: 1.696s LR: 2.215e-04 Data: 0.825s
+Train: 54 [  10/81 ( 12%)] Loss: 0.1081 (0.0992) Acc@1: 100. (98.9) Time: 0.923s LR: 2.215e-04 Data: 0.001s
+Train: 54 [  20/81 ( 25%)] Loss: 0.1368 (0.0969) Acc@1: 98.4 (99.1) Time: 0.215s LR: 2.215e-04 Data: 0.000s
+Train: 54 [  30/81 ( 38%)] Loss: 0.09631 (0.0944) Acc@1: 98.4 (99.2) Time: 0.928s LR: 2.215e-04 Data: 0.002s
+Train: 54 [  40/81 ( 50%)] Loss: 0.07959 (0.0988) Acc@1: 100. (99.2) Time: 0.471s LR: 2.215e-04 Data: 0.001s
+Train: 54 [  50/81 ( 62%)] Loss: 0.08469 (0.0988) Acc@1: 100. (99.2) Time: 0.931s LR: 2.215e-04 Data: 0.001s
+Train: 54 [  60/81 ( 75%)] Loss: 0.1993 (0.100) Acc@1: 96.9 (99.2) Time: 0.463s LR: 2.215e-04 Data: 0.002s
+Train: 54 [  70/81 ( 88%)] Loss: 0.1318 (0.101) Acc@1: 98.4 (99.2) Time: 0.932s LR: 2.215e-04 Data: 0.002s
+Train: 54 [  80/81 (100%)] Loss: 0.08368 (0.0999) Acc@1: 100. (99.2) Time: 1.096s LR: 2.215e-04 Data: 0.156s
+Test: [   0/7] Time: 1.131 (1.131) Loss:  0.2103 (0.2103) Acc@1: 92.1875 (92.1875)
+Epoch 55/100 - Train Loss: 0.0999 - Val Acc: 98.1633 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0527 (best: 0.0403) - Patience: 6/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 55 [   0/81 (  0%)] Loss: 0.09244 (0.0924) Acc@1: 100. (100.) Time: 1.657s LR: 2.138e-04 Data: 0.820s
+Train: 55 [  10/81 ( 12%)] Loss: 0.08429 (0.102) Acc@1: 100. (99.3) Time: 0.931s LR: 2.138e-04 Data: 0.001s
+Train: 55 [  20/81 ( 25%)] Loss: 0.08154 (0.105) Acc@1: 100. (99.0) Time: 0.473s LR: 2.138e-04 Data: 0.001s
+Train: 55 [  30/81 ( 38%)] Loss: 0.08460 (0.103) Acc@1: 100. (99.0) Time: 0.957s LR: 2.138e-04 Data: 0.001s
+Train: 55 [  40/81 ( 50%)] Loss: 0.1213 (0.107) Acc@1: 98.4 (98.9) Time: 0.474s LR: 2.138e-04 Data: 0.001s
+Train: 55 [  50/81 ( 62%)] Loss: 0.1074 (0.106) Acc@1: 98.4 (98.9) Time: 0.963s LR: 2.138e-04 Data: 0.002s
+Train: 55 [  60/81 ( 75%)] Loss: 0.09511 (0.106) Acc@1: 100. (98.9) Time: 0.477s LR: 2.138e-04 Data: 0.001s
+Train: 55 [  70/81 ( 88%)] Loss: 0.09233 (0.104) Acc@1: 100. (99.0) Time: 0.948s LR: 2.138e-04 Data: 0.002s
+Train: 55 [  80/81 (100%)] Loss: 0.1083 (0.104) Acc@1: 100. (99.0) Time: 1.147s LR: 2.138e-04 Data: 0.183s
+Test: [   0/7] Time: 1.117 (1.117) Loss:  0.2573 (0.2573) Acc@1: 92.1875 (92.1875)
+Epoch 56/100 - Train Loss: 0.1041 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0502 (best: 0.0403) - Patience: 7/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 56 [   0/81 (  0%)] Loss: 0.1060 (0.106) Acc@1: 100. (100.) Time: 1.791s LR: 2.061e-04 Data: 0.901s
+Train: 56 [  10/81 ( 12%)] Loss: 0.1031 (0.103) Acc@1: 98.4 (99.0) Time: 0.937s LR: 2.061e-04 Data: 0.001s
+Train: 56 [  20/81 ( 25%)] Loss: 0.08995 (0.109) Acc@1: 100. (98.8) Time: 0.300s LR: 2.061e-04 Data: 0.001s
+Train: 56 [  30/81 ( 38%)] Loss: 0.07767 (0.104) Acc@1: 100. (99.0) Time: 0.954s LR: 2.061e-04 Data: 0.002s
+Train: 56 [  40/81 ( 50%)] Loss: 0.1142 (0.108) Acc@1: 98.4 (98.9) Time: 0.477s LR: 2.061e-04 Data: 0.001s
+Train: 56 [  50/81 ( 62%)] Loss: 0.08797 (0.105) Acc@1: 100. (98.9) Time: 0.959s LR: 2.061e-04 Data: 0.002s
+Train: 56 [  60/81 ( 75%)] Loss: 0.07503 (0.104) Acc@1: 100. (99.0) Time: 0.483s LR: 2.061e-04 Data: 0.001s
+Train: 56 [  70/81 ( 88%)] Loss: 0.08116 (0.102) Acc@1: 100. (99.1) Time: 0.954s LR: 2.061e-04 Data: 0.002s
+Train: 56 [  80/81 (100%)] Loss: 0.1239 (0.103) Acc@1: 98.4 (99.0) Time: 1.111s LR: 2.061e-04 Data: 0.158s
+Test: [   0/7] Time: 0.977 (0.977) Loss:  0.2408 (0.2408) Acc@1: 93.7500 (93.7500)
+Epoch 57/100 - Train Loss: 0.1031 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0501 (best: 0.0403) - Patience: 8/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 57 [   0/81 (  0%)] Loss: 0.09019 (0.0902) Acc@1: 100. (100.) Time: 1.709s LR: 1.985e-04 Data: 0.851s
+Train: 57 [  10/81 ( 12%)] Loss: 0.08200 (0.0907) Acc@1: 100. (99.7) Time: 0.938s LR: 1.985e-04 Data: 0.002s
+Train: 57 [  20/81 ( 25%)] Loss: 0.09353 (0.0924) Acc@1: 100. (99.6) Time: 0.211s LR: 1.985e-04 Data: 0.001s
+Train: 57 [  30/81 ( 38%)] Loss: 0.07370 (0.0975) Acc@1: 100. (99.4) Time: 0.937s LR: 1.985e-04 Data: 0.001s
+Train: 57 [  40/81 ( 50%)] Loss: 0.09035 (0.0977) Acc@1: 100. (99.3) Time: 0.466s LR: 1.985e-04 Data: 0.002s
+Train: 57 [  50/81 ( 62%)] Loss: 0.08194 (0.0987) Acc@1: 100. (99.2) Time: 0.937s LR: 1.985e-04 Data: 0.002s
+Train: 57 [  60/81 ( 75%)] Loss: 0.1573 (0.0995) Acc@1: 98.4 (99.2) Time: 0.462s LR: 1.985e-04 Data: 0.001s
+Train: 57 [  70/81 ( 88%)] Loss: 0.08310 (0.0989) Acc@1: 100. (99.2) Time: 0.931s LR: 1.985e-04 Data: 0.002s
+Train: 57 [  80/81 (100%)] Loss: 0.1301 (0.0981) Acc@1: 98.4 (99.2) Time: 1.110s LR: 1.985e-04 Data: 0.165s
+Test: [   0/7] Time: 1.002 (1.002) Loss:  0.2416 (0.2416) Acc@1: 92.1875 (92.1875)
+Epoch 58/100 - Train Loss: 0.0981 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0501 (best: 0.0403) - Patience: 9/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 58 [   0/81 (  0%)] Loss: 0.1097 (0.110) Acc@1: 98.4 (98.4) Time: 1.740s LR: 1.909e-04 Data: 0.852s
+Train: 58 [  10/81 ( 12%)] Loss: 0.08197 (0.0933) Acc@1: 100. (99.6) Time: 0.945s LR: 1.909e-04 Data: 0.001s
+Train: 58 [  20/81 ( 25%)] Loss: 0.09653 (0.0967) Acc@1: 98.4 (99.1) Time: 0.209s LR: 1.909e-04 Data: 0.000s
+Train: 58 [  30/81 ( 38%)] Loss: 0.1011 (0.0989) Acc@1: 100. (99.1) Time: 0.956s LR: 1.909e-04 Data: 0.002s
+Train: 58 [  40/81 ( 50%)] Loss: 0.08734 (0.0998) Acc@1: 100. (99.0) Time: 0.467s LR: 1.909e-04 Data: 0.002s
+Train: 58 [  50/81 ( 62%)] Loss: 0.08060 (0.0976) Acc@1: 100. (99.2) Time: 0.948s LR: 1.909e-04 Data: 0.002s
+Train: 58 [  60/81 ( 75%)] Loss: 0.07563 (0.0969) Acc@1: 100. (99.3) Time: 0.476s LR: 1.909e-04 Data: 0.002s
+Train: 58 [  70/81 ( 88%)] Loss: 0.08664 (0.0964) Acc@1: 100. (99.3) Time: 0.957s LR: 1.909e-04 Data: 0.001s
+Train: 58 [  80/81 (100%)] Loss: 0.1071 (0.0955) Acc@1: 98.4 (99.3) Time: 1.126s LR: 1.909e-04 Data: 0.171s
+Test: [   0/7] Time: 0.847 (0.847) Loss:  0.2270 (0.2270) Acc@1: 93.7500 (93.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-58.pth.tar', 0.04465335896428751)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-37.pth.tar', 0.04628453814253515)
+
+Epoch 59/100 - Train Loss: 0.0955 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0447 (best: 0.0403) - Patience: 10/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 59 [   0/81 (  0%)] Loss: 0.1183 (0.118) Acc@1: 98.4 (98.4) Time: 1.673s LR: 1.834e-04 Data: 0.816s
+Train: 59 [  10/81 ( 12%)] Loss: 0.07971 (0.0911) Acc@1: 100. (99.3) Time: 0.928s LR: 1.834e-04 Data: 0.002s
+Train: 59 [  20/81 ( 25%)] Loss: 0.07554 (0.0893) Acc@1: 100. (99.3) Time: 0.210s LR: 1.834e-04 Data: 0.001s
+Train: 59 [  30/81 ( 38%)] Loss: 0.1371 (0.0910) Acc@1: 96.9 (99.2) Time: 0.940s LR: 1.834e-04 Data: 0.001s
+Train: 59 [  40/81 ( 50%)] Loss: 0.09897 (0.0960) Acc@1: 98.4 (99.1) Time: 0.506s LR: 1.834e-04 Data: 0.001s
+Train: 59 [  50/81 ( 62%)] Loss: 0.08493 (0.0941) Acc@1: 100. (99.2) Time: 0.951s LR: 1.834e-04 Data: 0.002s
+Train: 59 [  60/81 ( 75%)] Loss: 0.08300 (0.0945) Acc@1: 100. (99.2) Time: 0.471s LR: 1.834e-04 Data: 0.001s
+Train: 59 [  70/81 ( 88%)] Loss: 0.1692 (0.0957) Acc@1: 96.9 (99.2) Time: 0.951s LR: 1.834e-04 Data: 0.003s
+Train: 59 [  80/81 (100%)] Loss: 0.08945 (0.0957) Acc@1: 100. (99.2) Time: 1.122s LR: 1.834e-04 Data: 0.171s
+Test: [   0/7] Time: 0.804 (0.804) Loss:  0.2518 (0.2518) Acc@1: 90.6250 (90.6250)
+Epoch 60/100 - Train Loss: 0.0957 - Val Acc: 98.5714 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0529 (best: 0.0403) - Patience: 11/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 60 [   0/81 (  0%)] Loss: 0.08108 (0.0811) Acc@1: 100. (100.) Time: 1.777s LR: 1.760e-04 Data: 0.863s
+Train: 60 [  10/81 ( 12%)] Loss: 0.08467 (0.0956) Acc@1: 100. (99.3) Time: 0.933s LR: 1.760e-04 Data: 0.001s
+Train: 60 [  20/81 ( 25%)] Loss: 0.1058 (0.0963) Acc@1: 98.4 (99.0) Time: 0.209s LR: 1.760e-04 Data: 0.000s
+Train: 60 [  30/81 ( 38%)] Loss: 0.08203 (0.0961) Acc@1: 100. (99.1) Time: 0.944s LR: 1.760e-04 Data: 0.002s
+Train: 60 [  40/81 ( 50%)] Loss: 0.1084 (0.100) Acc@1: 98.4 (98.9) Time: 0.472s LR: 1.760e-04 Data: 0.002s
+Train: 60 [  50/81 ( 62%)] Loss: 0.1138 (0.0988) Acc@1: 98.4 (99.0) Time: 0.946s LR: 1.760e-04 Data: 0.002s
+Train: 60 [  60/81 ( 75%)] Loss: 0.07904 (0.0985) Acc@1: 100. (99.1) Time: 0.471s LR: 1.760e-04 Data: 0.002s
+Train: 60 [  70/81 ( 88%)] Loss: 0.1708 (0.0993) Acc@1: 98.4 (99.1) Time: 0.947s LR: 1.760e-04 Data: 0.002s
+Train: 60 [  80/81 (100%)] Loss: 0.09452 (0.0979) Acc@1: 100. (99.1) Time: 1.107s LR: 1.760e-04 Data: 0.166s
+Test: [   0/7] Time: 0.844 (0.844) Loss:  0.2427 (0.2427) Acc@1: 90.6250 (90.6250)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-58.pth.tar', 0.04465335896428751)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-60.pth.tar', 0.04539432911848535)
+
+Epoch 61/100 - Train Loss: 0.0979 - Val Acc: 98.5714 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0454 (best: 0.0403) - Patience: 12/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 61 [   0/81 (  0%)] Loss: 0.07602 (0.0760) Acc@1: 100. (100.) Time: 1.647s LR: 1.687e-04 Data: 0.807s
+Train: 61 [  10/81 ( 12%)] Loss: 0.1307 (0.0892) Acc@1: 96.9 (99.4) Time: 0.929s LR: 1.687e-04 Data: 0.002s
+Train: 61 [  20/81 ( 25%)] Loss: 0.08254 (0.0908) Acc@1: 100. (99.3) Time: 0.210s LR: 1.687e-04 Data: 0.001s
+Train: 61 [  30/81 ( 38%)] Loss: 0.08792 (0.0946) Acc@1: 100. (99.1) Time: 0.944s LR: 1.687e-04 Data: 0.002s
+Train: 61 [  40/81 ( 50%)] Loss: 0.07781 (0.0953) Acc@1: 100. (99.2) Time: 0.469s LR: 1.687e-04 Data: 0.001s
+Train: 61 [  50/81 ( 62%)] Loss: 0.1752 (0.0978) Acc@1: 95.3 (99.1) Time: 0.949s LR: 1.687e-04 Data: 0.001s
+Train: 61 [  60/81 ( 75%)] Loss: 0.07243 (0.0978) Acc@1: 100. (99.1) Time: 0.479s LR: 1.687e-04 Data: 0.001s
+Train: 61 [  70/81 ( 88%)] Loss: 0.08165 (0.0978) Acc@1: 100. (99.1) Time: 0.951s LR: 1.687e-04 Data: 0.002s
+Train: 61 [  80/81 (100%)] Loss: 0.09763 (0.0982) Acc@1: 100. (99.1) Time: 1.110s LR: 1.687e-04 Data: 0.159s
+Test: [   0/7] Time: 0.832 (0.832) Loss:  0.2385 (0.2385) Acc@1: 90.6250 (90.6250)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-58.pth.tar', 0.04465335896428751)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-61.pth.tar', 0.04528349498096777)
+
+Epoch 62/100 - Train Loss: 0.0982 - Val Acc: 98.5714 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0453 (best: 0.0403) - Patience: 13/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 62 [   0/81 (  0%)] Loss: 0.09292 (0.0929) Acc@1: 98.4 (98.4) Time: 1.657s LR: 1.614e-04 Data: 0.835s
+Train: 62 [  10/81 ( 12%)] Loss: 0.09333 (0.100) Acc@1: 98.4 (98.6) Time: 0.920s LR: 1.614e-04 Data: 0.003s
+Train: 62 [  20/81 ( 25%)] Loss: 0.1348 (0.103) Acc@1: 96.9 (98.6) Time: 0.213s LR: 1.614e-04 Data: 0.000s
+Train: 62 [  30/81 ( 38%)] Loss: 0.07804 (0.0988) Acc@1: 100. (98.9) Time: 0.954s LR: 1.614e-04 Data: 0.002s
+Train: 62 [  40/81 ( 50%)] Loss: 0.09511 (0.0952) Acc@1: 100. (99.0) Time: 0.524s LR: 1.614e-04 Data: 0.002s
+Train: 62 [  50/81 ( 62%)] Loss: 0.07187 (0.0944) Acc@1: 100. (99.1) Time: 0.949s LR: 1.614e-04 Data: 0.001s
+Train: 62 [  60/81 ( 75%)] Loss: 0.09360 (0.0939) Acc@1: 100. (99.2) Time: 0.474s LR: 1.614e-04 Data: 0.002s
+Train: 62 [  70/81 ( 88%)] Loss: 0.09872 (0.0928) Acc@1: 98.4 (99.2) Time: 0.948s LR: 1.614e-04 Data: 0.001s
+Train: 62 [  80/81 (100%)] Loss: 0.1193 (0.0927) Acc@1: 98.4 (99.2) Time: 1.131s LR: 1.614e-04 Data: 0.175s
+Test: [   0/7] Time: 0.869 (0.869) Loss:  0.2188 (0.2188) Acc@1: 92.1875 (92.1875)
+Epoch 63/100 - Train Loss: 0.0927 - Val Acc: 98.7755 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0476 (best: 0.0403) - Patience: 14/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 63 [   0/81 (  0%)] Loss: 0.07391 (0.0739) Acc@1: 100. (100.) Time: 1.652s LR: 1.542e-04 Data: 0.827s
+Train: 63 [  10/81 ( 12%)] Loss: 0.08629 (0.0869) Acc@1: 100. (99.4) Time: 0.925s LR: 1.542e-04 Data: 0.002s
+Train: 63 [  20/81 ( 25%)] Loss: 0.08885 (0.0855) Acc@1: 98.4 (99.5) Time: 0.212s LR: 1.542e-04 Data: 0.001s
+Train: 63 [  30/81 ( 38%)] Loss: 0.1118 (0.0914) Acc@1: 98.4 (99.4) Time: 0.950s LR: 1.542e-04 Data: 0.002s
+Train: 63 [  40/81 ( 50%)] Loss: 0.08919 (0.0925) Acc@1: 100. (99.4) Time: 0.473s LR: 1.542e-04 Data: 0.002s
+Train: 63 [  50/81 ( 62%)] Loss: 0.1239 (0.0924) Acc@1: 96.9 (99.4) Time: 0.955s LR: 1.542e-04 Data: 0.002s
+Train: 63 [  60/81 ( 75%)] Loss: 0.08799 (0.0929) Acc@1: 100. (99.4) Time: 0.466s LR: 1.542e-04 Data: 0.001s
+Train: 63 [  70/81 ( 88%)] Loss: 0.08827 (0.0921) Acc@1: 100. (99.4) Time: 0.959s LR: 1.542e-04 Data: 0.001s
+Train: 63 [  80/81 (100%)] Loss: 0.08630 (0.0913) Acc@1: 100. (99.4) Time: 1.141s LR: 1.542e-04 Data: 0.185s
+Test: [   0/7] Time: 0.822 (0.822) Loss:  0.2280 (0.2280) Acc@1: 93.7500 (93.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-63.pth.tar', 0.041567669018190735)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-58.pth.tar', 0.04465335896428751)
+
+Epoch 64/100 - Train Loss: 0.0913 - Val Acc: 98.9796 - Best Acc: 98.9796 (epoch 49) - Val Loss: 0.0416 (best: 0.0403) - Patience: 15/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 64 [   0/81 (  0%)] Loss: 0.1253 (0.125) Acc@1: 98.4 (98.4) Time: 1.652s LR: 1.471e-04 Data: 0.842s
+Train: 64 [  10/81 ( 12%)] Loss: 0.07898 (0.0881) Acc@1: 100. (99.6) Time: 0.925s LR: 1.471e-04 Data: 0.002s
+Train: 64 [  20/81 ( 25%)] Loss: 0.07612 (0.0876) Acc@1: 100. (99.7) Time: 0.211s LR: 1.471e-04 Data: 0.001s
+Train: 64 [  30/81 ( 38%)] Loss: 0.07339 (0.0901) Acc@1: 100. (99.6) Time: 0.934s LR: 1.471e-04 Data: 0.001s
+Train: 64 [  40/81 ( 50%)] Loss: 0.08512 (0.0920) Acc@1: 100. (99.5) Time: 0.472s LR: 1.471e-04 Data: 0.001s
+Train: 64 [  50/81 ( 62%)] Loss: 0.07328 (0.0932) Acc@1: 100. (99.4) Time: 0.941s LR: 1.471e-04 Data: 0.002s
+Train: 64 [  60/81 ( 75%)] Loss: 0.08197 (0.0916) Acc@1: 100. (99.5) Time: 0.467s LR: 1.471e-04 Data: 0.001s
+Train: 64 [  70/81 ( 88%)] Loss: 0.1118 (0.0906) Acc@1: 98.4 (99.5) Time: 0.940s LR: 1.471e-04 Data: 0.002s
+Train: 64 [  80/81 (100%)] Loss: 0.07978 (0.0909) Acc@1: 100. (99.5) Time: 1.097s LR: 1.471e-04 Data: 0.156s
+Test: [   0/7] Time: 0.979 (0.979) Loss:  0.1704 (0.1704) Acc@1: 92.1875 (92.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-64.pth.tar', 0.03806104060946679)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-63.pth.tar', 0.041567669018190735)
+
+Epoch 65/100 - Train Loss: 0.0909 - Val Acc: 98.7755 - Best Acc: 98.7755 (epoch 65) - Val Loss: 0.0381 (best: 0.0381) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 65 [   0/81 (  0%)] Loss: 0.09039 (0.0904) Acc@1: 100. (100.) Time: 1.666s LR: 1.401e-04 Data: 0.810s
+Train: 65 [  10/81 ( 12%)] Loss: 0.07297 (0.0915) Acc@1: 100. (99.1) Time: 0.937s LR: 1.401e-04 Data: 0.002s
+Train: 65 [  20/81 ( 25%)] Loss: 0.07579 (0.0870) Acc@1: 100. (99.6) Time: 0.211s LR: 1.401e-04 Data: 0.001s
+Train: 65 [  30/81 ( 38%)] Loss: 0.07791 (0.0886) Acc@1: 100. (99.4) Time: 0.949s LR: 1.401e-04 Data: 0.002s
+Train: 65 [  40/81 ( 50%)] Loss: 0.1341 (0.0901) Acc@1: 98.4 (99.4) Time: 0.474s LR: 1.401e-04 Data: 0.001s
+Train: 65 [  50/81 ( 62%)] Loss: 0.08308 (0.0908) Acc@1: 100. (99.4) Time: 0.950s LR: 1.401e-04 Data: 0.001s
+Train: 65 [  60/81 ( 75%)] Loss: 0.1193 (0.0912) Acc@1: 96.9 (99.3) Time: 0.470s LR: 1.401e-04 Data: 0.001s
+Train: 65 [  70/81 ( 88%)] Loss: 0.08632 (0.0910) Acc@1: 98.4 (99.3) Time: 0.957s LR: 1.401e-04 Data: 0.002s
+Train: 65 [  80/81 (100%)] Loss: 0.1213 (0.0916) Acc@1: 98.4 (99.3) Time: 1.157s LR: 1.401e-04 Data: 0.206s
+Test: [   0/7] Time: 0.784 (0.784) Loss:  0.1808 (0.1808) Acc@1: 93.7500 (93.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-64.pth.tar', 0.03806104060946679)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-65.pth.tar', 0.04116854138520299)
+
+Epoch 66/100 - Train Loss: 0.0916 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 65) - Val Loss: 0.0412 (best: 0.0381) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 66 [   0/81 (  0%)] Loss: 0.09164 (0.0916) Acc@1: 100. (100.) Time: 1.699s LR: 1.333e-04 Data: 0.850s
+Train: 66 [  10/81 ( 12%)] Loss: 0.07289 (0.0815) Acc@1: 100. (99.9) Time: 0.927s LR: 1.333e-04 Data: 0.001s
+Train: 66 [  20/81 ( 25%)] Loss: 0.1246 (0.0844) Acc@1: 98.4 (99.7) Time: 0.216s LR: 1.333e-04 Data: 0.001s
+Train: 66 [  30/81 ( 38%)] Loss: 0.07655 (0.0859) Acc@1: 100. (99.6) Time: 0.956s LR: 1.333e-04 Data: 0.002s
+Train: 66 [  40/81 ( 50%)] Loss: 0.07437 (0.0849) Acc@1: 100. (99.7) Time: 0.532s LR: 1.333e-04 Data: 0.001s
+Train: 66 [  50/81 ( 62%)] Loss: 0.1297 (0.0850) Acc@1: 98.4 (99.7) Time: 0.957s LR: 1.333e-04 Data: 0.001s
+Train: 66 [  60/81 ( 75%)] Loss: 0.1053 (0.0849) Acc@1: 98.4 (99.7) Time: 0.472s LR: 1.333e-04 Data: 0.001s
+Train: 66 [  70/81 ( 88%)] Loss: 0.09079 (0.0894) Acc@1: 98.4 (99.6) Time: 0.960s LR: 1.333e-04 Data: 0.002s
+Train: 66 [  80/81 (100%)] Loss: 0.07859 (0.0896) Acc@1: 100. (99.5) Time: 1.022s LR: 1.333e-04 Data: 0.181s
+Test: [   0/7] Time: 0.933 (0.933) Loss:  0.1636 (0.1636) Acc@1: 92.1875 (92.1875)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-66.pth.tar', 0.03429917119899575)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-64.pth.tar', 0.03806104060946679)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-48.pth.tar', 0.040279757277089726)
+
+Epoch 67/100 - Train Loss: 0.0896 - Val Acc: 98.7755 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0343 (best: 0.0343) - Patience: 0/20
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_best_inference.pth
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 67 [   0/81 (  0%)] Loss: 0.07815 (0.0782) Acc@1: 100. (100.) Time: 1.629s LR: 1.265e-04 Data: 0.775s
+Train: 67 [  10/81 ( 12%)] Loss: 0.08469 (0.0870) Acc@1: 100. (99.4) Time: 0.923s LR: 1.265e-04 Data: 0.001s
+Train: 67 [  20/81 ( 25%)] Loss: 0.08389 (0.0910) Acc@1: 100. (99.3) Time: 0.221s LR: 1.265e-04 Data: 0.000s
+Train: 67 [  30/81 ( 38%)] Loss: 0.07814 (0.0959) Acc@1: 100. (99.2) Time: 0.932s LR: 1.265e-04 Data: 0.001s
+Train: 67 [  40/81 ( 50%)] Loss: 0.07553 (0.0933) Acc@1: 100. (99.4) Time: 0.462s LR: 1.265e-04 Data: 0.001s
+Train: 67 [  50/81 ( 62%)] Loss: 0.1345 (0.0923) Acc@1: 96.9 (99.4) Time: 0.928s LR: 1.265e-04 Data: 0.002s
+Train: 67 [  60/81 ( 75%)] Loss: 0.09806 (0.0909) Acc@1: 98.4 (99.4) Time: 0.462s LR: 1.265e-04 Data: 0.001s
+Train: 67 [  70/81 ( 88%)] Loss: 0.09325 (0.0901) Acc@1: 98.4 (99.4) Time: 0.935s LR: 1.265e-04 Data: 0.001s
+Train: 67 [  80/81 (100%)] Loss: 0.07665 (0.0907) Acc@1: 100. (99.4) Time: 1.076s LR: 1.265e-04 Data: 0.146s
+Test: [   0/7] Time: 1.066 (1.066) Loss:  0.2715 (0.2715) Acc@1: 89.0625 (89.0625)
+Epoch 68/100 - Train Loss: 0.0907 - Val Acc: 98.3673 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0527 (best: 0.0343) - Patience: 1/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 68 [   0/81 (  0%)] Loss: 0.09017 (0.0902) Acc@1: 98.4 (98.4) Time: 1.702s LR: 1.199e-04 Data: 0.819s
+Train: 68 [  10/81 ( 12%)] Loss: 0.09086 (0.0962) Acc@1: 98.4 (98.9) Time: 0.943s LR: 1.199e-04 Data: 0.002s
+Train: 68 [  20/81 ( 25%)] Loss: 0.09783 (0.0960) Acc@1: 98.4 (98.9) Time: 0.212s LR: 1.199e-04 Data: 0.000s
+Train: 68 [  30/81 ( 38%)] Loss: 0.09211 (0.0922) Acc@1: 100. (99.2) Time: 0.944s LR: 1.199e-04 Data: 0.001s
+Train: 68 [  40/81 ( 50%)] Loss: 0.07796 (0.0911) Acc@1: 100. (99.3) Time: 0.471s LR: 1.199e-04 Data: 0.001s
+Train: 68 [  50/81 ( 62%)] Loss: 0.09112 (0.0899) Acc@1: 98.4 (99.4) Time: 0.950s LR: 1.199e-04 Data: 0.001s
+Train: 68 [  60/81 ( 75%)] Loss: 0.07410 (0.0884) Acc@1: 100. (99.4) Time: 0.471s LR: 1.199e-04 Data: 0.000s
+Train: 68 [  70/81 ( 88%)] Loss: 0.07653 (0.0883) Acc@1: 100. (99.4) Time: 0.946s LR: 1.199e-04 Data: 0.002s
+Train: 68 [  80/81 (100%)] Loss: 0.1086 (0.0894) Acc@1: 98.4 (99.4) Time: 1.120s LR: 1.199e-04 Data: 0.164s
+Test: [   0/7] Time: 0.830 (0.830) Loss:  0.2774 (0.2774) Acc@1: 90.6250 (90.6250)
+Epoch 69/100 - Train Loss: 0.0894 - Val Acc: 98.5714 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0528 (best: 0.0343) - Patience: 2/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 69 [   0/81 (  0%)] Loss: 0.08434 (0.0843) Acc@1: 100. (100.) Time: 1.666s LR: 1.134e-04 Data: 0.842s
+Train: 69 [  10/81 ( 12%)] Loss: 0.08213 (0.0854) Acc@1: 100. (99.7) Time: 0.930s LR: 1.134e-04 Data: 0.001s
+Train: 69 [  20/81 ( 25%)] Loss: 0.07707 (0.0851) Acc@1: 100. (99.6) Time: 0.215s LR: 1.134e-04 Data: 0.000s
+Train: 69 [  30/81 ( 38%)] Loss: 0.07985 (0.0855) Acc@1: 100. (99.6) Time: 0.941s LR: 1.134e-04 Data: 0.002s
+Train: 69 [  40/81 ( 50%)] Loss: 0.07210 (0.0884) Acc@1: 100. (99.4) Time: 0.468s LR: 1.134e-04 Data: 0.001s
+Train: 69 [  50/81 ( 62%)] Loss: 0.07252 (0.0891) Acc@1: 100. (99.4) Time: 0.935s LR: 1.134e-04 Data: 0.002s
+Train: 69 [  60/81 ( 75%)] Loss: 0.08711 (0.0877) Acc@1: 100. (99.5) Time: 0.462s LR: 1.134e-04 Data: 0.001s
+Train: 69 [  70/81 ( 88%)] Loss: 0.08029 (0.0878) Acc@1: 100. (99.5) Time: 0.937s LR: 1.134e-04 Data: 0.002s
+Train: 69 [  80/81 (100%)] Loss: 0.07363 (0.0869) Acc@1: 100. (99.6) Time: 1.111s LR: 1.134e-04 Data: 0.163s
+Test: [   0/7] Time: 1.018 (1.018) Loss:  0.1542 (0.1542) Acc@1: 93.7500 (93.7500)
+Current checkpoints:
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-66.pth.tar', 0.03429917119899575)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-69.pth.tar', 0.03736055879568567)
+ ('/home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/checkpoint-64.pth.tar', 0.03806104060946679)
+
+Epoch 70/100 - Train Loss: 0.0869 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0374 (best: 0.0343) - Patience: 3/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 70 [   0/81 (  0%)] Loss: 0.09193 (0.0919) Acc@1: 100. (100.) Time: 1.724s LR: 1.070e-04 Data: 0.868s
+Train: 70 [  10/81 ( 12%)] Loss: 0.09248 (0.0897) Acc@1: 98.4 (99.3) Time: 0.924s LR: 1.070e-04 Data: 0.002s
+Train: 70 [  20/81 ( 25%)] Loss: 0.08088 (0.0901) Acc@1: 100. (99.3) Time: 0.211s LR: 1.070e-04 Data: 0.000s
+Train: 70 [  30/81 ( 38%)] Loss: 0.08341 (0.0919) Acc@1: 100. (99.2) Time: 0.948s LR: 1.070e-04 Data: 0.001s
+Train: 70 [  40/81 ( 50%)] Loss: 0.08646 (0.0921) Acc@1: 100. (99.2) Time: 0.468s LR: 1.070e-04 Data: 0.001s
+Train: 70 [  50/81 ( 62%)] Loss: 0.08359 (0.0919) Acc@1: 100. (99.2) Time: 0.954s LR: 1.070e-04 Data: 0.002s
+Train: 70 [  60/81 ( 75%)] Loss: 0.08239 (0.0930) Acc@1: 100. (99.2) Time: 0.481s LR: 1.070e-04 Data: 0.002s
+Train: 70 [  70/81 ( 88%)] Loss: 0.1138 (0.0916) Acc@1: 98.4 (99.3) Time: 0.952s LR: 1.070e-04 Data: 0.001s
+Train: 70 [  80/81 (100%)] Loss: 0.1100 (0.0905) Acc@1: 98.4 (99.3) Time: 0.966s LR: 1.070e-04 Data: 0.174s
+Test: [   0/7] Time: 0.933 (0.933) Loss:  0.2318 (0.2318) Acc@1: 92.1875 (92.1875)
+Epoch 71/100 - Train Loss: 0.0905 - Val Acc: 98.7755 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0488 (best: 0.0343) - Patience: 4/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 71 [   0/81 (  0%)] Loss: 0.1317 (0.132) Acc@1: 96.9 (96.9) Time: 1.734s LR: 1.008e-04 Data: 0.854s
+Train: 71 [  10/81 ( 12%)] Loss: 0.08399 (0.0958) Acc@1: 100. (98.9) Time: 0.933s LR: 1.008e-04 Data: 0.001s
+Train: 71 [  20/81 ( 25%)] Loss: 0.07856 (0.0907) Acc@1: 100. (99.2) Time: 0.318s LR: 1.008e-04 Data: 0.001s
+Train: 71 [  30/81 ( 38%)] Loss: 0.1220 (0.0892) Acc@1: 98.4 (99.3) Time: 0.954s LR: 1.008e-04 Data: 0.002s
+Train: 71 [  40/81 ( 50%)] Loss: 0.1104 (0.0902) Acc@1: 98.4 (99.3) Time: 0.469s LR: 1.008e-04 Data: 0.002s
+Train: 71 [  50/81 ( 62%)] Loss: 0.08420 (0.0895) Acc@1: 98.4 (99.4) Time: 0.941s LR: 1.008e-04 Data: 0.001s
+Train: 71 [  60/81 ( 75%)] Loss: 0.07772 (0.0898) Acc@1: 100. (99.4) Time: 0.466s LR: 1.008e-04 Data: 0.001s
+Train: 71 [  70/81 ( 88%)] Loss: 0.07846 (0.0890) Acc@1: 100. (99.4) Time: 0.945s LR: 1.008e-04 Data: 0.002s
+Train: 71 [  80/81 (100%)] Loss: 0.1161 (0.0896) Acc@1: 98.4 (99.4) Time: 0.950s LR: 1.008e-04 Data: 0.157s
+Test: [   0/7] Time: 0.952 (0.952) Loss:  0.1969 (0.1969) Acc@1: 93.7500 (93.7500)
+Epoch 72/100 - Train Loss: 0.0896 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0408 (best: 0.0343) - Patience: 5/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 72 [   0/81 (  0%)] Loss: 0.07678 (0.0768) Acc@1: 100. (100.) Time: 1.754s LR: 9.474e-05 Data: 0.882s
+Train: 72 [  10/81 ( 12%)] Loss: 0.07764 (0.0835) Acc@1: 100. (99.7) Time: 0.926s LR: 9.474e-05 Data: 0.001s
+Train: 72 [  20/81 ( 25%)] Loss: 0.1001 (0.0837) Acc@1: 98.4 (99.7) Time: 0.250s LR: 9.474e-05 Data: 0.001s
+Train: 72 [  30/81 ( 38%)] Loss: 0.07653 (0.0855) Acc@1: 100. (99.6) Time: 0.932s LR: 9.474e-05 Data: 0.002s
+Train: 72 [  40/81 ( 50%)] Loss: 0.1038 (0.0858) Acc@1: 98.4 (99.7) Time: 0.466s LR: 9.474e-05 Data: 0.002s
+Train: 72 [  50/81 ( 62%)] Loss: 0.08154 (0.0873) Acc@1: 100. (99.6) Time: 0.940s LR: 9.474e-05 Data: 0.002s
+Train: 72 [  60/81 ( 75%)] Loss: 0.07695 (0.0870) Acc@1: 100. (99.6) Time: 0.473s LR: 9.474e-05 Data: 0.002s
+Train: 72 [  70/81 ( 88%)] Loss: 0.07432 (0.0876) Acc@1: 100. (99.5) Time: 0.934s LR: 9.474e-05 Data: 0.002s
+Train: 72 [  80/81 (100%)] Loss: 0.09551 (0.0877) Acc@1: 98.4 (99.5) Time: 1.109s LR: 9.474e-05 Data: 0.169s
+Test: [   0/7] Time: 1.055 (1.055) Loss:  0.2098 (0.2098) Acc@1: 93.7500 (93.7500)
+Epoch 73/100 - Train Loss: 0.0877 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0426 (best: 0.0343) - Patience: 6/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 73 [   0/81 (  0%)] Loss: 0.07824 (0.0782) Acc@1: 100. (100.) Time: 1.690s LR: 8.883e-05 Data: 0.818s
+Train: 73 [  10/81 ( 12%)] Loss: 0.07680 (0.0824) Acc@1: 100. (99.6) Time: 0.933s LR: 8.883e-05 Data: 0.002s
+Train: 73 [  20/81 ( 25%)] Loss: 0.07965 (0.0833) Acc@1: 100. (99.6) Time: 0.214s LR: 8.883e-05 Data: 0.001s
+Train: 73 [  30/81 ( 38%)] Loss: 0.08005 (0.0847) Acc@1: 100. (99.6) Time: 0.937s LR: 8.883e-05 Data: 0.001s
+Train: 73 [  40/81 ( 50%)] Loss: 0.07142 (0.0848) Acc@1: 100. (99.6) Time: 0.467s LR: 8.883e-05 Data: 0.000s
+Train: 73 [  50/81 ( 62%)] Loss: 0.07436 (0.0861) Acc@1: 100. (99.5) Time: 0.964s LR: 8.883e-05 Data: 0.002s
+Train: 73 [  60/81 ( 75%)] Loss: 0.08931 (0.0869) Acc@1: 98.4 (99.5) Time: 0.475s LR: 8.883e-05 Data: 0.001s
+Train: 73 [  70/81 ( 88%)] Loss: 0.07376 (0.0874) Acc@1: 100. (99.4) Time: 0.956s LR: 8.883e-05 Data: 0.002s
+Train: 73 [  80/81 (100%)] Loss: 0.1040 (0.0877) Acc@1: 98.4 (99.4) Time: 1.123s LR: 8.883e-05 Data: 0.167s
+Test: [   0/7] Time: 0.839 (0.839) Loss:  0.2224 (0.2224) Acc@1: 92.1875 (92.1875)
+Epoch 74/100 - Train Loss: 0.0877 - Val Acc: 98.7755 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0436 (best: 0.0343) - Patience: 7/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 74 [   0/81 (  0%)] Loss: 0.07412 (0.0741) Acc@1: 100. (100.) Time: 1.660s LR: 8.307e-05 Data: 0.832s
+Train: 74 [  10/81 ( 12%)] Loss: 0.07367 (0.103) Acc@1: 100. (98.7) Time: 0.928s LR: 8.307e-05 Data: 0.002s
+Train: 74 [  20/81 ( 25%)] Loss: 0.07484 (0.0952) Acc@1: 100. (99.1) Time: 0.208s LR: 8.307e-05 Data: 0.000s
+Train: 74 [  30/81 ( 38%)] Loss: 0.07469 (0.0922) Acc@1: 100. (99.3) Time: 0.945s LR: 8.307e-05 Data: 0.001s
+Train: 74 [  40/81 ( 50%)] Loss: 0.08065 (0.0904) Acc@1: 100. (99.4) Time: 0.475s LR: 8.307e-05 Data: 0.001s
+Train: 74 [  50/81 ( 62%)] Loss: 0.07837 (0.0911) Acc@1: 100. (99.4) Time: 0.948s LR: 8.307e-05 Data: 0.002s
+Train: 74 [  60/81 ( 75%)] Loss: 0.09099 (0.0896) Acc@1: 98.4 (99.4) Time: 0.477s LR: 8.307e-05 Data: 0.000s
+Train: 74 [  70/81 ( 88%)] Loss: 0.07911 (0.0889) Acc@1: 100. (99.4) Time: 0.955s LR: 8.307e-05 Data: 0.002s
+Train: 74 [  80/81 (100%)] Loss: 0.08130 (0.0882) Acc@1: 100. (99.5) Time: 1.134s LR: 8.307e-05 Data: 0.188s
+Test: [   0/7] Time: 0.805 (0.805) Loss:  0.3216 (0.3216) Acc@1: 89.0625 (89.0625)
+Epoch 75/100 - Train Loss: 0.0882 - Val Acc: 98.3673 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0604 (best: 0.0343) - Patience: 8/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 75 [   0/81 (  0%)] Loss: 0.08024 (0.0802) Acc@1: 100. (100.) Time: 1.750s LR: 7.749e-05 Data: 0.871s
+Train: 75 [  10/81 ( 12%)] Loss: 0.07462 (0.0870) Acc@1: 100. (99.7) Time: 0.935s LR: 7.749e-05 Data: 0.001s
+Train: 75 [  20/81 ( 25%)] Loss: 0.07392 (0.0899) Acc@1: 100. (99.6) Time: 0.209s LR: 7.749e-05 Data: 0.000s
+Train: 75 [  30/81 ( 38%)] Loss: 0.08948 (0.0892) Acc@1: 100. (99.5) Time: 0.555s LR: 7.749e-05 Data: 0.001s
+Train: 75 [  40/81 ( 50%)] Loss: 0.08283 (0.0887) Acc@1: 100. (99.5) Time: 0.216s LR: 7.749e-05 Data: 0.001s
+Train: 75 [  50/81 ( 62%)] Loss: 0.08229 (0.0871) Acc@1: 100. (99.5) Time: 0.496s LR: 7.749e-05 Data: 0.001s
+Train: 75 [  60/81 ( 75%)] Loss: 0.08226 (0.0866) Acc@1: 100. (99.5) Time: 0.245s LR: 7.749e-05 Data: 0.000s
+Train: 75 [  70/81 ( 88%)] Loss: 0.09934 (0.0869) Acc@1: 98.4 (99.5) Time: 0.425s LR: 7.749e-05 Data: 0.001s
+Train: 75 [  80/81 (100%)] Loss: 0.07652 (0.0867) Acc@1: 100. (99.5) Time: 0.511s LR: 7.749e-05 Data: 0.085s
+Test: [   0/7] Time: 0.624 (0.624) Loss:  0.1972 (0.1972) Acc@1: 95.3125 (95.3125)
+Epoch 76/100 - Train Loss: 0.0867 - Val Acc: 99.1837 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0432 (best: 0.0343) - Patience: 9/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 76 [   0/81 (  0%)] Loss: 0.09221 (0.0922) Acc@1: 98.4 (98.4) Time: 0.918s LR: 7.208e-05 Data: 0.416s
+Train: 76 [  10/81 ( 12%)] Loss: 0.07501 (0.0855) Acc@1: 100. (99.1) Time: 0.580s LR: 7.208e-05 Data: 0.001s
+Train: 76 [  20/81 ( 25%)] Loss: 0.07341 (0.0887) Acc@1: 100. (99.3) Time: 0.264s LR: 7.208e-05 Data: 0.000s
+Train: 76 [  30/81 ( 38%)] Loss: 0.08247 (0.0880) Acc@1: 100. (99.4) Time: 0.728s LR: 7.208e-05 Data: 0.001s
+Train: 76 [  40/81 ( 50%)] Loss: 0.08950 (0.0886) Acc@1: 98.4 (99.4) Time: 0.469s LR: 7.208e-05 Data: 0.001s
+Train: 76 [  50/81 ( 62%)] Loss: 0.07666 (0.0895) Acc@1: 100. (99.4) Time: 0.946s LR: 7.208e-05 Data: 0.002s
+Train: 76 [  60/81 ( 75%)] Loss: 0.07429 (0.0892) Acc@1: 100. (99.4) Time: 0.469s LR: 7.208e-05 Data: 0.001s
+Train: 76 [  70/81 ( 88%)] Loss: 0.09008 (0.0891) Acc@1: 100. (99.4) Time: 0.992s LR: 7.208e-05 Data: 0.002s
+Train: 76 [  80/81 (100%)] Loss: 0.08572 (0.0885) Acc@1: 100. (99.5) Time: 1.118s LR: 7.208e-05 Data: 0.175s
+Test: [   0/7] Time: 0.979 (0.979) Loss:  0.2184 (0.2184) Acc@1: 93.7500 (93.7500)
+Epoch 77/100 - Train Loss: 0.0885 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0435 (best: 0.0343) - Patience: 10/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 77 [   0/81 (  0%)] Loss: 0.1118 (0.112) Acc@1: 98.4 (98.4) Time: 1.649s LR: 6.685e-05 Data: 0.820s
+Train: 77 [  10/81 ( 12%)] Loss: 0.07476 (0.0948) Acc@1: 100. (99.4) Time: 0.933s LR: 6.685e-05 Data: 0.001s
+Train: 77 [  20/81 ( 25%)] Loss: 0.08143 (0.0878) Acc@1: 100. (99.7) Time: 0.471s LR: 6.685e-05 Data: 0.000s
+Train: 77 [  30/81 ( 38%)] Loss: 0.1076 (0.0863) Acc@1: 98.4 (99.6) Time: 0.531s LR: 6.685e-05 Data: 0.002s
+Train: 77 [  40/81 ( 50%)] Loss: 0.08732 (0.0842) Acc@1: 100. (99.7) Time: 0.217s LR: 6.685e-05 Data: 0.001s
+Train: 77 [  50/81 ( 62%)] Loss: 0.08041 (0.0858) Acc@1: 100. (99.6) Time: 0.949s LR: 6.685e-05 Data: 0.001s
+Train: 77 [  60/81 ( 75%)] Loss: 0.07135 (0.0863) Acc@1: 100. (99.6) Time: 0.469s LR: 6.685e-05 Data: 0.001s
+Train: 77 [  70/81 ( 88%)] Loss: 0.07523 (0.0859) Acc@1: 100. (99.6) Time: 0.947s LR: 6.685e-05 Data: 0.002s
+Train: 77 [  80/81 (100%)] Loss: 0.07626 (0.0859) Acc@1: 100. (99.6) Time: 1.106s LR: 6.685e-05 Data: 0.150s
+Test: [   0/7] Time: 0.890 (0.890) Loss:  0.2343 (0.2343) Acc@1: 93.7500 (93.7500)
+Epoch 78/100 - Train Loss: 0.0859 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0488 (best: 0.0343) - Patience: 11/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 78 [   0/81 (  0%)] Loss: 0.08198 (0.0820) Acc@1: 100. (100.) Time: 1.643s LR: 6.180e-05 Data: 0.826s
+Train: 78 [  10/81 ( 12%)] Loss: 0.08852 (0.0874) Acc@1: 98.4 (99.4) Time: 0.937s LR: 6.180e-05 Data: 0.002s
+Train: 78 [  20/81 ( 25%)] Loss: 0.07224 (0.0873) Acc@1: 100. (99.4) Time: 0.459s LR: 6.180e-05 Data: 0.001s
+Train: 78 [  30/81 ( 38%)] Loss: 0.07598 (0.0868) Acc@1: 100. (99.4) Time: 0.921s LR: 6.180e-05 Data: 0.001s
+Train: 78 [  40/81 ( 50%)] Loss: 0.07924 (0.0852) Acc@1: 100. (99.5) Time: 0.314s LR: 6.180e-05 Data: 0.001s
+Train: 78 [  50/81 ( 62%)] Loss: 0.09094 (0.0852) Acc@1: 100. (99.5) Time: 0.953s LR: 6.180e-05 Data: 0.002s
+Train: 78 [  60/81 ( 75%)] Loss: 0.07339 (0.0858) Acc@1: 100. (99.5) Time: 0.476s LR: 6.180e-05 Data: 0.001s
+Train: 78 [  70/81 ( 88%)] Loss: 0.07793 (0.0857) Acc@1: 100. (99.5) Time: 0.944s LR: 6.180e-05 Data: 0.002s
+Train: 78 [  80/81 (100%)] Loss: 0.08435 (0.0863) Acc@1: 100. (99.5) Time: 1.148s LR: 6.180e-05 Data: 0.191s
+Test: [   0/7] Time: 0.943 (0.943) Loss:  0.2178 (0.2178) Acc@1: 93.7500 (93.7500)
+Epoch 79/100 - Train Loss: 0.0863 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0470 (best: 0.0343) - Patience: 12/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 79 [   0/81 (  0%)] Loss: 0.1078 (0.108) Acc@1: 100. (100.) Time: 1.670s LR: 5.694e-05 Data: 0.826s
+Train: 79 [  10/81 ( 12%)] Loss: 0.07465 (0.0925) Acc@1: 100. (99.6) Time: 0.933s LR: 5.694e-05 Data: 0.001s
+Train: 79 [  20/81 ( 25%)] Loss: 0.1355 (0.0931) Acc@1: 98.4 (99.6) Time: 0.471s LR: 5.694e-05 Data: 0.002s
+Train: 79 [  30/81 ( 38%)] Loss: 0.07443 (0.0882) Acc@1: 100. (99.7) Time: 0.938s LR: 5.694e-05 Data: 0.001s
+Train: 79 [  40/81 ( 50%)] Loss: 0.07887 (0.0877) Acc@1: 100. (99.7) Time: 0.315s LR: 5.694e-05 Data: 0.000s
+Train: 79 [  50/81 ( 62%)] Loss: 0.1059 (0.0866) Acc@1: 96.9 (99.6) Time: 0.949s LR: 5.694e-05 Data: 0.002s
+Train: 79 [  60/81 ( 75%)] Loss: 0.09541 (0.0858) Acc@1: 98.4 (99.6) Time: 0.476s LR: 5.694e-05 Data: 0.001s
+Train: 79 [  70/81 ( 88%)] Loss: 0.1017 (0.0853) Acc@1: 98.4 (99.6) Time: 0.952s LR: 5.694e-05 Data: 0.002s
+Train: 79 [  80/81 (100%)] Loss: 0.08721 (0.0852) Acc@1: 100. (99.6) Time: 1.136s LR: 5.694e-05 Data: 0.186s
+Test: [   0/7] Time: 1.013 (1.013) Loss:  0.1935 (0.1935) Acc@1: 93.7500 (93.7500)
+Epoch 80/100 - Train Loss: 0.0852 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0399 (best: 0.0343) - Patience: 13/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 80 [   0/81 (  0%)] Loss: 0.08053 (0.0805) Acc@1: 100. (100.) Time: 1.695s LR: 5.227e-05 Data: 0.808s
+Train: 80 [  10/81 ( 12%)] Loss: 0.07412 (0.0810) Acc@1: 100. (99.9) Time: 0.937s LR: 5.227e-05 Data: 0.002s
+Train: 80 [  20/81 ( 25%)] Loss: 0.07380 (0.0849) Acc@1: 100. (99.6) Time: 0.466s LR: 5.227e-05 Data: 0.001s
+Train: 80 [  30/81 ( 38%)] Loss: 0.07815 (0.0824) Acc@1: 100. (99.7) Time: 0.924s LR: 5.227e-05 Data: 0.001s
+Train: 80 [  40/81 ( 50%)] Loss: 0.08317 (0.0820) Acc@1: 98.4 (99.7) Time: 0.334s LR: 5.227e-05 Data: 0.001s
+Train: 80 [  50/81 ( 62%)] Loss: 0.07108 (0.0826) Acc@1: 100. (99.7) Time: 0.964s LR: 5.227e-05 Data: 0.002s
+Train: 80 [  60/81 ( 75%)] Loss: 0.08008 (0.0823) Acc@1: 100. (99.7) Time: 0.472s LR: 5.227e-05 Data: 0.001s
+Train: 80 [  70/81 ( 88%)] Loss: 0.08478 (0.0829) Acc@1: 100. (99.7) Time: 0.948s LR: 5.227e-05 Data: 0.002s
+Train: 80 [  80/81 (100%)] Loss: 0.1558 (0.0840) Acc@1: 96.9 (99.7) Time: 1.142s LR: 5.227e-05 Data: 0.183s
+Test: [   0/7] Time: 1.016 (1.016) Loss:  0.2127 (0.2127) Acc@1: 93.7500 (93.7500)
+Epoch 81/100 - Train Loss: 0.0840 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0403 (best: 0.0343) - Patience: 14/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 81 [   0/81 (  0%)] Loss: 0.07780 (0.0778) Acc@1: 100. (100.) Time: 1.666s LR: 4.780e-05 Data: 0.828s
+Train: 81 [  10/81 ( 12%)] Loss: 0.08230 (0.0783) Acc@1: 100. (99.9) Time: 0.937s LR: 4.780e-05 Data: 0.001s
+Train: 81 [  20/81 ( 25%)] Loss: 0.07410 (0.0797) Acc@1: 100. (99.7) Time: 0.467s LR: 4.780e-05 Data: 0.001s
+Train: 81 [  30/81 ( 38%)] Loss: 0.1168 (0.0806) Acc@1: 96.9 (99.6) Time: 0.929s LR: 4.780e-05 Data: 0.002s
+Train: 81 [  40/81 ( 50%)] Loss: 0.07434 (0.0823) Acc@1: 100. (99.5) Time: 0.331s LR: 4.780e-05 Data: 0.000s
+Train: 81 [  50/81 ( 62%)] Loss: 0.08555 (0.0847) Acc@1: 98.4 (99.4) Time: 0.959s LR: 4.780e-05 Data: 0.001s
+Train: 81 [  60/81 ( 75%)] Loss: 0.07372 (0.0845) Acc@1: 100. (99.4) Time: 0.483s LR: 4.780e-05 Data: 0.001s
+Train: 81 [  70/81 ( 88%)] Loss: 0.07205 (0.0840) Acc@1: 100. (99.4) Time: 0.954s LR: 4.780e-05 Data: 0.002s
+Train: 81 [  80/81 (100%)] Loss: 0.07770 (0.0836) Acc@1: 100. (99.5) Time: 1.106s LR: 4.780e-05 Data: 0.151s
+Test: [   0/7] Time: 0.908 (0.908) Loss:  0.1963 (0.1963) Acc@1: 95.3125 (95.3125)
+Epoch 82/100 - Train Loss: 0.0836 - Val Acc: 99.1837 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0459 (best: 0.0343) - Patience: 15/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 82 [   0/81 (  0%)] Loss: 0.1148 (0.115) Acc@1: 98.4 (98.4) Time: 1.654s LR: 4.353e-05 Data: 0.807s
+Train: 82 [  10/81 ( 12%)] Loss: 0.1002 (0.0857) Acc@1: 98.4 (99.7) Time: 0.933s LR: 4.353e-05 Data: 0.001s
+Train: 82 [  20/81 ( 25%)] Loss: 0.07761 (0.0846) Acc@1: 100. (99.7) Time: 0.473s LR: 4.353e-05 Data: 0.001s
+Train: 82 [  30/81 ( 38%)] Loss: 0.08484 (0.0862) Acc@1: 100. (99.6) Time: 0.930s LR: 4.353e-05 Data: 0.002s
+Train: 82 [  40/81 ( 50%)] Loss: 0.07312 (0.0847) Acc@1: 100. (99.7) Time: 0.232s LR: 4.353e-05 Data: 0.001s
+Train: 82 [  50/81 ( 62%)] Loss: 0.09438 (0.0847) Acc@1: 100. (99.7) Time: 0.965s LR: 4.353e-05 Data: 0.001s
+Train: 82 [  60/81 ( 75%)] Loss: 0.07198 (0.0847) Acc@1: 100. (99.6) Time: 0.473s LR: 4.353e-05 Data: 0.002s
+Train: 82 [  70/81 ( 88%)] Loss: 0.09516 (0.0843) Acc@1: 98.4 (99.6) Time: 0.951s LR: 4.353e-05 Data: 0.003s
+Train: 82 [  80/81 (100%)] Loss: 0.09836 (0.0843) Acc@1: 98.4 (99.6) Time: 1.119s LR: 4.353e-05 Data: 0.164s
+Test: [   0/7] Time: 0.937 (0.937) Loss:  0.1896 (0.1896) Acc@1: 93.7500 (93.7500)
+Epoch 83/100 - Train Loss: 0.0843 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0419 (best: 0.0343) - Patience: 16/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 83 [   0/81 (  0%)] Loss: 0.07287 (0.0729) Acc@1: 100. (100.) Time: 1.658s LR: 3.947e-05 Data: 0.836s
+Train: 83 [  10/81 ( 12%)] Loss: 0.09380 (0.0748) Acc@1: 100. (100.) Time: 0.927s LR: 3.947e-05 Data: 0.001s
+Train: 83 [  20/81 ( 25%)] Loss: 0.07577 (0.0780) Acc@1: 100. (99.9) Time: 0.471s LR: 3.947e-05 Data: 0.001s
+Train: 83 [  30/81 ( 38%)] Loss: 0.08852 (0.0793) Acc@1: 100. (99.8) Time: 0.929s LR: 3.947e-05 Data: 0.001s
+Train: 83 [  40/81 ( 50%)] Loss: 0.07289 (0.0812) Acc@1: 100. (99.8) Time: 0.276s LR: 3.947e-05 Data: 0.001s
+Train: 83 [  50/81 ( 62%)] Loss: 0.1017 (0.0834) Acc@1: 98.4 (99.7) Time: 0.945s LR: 3.947e-05 Data: 0.001s
+Train: 83 [  60/81 ( 75%)] Loss: 0.07255 (0.0829) Acc@1: 100. (99.7) Time: 0.479s LR: 3.947e-05 Data: 0.000s
+Train: 83 [  70/81 ( 88%)] Loss: 0.07793 (0.0850) Acc@1: 100. (99.6) Time: 0.957s LR: 3.947e-05 Data: 0.002s
+Train: 83 [  80/81 (100%)] Loss: 0.08109 (0.0849) Acc@1: 100. (99.6) Time: 1.114s LR: 3.947e-05 Data: 0.162s
+Test: [   0/7] Time: 0.969 (0.969) Loss:  0.2343 (0.2343) Acc@1: 93.7500 (93.7500)
+Epoch 84/100 - Train Loss: 0.0849 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0487 (best: 0.0343) - Patience: 17/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 84 [   0/81 (  0%)] Loss: 0.07376 (0.0738) Acc@1: 100. (100.) Time: 1.667s LR: 3.561e-05 Data: 0.832s
+Train: 84 [  10/81 ( 12%)] Loss: 0.07582 (0.0832) Acc@1: 100. (99.6) Time: 0.933s LR: 3.561e-05 Data: 0.001s
+Train: 84 [  20/81 ( 25%)] Loss: 0.07875 (0.0822) Acc@1: 100. (99.6) Time: 0.464s LR: 3.561e-05 Data: 0.002s
+Train: 84 [  30/81 ( 38%)] Loss: 0.08521 (0.0836) Acc@1: 100. (99.5) Time: 0.927s LR: 3.561e-05 Data: 0.001s
+Train: 84 [  40/81 ( 50%)] Loss: 0.08791 (0.0837) Acc@1: 98.4 (99.5) Time: 0.331s LR: 3.561e-05 Data: 0.001s
+Train: 84 [  50/81 ( 62%)] Loss: 0.07427 (0.0841) Acc@1: 100. (99.5) Time: 0.952s LR: 3.561e-05 Data: 0.002s
+Train: 84 [  60/81 ( 75%)] Loss: 0.08026 (0.0854) Acc@1: 100. (99.5) Time: 0.470s LR: 3.561e-05 Data: 0.001s
+Train: 84 [  70/81 ( 88%)] Loss: 0.07303 (0.0842) Acc@1: 100. (99.5) Time: 0.953s LR: 3.561e-05 Data: 0.002s
+Train: 84 [  80/81 (100%)] Loss: 0.08101 (0.0838) Acc@1: 100. (99.6) Time: 1.148s LR: 3.561e-05 Data: 0.194s
+Test: [   0/7] Time: 1.023 (1.023) Loss:  0.2006 (0.2006) Acc@1: 93.7500 (93.7500)
+Epoch 85/100 - Train Loss: 0.0838 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0390 (best: 0.0343) - Patience: 18/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 85 [   0/81 (  0%)] Loss: 0.07321 (0.0732) Acc@1: 100. (100.) Time: 1.728s LR: 3.198e-05 Data: 0.837s
+Train: 85 [  10/81 ( 12%)] Loss: 0.08290 (0.0821) Acc@1: 100. (99.7) Time: 0.936s LR: 3.198e-05 Data: 0.001s
+Train: 85 [  20/81 ( 25%)] Loss: 0.07569 (0.0804) Acc@1: 100. (99.9) Time: 0.467s LR: 3.198e-05 Data: 0.002s
+Train: 85 [  30/81 ( 38%)] Loss: 0.08080 (0.0846) Acc@1: 100. (99.6) Time: 0.936s LR: 3.198e-05 Data: 0.001s
+Train: 85 [  40/81 ( 50%)] Loss: 0.07999 (0.0854) Acc@1: 100. (99.6) Time: 0.330s LR: 3.198e-05 Data: 0.001s
+Train: 85 [  50/81 ( 62%)] Loss: 0.09410 (0.0854) Acc@1: 98.4 (99.5) Time: 0.960s LR: 3.198e-05 Data: 0.003s
+Train: 85 [  60/81 ( 75%)] Loss: 0.07363 (0.0842) Acc@1: 100. (99.6) Time: 0.484s LR: 3.198e-05 Data: 0.001s
+Train: 85 [  70/81 ( 88%)] Loss: 0.09160 (0.0835) Acc@1: 98.4 (99.6) Time: 0.950s LR: 3.198e-05 Data: 0.002s
+Train: 85 [  80/81 (100%)] Loss: 0.08346 (0.0829) Acc@1: 100. (99.6) Time: 1.130s LR: 3.198e-05 Data: 0.174s
+Test: [   0/7] Time: 1.004 (1.004) Loss:  0.2336 (0.2336) Acc@1: 93.7500 (93.7500)
+Epoch 86/100 - Train Loss: 0.0829 - Val Acc: 98.9796 - Best Acc: 98.7755 (epoch 67) - Val Loss: 0.0468 (best: 0.0343) - Patience: 19/20
+GPU Memory - Allocated: 0.30 GB, Reserved: 0.54 GB
+Train: 86 [   0/81 (  0%)] Loss: 0.08348 (0.0835) Acc@1: 100. (100.) Time: 1.692s LR: 2.856e-05 Data: 0.817s
+Train: 86 [  10/81 ( 12%)] Loss: 0.1053 (0.0862) Acc@1: 98.4 (99.4) Time: 0.936s LR: 2.856e-05 Data: 0.001s
+Train: 86 [  20/81 ( 25%)] Loss: 0.07462 (0.0832) Acc@1: 100. (99.6) Time: 0.471s LR: 2.856e-05 Data: 0.001s
+Train: 86 [  30/81 ( 38%)] Loss: 0.09011 (0.0845) Acc@1: 100. (99.6) Time: 0.931s LR: 2.856e-05 Data: 0.002s
+Train: 86 [  40/81 ( 50%)] Loss: 0.07601 (0.0844) Acc@1: 100. (99.6) Time: 0.261s LR: 2.856e-05 Data: 0.001s
+Train: 86 [  50/81 ( 62%)] Loss: 0.07798 (0.0836) Acc@1: 100. (99.7) Time: 0.954s LR: 2.856e-05 Data: 0.001s
+Train: 86 [  60/81 ( 75%)] Loss: 0.08293 (0.0838) Acc@1: 100. (99.6) Time: 0.470s LR: 2.856e-05 Data: 0.001s
+Train: 86 [  70/81 ( 88%)] Loss: 0.07171 (0.0833) Acc@1: 100. (99.6) Time: 0.947s LR: 2.856e-05 Data: 0.002s
+Train: 86 [  80/81 (100%)] Loss: 0.08069 (0.0832) Acc@1: 100. (99.7) Time: 1.125s LR: 2.856e-05 Data: 0.174s
+Test: [   0/7] Time: 0.969 (0.969) Loss:  0.2141 (0.2141) Acc@1: 93.7500 (93.7500)
+Early stopping at epoch 87; patience 20.
+Evaluating on test set...
+Lightweight checkpoint saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/model_last_inference.pth
+Training curves saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/training_curves.png
+Test: [   0/7] Time: 1.144 (1.144) Loss:  0.1739 (0.1739) Acc@1: 92.1875 (92.1875)
+Loading best model from epoch 67 for final evaluation...
+Test: [   0/7] Time: 0.693 (0.693) Loss:  0.1685 (0.1685) Acc@1: 95.3125 (95.3125)
+Confusion matrix saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/confusion_matrix_val.png
+Confusion matrix saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/confusion_matrix_test.png
+Generating Grad-CAM visualizations...
+Using target layer: BatchNorm2d(384, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+Grad-CAM initialized successfully with model wrapper
+Training completed! Best validation accuracy: 98.7755 (epoch 67)
+Total training time: 2h 0m 3s
+Model parameters: 5,824,035 trainable / 5,824,035 total
+Early stopping: Triggered (patience: 20 epochs, monitor: loss)
+Last-epoch metrics - Train Acc: 99.65% | Val Acc: 98.98% | Test Acc: 97.55%
+Last-epoch metrics - Train Loss: 0.0832 | Val Loss: 0.0445 | Test Loss: 0.0763
+Validation metrics - Accuracy: 0.9878 | Precision: 0.9880 | Recall: 0.9878 | F1: 0.9877
+Best-checkpoint test metrics - Loss: 0.0821 | Accuracy: 0.9816 | Precision: 0.9819 | Recall: 0.9816 | F1: 0.9817
+Training results saved to: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_scratch_seed_123/training_results.json
+Checkpoints saved: Full (model_best.pth.tar, last.pth.tar) | Lightweight (model_best_inference.pth, model_last_inference.pth)
+Visualizations generated: Grad-CAM heatmaps, Token pruning progressive sparsification
+Generating Grad-CAM for class Anthracnose (class 0)
+Generated Grad-CAM visualization for class Anthracnose
+Generating Grad-CAM for class Dieback (class 1)
+Generated Grad-CAM visualization for class Dieback
+Generating Grad-CAM for class Gall Midge (class 2)
+Generated Grad-CAM visualization for class Gall Midge
+Generating Grad-CAM for class Healthy (class 3)
+Generated Grad-CAM visualization for class Healthy
+Generating Grad-CAM for class Powdery Mildew (class 4)
+Generated Grad-CAM visualization for class Powdery Mildew
+Generating Grad-CAM for class Red Rust (class 5)
+Generated Grad-CAM visualization for class Red Rust
+Generating Grad-CAM for class Sooty Mold (class 6)
+Generated Grad-CAM visualization for class Sooty Mold
+Grad-CAM visualizations completed.

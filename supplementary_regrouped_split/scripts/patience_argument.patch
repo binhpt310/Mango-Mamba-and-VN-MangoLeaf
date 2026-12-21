@@ -1,0 +1,39 @@
+--- work/code_before_patience_arg/run_curriculum.py	2026-12-20 15:17:21.985363628 +0000
++++ code/run_curriculum.py	2026-12-20 15:17:22.101773129 +0000
+@@ -20,7 +20,7 @@
+ 
+ 
+ def command(experiment, dataset, classes, output, seed, checkpoint=None, *,
+-            resolution=320, features=('eca', 'grn', 'swiglu'), resume=False):
++            resolution=320, features=('eca', 'grn', 'swiglu'), resume=False, patience=20):
+     window = (8, 8, 5, 5) if resolution == 320 else (8, 8, 14, 7)
+     args = [
+         sys.executable, str(ROOT / 'code/train_mango_mamba.py'),
+@@ -30,7 +30,7 @@
+         '--epochs', '100', '--batch-size', '64', '--grad-accum-steps', '4', '--workers', '4',
+         '--opt', 'adamw', '--lr', '0.0005', '--weight-decay', '0.01', '--sched', 'cosine',
+         '--warmup-epochs', '5', '--min-lr', '0.000005', '--smoothing', '0.01',
+-        '--patience-epochs', '20', '--early-stopping-monitor', 'loss', '--drop-path-rate', '0.01',
++        '--patience-epochs', str(patience), '--early-stopping-monitor', 'loss', '--drop-path-rate', '0.01',
+         '--re-prob', '0.05', '--color-jitter', '0.05', '--hflip', '0.5', '--vflip', '0.2',
+         '--mixer-mode', 'hybrid', *[f'--use-{feature}' for feature in features],
+         '--seed', str(seed), '--output', str(output), '--experiment', experiment,
+--- work/code_before_patience_arg/run_vn_resplit.py	2026-12-20 15:17:21.985395725 +0000
++++ scripts/run_vn_resplit.py	2026-12-20 15:17:22.101859930 +0000
+@@ -24,6 +24,7 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--arm', choices=('curriculum', 'direct', 'scratch'), required=True)
+     ap.add_argument('--seed', type=int, choices=rc.SEEDS, required=True)
++    ap.add_argument('--patience', type=int, default=20)
+     a = ap.parse_args()
+     if a.arm == 'curriculum':
+         name, ckpt = f'vn_grouped_curriculum_phase3_seed_{a.seed}', INIT / f'phase2_combined_seed_{a.seed}.pth.tar'
+@@ -31,7 +32,7 @@
+         name, ckpt = f'vn_grouped_direct_from_phase1_seed_{a.seed}', INIT / f'phase1_mangoleafbd_seed_{a.seed}.pth.tar'
+     else:
+         name, ckpt = f'vn_grouped_scratch_seed_{a.seed}', None
+-    rc.train(name, DATA, 7, OUT, a.seed, ckpt)
++    rc.train(name, DATA, 7, OUT, a.seed, ckpt, patience=a.patience)
+ 
+ 
+ if __name__ == '__main__':

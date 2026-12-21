@@ -1,0 +1,120 @@
+{
+ "new_split": {
+  "manifest_rows": 6201,
+  "files_on_disk": {
+   "train": 5221,
+   "val": 490,
+   "test": 490
+  },
+  "files_on_disk_by_class": {
+   "train": {
+    "Anthracnose": 721,
+    "Dieback": 749,
+    "Gall_Midge": 560,
+    "Healthy": 796,
+    "Powdery_Mildew": 790,
+    "Red_Rust": 801,
+    "Sooty_Mold": 804
+   },
+   "val": {
+    "Anthracnose": 70,
+    "Dieback": 70,
+    "Gall_Midge": 70,
+    "Healthy": 70,
+    "Powdery_Mildew": 70,
+    "Red_Rust": 70,
+    "Sooty_Mold": 70
+   },
+   "test": {
+    "Anthracnose": 70,
+    "Dieback": 70,
+    "Gall_Midge": 70,
+    "Healthy": 70,
+    "Powdery_Mildew": 70,
+    "Red_Rust": 70,
+    "Sooty_Mold": 70
+   }
+  },
+  "disk_equals_manifest": true,
+  "unique_class_file_pairs": true,
+  "sha256_mismatch_with_manifest": 0,
+  "groups_spanning_splits": 0,
+  "source_ids_spanning_splits": 0,
+  "sha256_shared_across_splits": 0,
+  "augmented_rows_by_split": {
+   "train": 1301,
+   "val": 0,
+   "test": 0
+  },
+  "originals_by_split": {
+   "train": 3920,
+   "val": 490,
+   "test": 490
+  },
+  "byte_identical_to_reference": {
+   "MangoLeafBD": {
+    "reference_files": 4000,
+    "reference_distinct_sha256": 3979,
+    "shared_sha256": 0
+   },
+   "Bộ dữ liệu kết hợp": {
+    "reference_files": 40000,
+    "reference_distinct_sha256": 29917,
+    "shared_sha256": 0
+   }
+  },
+  "near_duplicate_pairs_by_min_inliers": {
+   "100": {
+    "pairs": 35,
+    "straddling_splits": 0,
+    "of_which_healthy": 0
+   },
+   "70": {
+    "pairs": 136,
+    "straddling_splits": 17,
+    "of_which_healthy": 16
+   },
+   "50": {
+    "pairs": 401,
+    "straddling_splits": 84,
+    "of_which_healthy": 81
+   },
+   "40": {
+    "pairs": 847,
+    "straddling_splits": 209,
+    "of_which_healthy": 177
+   },
+   "30": {
+    "pairs": 1943,
+    "straddling_splits": 556,
+    "of_which_healthy": 384
+   },
+   "20": {
+    "pairs": 6459,
+    "straddling_splits": 1923,
+    "of_which_healthy": 998
+   }
+  }
+ },
+ "old_split": {
+  "rows": 7000,
+  "counts_by_split": {
+   "train": 5600,
+   "val": 700,
+   "test": 700
+  },
+  "val": {
+   "images": 700,
+   "traceable_to_an_original": 659,
+   "not_traceable_unsuffixed_augmented": 41,
+   "with_same_source_image_in_train": 237
+  },
+  "test": {
+   "images": 700,
+   "traceable_to_an_original": 657,
+   "not_traceable_unsuffixed_augmented": 43,
+   "with_same_source_image_in_train": 253
+  },
+  "sha256_shared_across_splits": 0
+ }
+}

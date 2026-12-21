@@ -1,0 +1,121 @@
+{
+  "training_time_seconds": 5158.0296795368195,
+  "training_time_formatted": "1h 25m 58s",
+  "total_parameters": 5824035,
+  "trainable_parameters": 5824035,
+  "model_size_mb": 22.216930389404297,
+  "best_validation_accuracy": 99.18367346938776,
+  "early_stopping": {
+    "patience_epochs": 20,
+    "monitor_metric": "loss",
+    "early_stopping_triggered": true,
+    "epochs_completed_this_run": 72,
+    "epochs_completed_total": 72,
+    "best_epoch": 52
+  },
+  "resume": {
+    "enabled": false,
+    "checkpoint_path": null,
+    "start_epoch": 0,
+    "target_epochs": 100
+  },
+  "final_metrics": {
+    "train_loss": 0.08422262718280156,
+    "val_loss": 0.03943813802028189,
+    "train_acc": 99.53703703703704,
+    "val_acc": 98.9795918367347,
+    "test_loss": 0.058358245236533025,
+    "test_acc": 98.36734678307359
+  },
+  "validation_metrics": {
+    "accuracy": 0.9918367346938776,
+    "precision": 0.9921170860781124,
+    "recall": 0.9918367346938776,
+    "f1_score": 0.9917881451047909
+  },
+  "test_metrics": {
+    "loss": 0.059860300166266305,
+    "accuracy": 0.9816326530612245,
+    "precision": 0.982328931572629,
+    "recall": 0.9816326530612245,
+    "f1_score": 0.9817533092211786
+  },
+  "validation_per_class_metrics": {
+    "precision": [
+      1.0,
+      1.0,
+      0.9859154929577465,
+      1.0,
+      1.0,
+      0.958904109589041,
+      1.0
+    ],
+    "recall": [
+      0.9428571428571428,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "f1_score": [
+      0.9705882352941176,
+      1.0,
+      0.9929078014184397,
+      1.0,
+      1.0,
+      0.9790209790209791,
+      1.0
+    ],
+    "class_names": [
+      "Anthracnose",
+      "Dieback",
+      "Gall Midge",
+      "Healthy",
+      "Powdery Mildew",
+      "Red Rust",
+      "Sooty Mold"
+    ]
+  },
+  "test_per_class_metrics": {
+    "precision": [
+      0.92,
+      1.0,
+      1.0,
+      1.0,
+      0.9857142857142858,
+      1.0,
+      0.9705882352941176
+    ],
+    "recall": [
+      0.9857142857142858,
+      1.0,
+      0.9857142857142858,
+      1.0,
+      0.9857142857142858,
+      0.9714285714285714,
+      0.9428571428571428
+    ],
+    "f1_score": [
+      0.9517241379310345,
+      1.0,
+      0.9928057553956835,
+      1.0,
+      0.9857142857142858,
+      0.9855072463768116,
+      0.9565217391304348
+    ],
+    "class_names": [
+      "Anthracnose",
+      "Dieback",
+      "Gall Midge",
+      "Healthy",
+      "Powdery Mildew",
+      "Red Rust",
+      "Sooty Mold"
+    ]
+  },
+  "epochs_completed": 72,
+  "best_epoch": 52
+}

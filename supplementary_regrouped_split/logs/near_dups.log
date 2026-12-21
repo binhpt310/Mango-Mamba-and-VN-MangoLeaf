@@ -1,0 +1,15 @@
+features Anthracnose 700
+features Dieback 700
+features Gall_Midge 700
+features Healthy 700
+features Powdery_Mildew 700
+features Red_Rust 700
+features Sooty_Mold 700
+rows 700 / 4900
+rows 1400 / 4900
+rows 2100 / 4900
+rows 2800 / 4900
+rows 3500 / 4900
+rows 4200 / 4900
+rows 4900 / 4900
+{'Anthracnose': 796, 'Dieback': 102, 'Gall_Midge': 1289, 'Healthy': 2966, 'Powdery_Mildew': 415, 'Red_Rust': 301, 'Sooty_Mold': 590}

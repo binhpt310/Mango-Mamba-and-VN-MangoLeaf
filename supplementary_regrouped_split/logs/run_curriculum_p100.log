@@ -1,0 +1,9 @@
+RUN vn_grouped_curriculum_phase3_seed_123; log: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_curriculum_phase3_seed_123/train.log
+RUN vn_grouped_curriculum_phase3_seed_42; log: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_curriculum_phase3_seed_42/train.log
+RUN vn_grouped_curriculum_phase3_seed_3333; log: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_curriculum_phase3_seed_3333/train.log
+RUN vn_grouped_curriculum_phase3_seed_2024; log: /home/admincsc/workspace/binh/reproduce_mm/run_20261220/results/vn_grouped_curriculum_phase3_seed_2024/train.log
+DONE curriculum 123
+DONE curriculum 2024
+DONE curriculum 42
+DONE curriculum 3333
+ALL FINISHED 2026-12-20T19:58:40Z
